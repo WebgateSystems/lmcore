@@ -10,12 +10,15 @@
 # Implementation notes:
 #   * The main host(s) and loopback are always short-circuited.
 #   * IP addresses and empty hosts are ignored.
-#   * For everything else we ask the database whether the host is a known vanity
-#     domain. Results are memoized in a small in-process LRU with a short TTL,
-#     so we don't issue a SELECT on every request (and random host scanners
-#     don't flood the DB).
+#   * For everything else we first ask the database whether the host is a known
+#     vanity domain. In development-style hosts we also support :username.localhost
+#     as a local shortcut for the same blog.
+#   * Results are memoized in a small in-process LRU with a short TTL, so we
+#     don't issue a SELECT on every request (and random host scanners don't
+#     flood the DB).
 class VanityDomainResolver
   MAIN_HOSTS = %w[libremedia.org www.libremedia.org localhost 127.0.0.1 ::1].freeze
+  SLUG_SUBDOMAIN_BASE_HOSTS = %w[localhost].freeze
 
   # Cache size and TTL are intentionally small – this is just a buffer against
   # request bursts, not an authoritative cache. Updates to vanity_domain become
@@ -67,7 +70,13 @@ class VanityDomainResolver
   end
 
   def passthrough_path?(path)
-    path.to_s.start_with?("/sso/")
+    path.to_s.start_with?(
+      "/assets/",
+      "/packs/",
+      "/rails/active_storage/",
+      "/sso/",
+      "/themes/"
+    )
   end
 
   def lookup_username(host)
@@ -96,8 +105,28 @@ class VanityDomainResolver
   def fetch_username(host)
     return nil unless defined?(User) && User.respond_to?(:where)
 
-    User.where(vanity_domain: host, status: "active").pick(:username)
+    User.where(vanity_domain: host, status: "active").pick(:username) ||
+      fetch_username_from_slug_subdomain(host)
   rescue ActiveRecord::StatementInvalid, ActiveRecord::ConnectionNotEstablished
+    nil
+  end
+
+  def fetch_username_from_slug_subdomain(host)
+    slug = slug_subdomain(host)
+    return nil if slug.blank?
+
+    User.where(username: slug, status: "active").pick(:username)
+  end
+
+  def slug_subdomain(host)
+    SLUG_SUBDOMAIN_BASE_HOSTS.each do |base_host|
+      suffix = ".#{base_host}"
+      next unless host.end_with?(suffix)
+
+      slug = host.delete_suffix(suffix)
+      return slug if slug.present? && !slug.include?(".")
+    end
+
     nil
   end
 end

@@ -548,6 +548,62 @@
     .section-article-item__comment-answer-form._active {
       display: block !important;
     }
+
+    .footer__rights {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      width: 100%;
+      flex-wrap: wrap;
+    }
+    .footer__rights-left {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .footer__powered {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-left: auto;
+      min-height: 32px;
+    }
+    .footer__powered-logo {
+      display: flex;
+      align-items: center;
+      height: 32px;
+    }
+    .footer__powered-logo img {
+      display: block;
+      width: auto;
+      height: 32px;
+      max-height: 32px;
+      transform: translateY(-4px);
+    }
+    @media (max-width: 680px) {
+      .footer__rights {
+        flex-wrap: nowrap;
+        align-items: flex-start;
+        gap: 12px;
+      }
+      .footer__rights-left {
+        flex: 1 1 auto;
+        min-width: 0;
+      }
+      .footer__powered {
+        flex: 0 0 auto;
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 6px;
+        margin-left: auto;
+        min-height: 0;
+      }
+      .footer__powered-logo {
+        height: 32px;
+      }
+    }
   </style>
 </head>
 
@@ -764,14 +820,22 @@
         </div>
         
         <!-- Footer rights -->
-        <div class="footer__rights row">
-          <div class="footer__rights-icon">
-            <picture>
-              <source srcset="/themes/am/img/image/logo-footer.webp" type="image/webp">
-              <img class="lazyload" src="/themes/am/img/image/logo-footer.png" alt="{{ site.site_name }}">
-            </picture>
+        <div class="footer__rights">
+          <div class="footer__rights-left">
+            <div class="footer__rights-icon">
+              <picture>
+                <source srcset="/themes/am/img/image/logo-footer.webp" type="image/webp">
+                <img class="lazyload" src="/themes/am/img/image/logo-footer.png" alt="{{ site.site_name }}">
+              </picture>
+            </div>
+            <div class="footer__rights-text">{{ 'footer.copyright' | t }} {{ site.site_name | default: 'Айдер Муждабаєв' }}</div>
           </div>
-          <div class="footer__rights-text">{{ 'footer.copyright' | t }} {{ site.site_name | default: 'Айдер Муждабаєв' }}</div>
+          <div class="footer__powered">
+            <span class="footer__rights-text" style="white-space: nowrap;">Powered by:</span>
+            <a class="footer__powered-logo" href="https://libremedia.org" target="_blank" rel="noopener" aria-label="LibreMedia">
+              <img src="/assets/whitelogo_LibreMedia-49ceda6a.png" alt="LibreMedia" width="64" height="32">
+            </a>
+          </div>
         </div>
       </div>
       

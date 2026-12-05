@@ -85,6 +85,7 @@ partners_data = [
 
 ayder = User.find_by!(username: 'am')
 
+created = 0
 partners_data.each do |pd|
   next if Partner.exists?(slug: pd[:slug])
 
@@ -98,6 +99,7 @@ partners_data.each do |pd|
     active: true,
     user: ayder
   )
+  created += 1
 end
 
-log("  Created #{partners_data.size} Blog AM partners")
+log("  Ensured #{partners_data.size} Blog AM partners (#{created} newly created)")

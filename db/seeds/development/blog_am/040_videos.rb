@@ -2,6 +2,11 @@
 
 ayder = User.find_by!(email: "ayder@gmail.com")
 
+unless ENV["SEED_BLOG_AM_SYNC_VIDEOS"] == "1"
+  log("  [Blog AM] Skipping YouTube video sync in development seeds. Set SEED_BLOG_AM_SYNC_VIDEOS=1 to run it.")
+  return
+end
+
 channel_url = SiteSetting.get("youtube_url", user: ayder, default: "https://www.youtube.com/@AyderMuzhdabaev")
 log("  [Blog AM] Syncing videos from #{channel_url}...")
 

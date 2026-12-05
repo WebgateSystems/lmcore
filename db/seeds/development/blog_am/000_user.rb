@@ -1,6 +1,10 @@
 # frozen_string_literal: true
 
-return if User.find_by(email: 'ayder@gmail.com')
+existing = User.find_by(email: 'ayder@gmail.com')
+if existing
+  log("  [Blog AM] User already exists: #{existing.email} (username: #{existing.username})")
+  return
+end
 
 log('  [Blog AM] Creating Ayder Muzhdabaev user...')
 
@@ -8,7 +12,7 @@ pwd = 'devpass123!'
 author_role = Role.find_by!(slug: 'author')
 plan = PricePlan.find_by(slug: 'professional') || PricePlan.first
 
-ayder = User.create!(
+ayder = User.new(
   email: 'ayder@gmail.com',
   password: pwd,
   password_confirmation: pwd,
@@ -25,10 +29,11 @@ ayder = User.create!(
   bio: 'Журналіст, правозахисник, генеральний директор телеканалу ATR',
   locale: 'uk',
   status: 'active',
-  confirmed_at: Time.current,
+  confirmed_at: ayder.confirmed_at || Time.current,
   price_plan: plan,
-  vanity_domain: 'am.libremedia.org'
+  vanity_domain: 'muzhdabaiev.com'
 )
+ayder.save!
 
 ayder.assign_role!(author_role)
 
