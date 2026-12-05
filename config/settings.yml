@@ -66,6 +66,8 @@ services:
     endpoint: <%= ENV.fetch('LM_ASSISTANT_ENDPOINT', 'https://assistant.libremedia.org') %>
     token: <%= ENV.fetch('LM_ASSISTANT_TOKEN', 'examplece0f6628548823b3ed626039b99686bf07c022ffb46a44bf1acde314f') %>
     read_timeout: <%= ENV.fetch('LM_ASSISTANT_READ_TIMEOUT', 300) %>
+    callback_url: <%= ENV.fetch('LM_ASSISTANT_CALLBACK_URL', 'http://127.0.0.1:3000/api/v1/assistant/post_translation_callbacks') %>
+    webhook_secret: <%= ENV.fetch('LM_ASSISTANT_WEBHOOK_SECRET', '') %>
   # Analytics (Umami Cloud - free Hobby tier)
   analytics:
     # Only enabled in production (or when UMAMI_ENABLED=true explicitly set)

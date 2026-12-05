@@ -1,6 +1,8 @@
 # frozen_string_literal: true
 
 Rails.application.routes.draw do
+  mount ActionCable.server => "/cable"
+
   # Health check
   get "up" => "rails/health#show", as: :rails_health_check
   get "health", to: "home#spinup_status"
@@ -174,6 +176,10 @@ Rails.application.routes.draw do
   # API routes
   namespace :api do
     namespace :v1 do
+      namespace :assistant do
+        post "post_translation_callbacks", to: "post_translation_callbacks#create"
+      end
+
       # Authentication
       devise_for :users, path: "auth", skip: %i[omniauth_callbacks], controllers: {
         sessions: "api/v1/sessions",

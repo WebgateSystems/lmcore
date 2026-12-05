@@ -7,7 +7,7 @@ RSpec.describe TranslatePostMissingFieldsWorker, type: :worker do
   let(:post_record) { create(:post, author: author) }
 
   describe "#perform" do
-    it "stores assistant result on the dashboard job run" do
+    it "dispatches an assistant job and waits for webhook completion" do
       run = create(:dashboard_job_run,
         user: author,
         post: post_record,
@@ -24,27 +24,25 @@ RSpec.describe TranslatePostMissingFieldsWorker, type: :worker do
         })
       client = instance_double(Assistant::PostTranslationClient)
       allow(Assistant::PostTranslationClient).to receive(:new).and_return(client)
-      allow(client).to receive(:call).and_return(
-        "translations" => {
-          "en" => { "title" => "EN", "content_source" => "EN body" },
-          "uk" => { "title" => "UK", "content_source" => "UK body" }
-        },
-        "warnings" => []
-      )
+      allow(client).to receive(:enqueue).and_return("job_id" => "assistant-job-id", "status" => "queued")
 
       described_class.new.perform(author.id, post_record.id, run.id)
 
       run.reload
-      expect(run.status).to eq("completed")
-      expect(run.stage).to eq("finished")
-      expect(run.progress_current).to eq(2)
-      expect(run.payload.dig("result", "translations", "en", "title")).to eq("EN")
-      expect(client).to have_received(:call).with(hash_including(
+      expect(run.status).to eq("running")
+      expect(run.stage).to eq("waiting_assistant")
+      expect(run.payload["assistant_job_id"]).to eq("assistant-job-id")
+      expect(client).to have_received(:enqueue).with(hash_including(
         source_locale: "pl",
         target_locales: %w[en uk],
         content_format: "markdown",
         content: hash_including("title" => "Polski tytuł"),
-        metadata: hash_including(post_id: post_record.id, blog_user_id: author.id, requested_by_id: author.id)
+        metadata: hash_including(
+          post_id: post_record.id,
+          blog_user_id: author.id,
+          requested_by_id: author.id,
+          dashboard_job_run_id: run.id
+        )
       ))
     end
 
@@ -69,7 +67,7 @@ RSpec.describe TranslatePostMissingFieldsWorker, type: :worker do
         })
       client = instance_double(Assistant::PostTranslationClient)
       allow(Assistant::PostTranslationClient).to receive(:new).and_return(client)
-      allow(client).to receive(:call).and_raise(Assistant::PostTranslationClient::Error, "assistant timeout")
+      allow(client).to receive(:enqueue).and_raise(Assistant::PostTranslationClient::Error, "assistant timeout")
 
       expect {
         described_class.new.perform(author.id, post_record.id, run.id)

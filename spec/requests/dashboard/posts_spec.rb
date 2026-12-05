@@ -307,4 +307,49 @@ RSpec.describe "Dashboard::Posts", type: :request do
       expect(response).to have_http_status(:not_found)
     end
   end
+
+  describe "POST /api/v1/assistant/post_translation_callbacks" do
+    it "marks translation run completed from a signed assistant webhook" do
+      run = create(:dashboard_job_run,
+        user: author,
+        post: post_record,
+        job_type: "post_translation",
+        status: "running",
+        stage: "waiting_assistant",
+        payload: { "request" => { "target_locales" => %w[en] } })
+      body = {
+        assistant_job_id: "assistant-job-id",
+        status: "completed",
+        result: {
+          translations: {
+            en: { title: "EN", content_source: "EN body" }
+          },
+          warnings: []
+        },
+        model: "gpt-test",
+        metadata: { dashboard_job_run_id: run.id }
+      }.to_json
+      signature = OpenSSL::HMAC.hexdigest("SHA256", Settings.services.assistant.webhook_secret, body)
+
+      post api_v1_assistant_post_translation_callbacks_path,
+        params: body,
+        headers: {
+          "CONTENT_TYPE" => "application/json",
+          "X-LM-Assistant-Signature" => signature
+        }
+
+      expect(response).to have_http_status(:ok)
+      run.reload
+      expect(run.status).to eq("completed")
+      expect(run.payload.dig("result", "translations", "en", "title")).to eq("EN")
+    end
+
+    it "rejects unsigned assistant webhooks" do
+      post api_v1_assistant_post_translation_callbacks_path,
+        params: { status: "completed" }.to_json,
+        headers: { "CONTENT_TYPE" => "application/json" }
+
+      expect(response).to have_http_status(:unauthorized)
+    end
+  end
 end

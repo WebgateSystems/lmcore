@@ -57,7 +57,7 @@ async function translateMissing(root, button, status, sourceLocale, targetLocale
     const payload = await response.json()
     if (!response.ok) throw new Error(payload.error || payload.errors || 'Translation failed')
 
-    const result = await waitForTranslation(payload.data?.status_url)
+    const result = await waitForTranslation(payload.data)
     const translations = result.translations || {}
     applyTranslations(root, translations)
     const label = root.dataset.translationDoneLabel || 'Translations filled.'
@@ -71,23 +71,69 @@ async function translateMissing(root, button, status, sourceLocale, targetLocale
   }
 }
 
-async function waitForTranslation(statusUrl) {
+async function waitForTranslation(initialData) {
+  const statusUrl = initialData?.status_url
   if (!statusUrl) throw new Error('Translation status URL missing')
 
-  while (true) {
-    await delay(2500)
+  return new Promise((resolve, reject) => {
+    let settled = false
+    let pollTimer = null
+    let socket = null
 
-    const response = await fetch(statusUrl, {
-      method: 'GET',
-      headers: { 'Accept': 'application/json' }
-    })
-    const payload = await response.json()
-    if (!response.ok) throw new Error(payload.error || payload.errors || 'Translation failed')
+    const finish = (callback) => {
+      if (settled) return
+      settled = true
+      if (pollTimer) window.clearTimeout(pollTimer)
+      if (socket) socket.close()
+      callback()
+    }
 
-    const data = payload.data || {}
-    if (data.status === 'completed') return data
-    if (data.status === 'failed') throw new Error(data.error_message || 'Translation failed')
-  }
+    const handleStatus = (data) => {
+      if (data.status === 'completed') finish(() => resolve(data))
+      if (data.status === 'failed') finish(() => reject(new Error(data.error_message || 'Translation failed')))
+    }
+
+    const poll = async () => {
+      try {
+        const response = await fetch(statusUrl, {
+          method: 'GET',
+          headers: { 'Accept': 'application/json' }
+        })
+        const payload = await response.json()
+        if (!response.ok) throw new Error(payload.error || payload.errors || 'Translation failed')
+
+        handleStatus(payload.data || {})
+      } catch (error) {
+        finish(() => reject(error))
+      }
+
+      if (!settled) pollTimer = window.setTimeout(poll, 10000)
+    }
+
+    socket = subscribeToTranslation(initialData?.id, handleStatus)
+    pollTimer = window.setTimeout(poll, 10000)
+  })
+}
+
+function subscribeToTranslation(runId, onStatus) {
+  if (!runId || !window.WebSocket) return null
+
+  const protocol = window.location.protocol === 'https:' ? 'wss:' : 'ws:'
+  const socket = new WebSocket(`${protocol}//${window.location.host}/cable`)
+  const identifier = JSON.stringify({ channel: 'Dashboard::PostTranslationChannel', run_id: runId })
+
+  socket.addEventListener('open', () => {
+    socket.send(JSON.stringify({ command: 'subscribe', identifier }))
+  })
+
+  socket.addEventListener('message', (event) => {
+    const payload = JSON.parse(event.data)
+    if (!payload.message) return
+
+    onStatus(payload.message)
+  })
+
+  return socket
 }
 
 function delay(ms) {

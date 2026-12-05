@@ -10,14 +10,17 @@ module Assistant
 
     def initialize(base_url: Settings.services.assistant.endpoint,
                    token: Settings.services.assistant.token,
-                   read_timeout: Settings.services.assistant.read_timeout)
+                   read_timeout: Settings.services.assistant.read_timeout,
+                   callback_url: Settings.services.assistant.callback_url)
       @base_url = base_url.to_s.delete_suffix("/")
       @token = token.to_s.strip
       @read_timeout = read_timeout.to_i
+      @callback_url = callback_url.to_s
     end
 
-    def call(source_locale:, target_locales:, content:, content_format:, metadata: {})
+    def enqueue(source_locale:, target_locales:, content:, content_format:, metadata: {})
       raise Error, "LM_ASSISTANT_TOKEN is not configured" if @token.blank?
+      raise Error, "LM_ASSISTANT_CALLBACK_URL is not configured" if @callback_url.blank?
 
       response = Faraday.post("#{@base_url}#{ENDPOINT}") do |request|
         request.headers["Accept"] = "application/json"
@@ -29,7 +32,8 @@ module Assistant
           target_locales: target_locales,
           content: content,
           content_format: content_format,
-          metadata: metadata
+          metadata: metadata,
+          callback: { url: @callback_url }
         ).to_json
       end
 
@@ -40,14 +44,15 @@ module Assistant
 
     private
 
-    def request_body(source_locale:, target_locales:, content:, content_format:, metadata:)
+    def request_body(source_locale:, target_locales:, content:, content_format:, metadata:, callback:)
       {
         translation: {
           source_locale: source_locale,
           target_locales: target_locales,
           content_format: content_format.presence || "html",
           content: content,
-          metadata: metadata
+          metadata: metadata,
+          callback: callback
         }
       }
     end

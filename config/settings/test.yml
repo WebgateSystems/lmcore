@@ -17,3 +17,5 @@ services:
   assistant:
     endpoint: "http://assistant.test"
     token: "assistant-test-token"
+    callback_url: "http://core.test/api/v1/assistant/post_translation_callbacks"
+    webhook_secret: "assistant-webhook-test-secret"

@@ -12,3 +12,5 @@ services:
   assistant:
     endpoint: <%= ENV.fetch('LM_ASSISTANT_ENDPOINT', 'https://assistant.libremedia.org') %>
     token: <%= ENV.fetch('LM_ASSISTANT_TOKEN') { raise 'LM_ASSISTANT_TOKEN must be set in production' } %>
+    callback_url: <%= ENV.fetch('LM_ASSISTANT_CALLBACK_URL') { raise 'LM_ASSISTANT_CALLBACK_URL must be set in production' } %>
+    webhook_secret: <%= ENV.fetch('LM_ASSISTANT_WEBHOOK_SECRET') { raise 'LM_ASSISTANT_WEBHOOK_SECRET must be set in production' } %>
