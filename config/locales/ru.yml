@@ -1,0 +1,1230 @@
+---
+ru:
+  about:
+    description: We believe free expression is fundamental to democracy. In an era
+      of algorithmic censorship and platform lock-in, we provide a space where your
+      voice can be heard.
+    point1:
+      description: Clear, transparent moderation policies. No shadow bans, no algorithmic
+        suppression.
+      title: No Arbitrary Censorship
+    point2:
+      description: Full multilingual support. Reach audiences in Poland, Ukraine,
+        Lithuania, and beyond.
+      title: Global Reach
+    point3:
+      description: Built for journalists, veterans, activists, and anyone who values
+        truth and transparency.
+      title: Community First
+    title: Why LibreMedia?
+  activerecord:
+    attributes:
+      post:
+        content: Content
+        slug: Slug
+        status: Status
+        title: Title
+      user:
+        avatar: Avatar
+        bio: Bio
+        email: Email
+        first_name: First name
+        last_name: Last name
+        locale: Language
+        password: Password
+        timezone: Time zone
+        username: Username
+    errors:
+      models:
+        user:
+          attributes:
+            email:
+              taken: is already registered
+            username:
+              taken: is already taken
+    models:
+      category: Category
+      comment: Comment
+      page: Page
+      photo: Photo
+      post: Post
+      tag: Tag
+      user: User
+      video: Video
+  app_name: LibreMedia
+  auth:
+    current_password: Current password
+    current_password_hint: Only required when you choose a new password above.
+    display_name: Display name
+    email: Email
+    forgot_password: Forgot password?
+    have_account: Already have an account?
+    identity_fields_locked_hint: Only a super administrator can change your username.
+      It is tied to your account across the site.
+    invitation_intro: You were invited to join. Sign up using %{email} -- your team
+      role will be granted automatically.
+    leave_blank_if_unchanged: Leave blank if unchanged
+    multilingual_label: Multilingual field
+    multilingual_legend: This value is edited for the active interface language only.
+    new_password: New password
+    no_account: Don't have an account?
+    oauth_failed: Social login failed. Please try again.
+    or_continue_with: or Continue with
+    password: Password
+    password_confirmation: Confirm password
+    remember_me: Remember me
+    reset_password: Reset password
+    sign_in: Sign in
+    sign_in_with_apple: Continue with Apple
+    sign_in_with_facebook: Continue with Facebook
+    sign_in_with_google: Continue with Google
+    sign_out: Sign out
+    sign_up: Sign up
+    sign_up_with_apple: Sign up with Apple
+    sign_up_with_facebook: Sign up with Facebook
+    sign_up_with_google: Sign up with Google
+    sso_failed: SSO sign in failed.
+    sso_state_mismatch: Invalid SSO state. Please retry login.
+    sso_user_not_found: Could not map SSO user.
+    update_profile: Update profile
+  badges:
+    e2e_optional: E2E Encryption
+    no_lockin: No Lock-in
+    open_export: Open Export
+  carousel:
+    next: Next
+    prev: Previous
+  comments:
+    add_comment: Add comment
+    banned_from_blog: You are permanently banned from this blog.
+    confirm_email_required: Please confirm your email address to comment.
+    cta_login: or sign in
+    cta_signup: Want to comment? Create an account first — it only takes a moment.
+    cta_signup_button: Create account
+    disabled: Comments are disabled for this post.
+    guest_email: Your email
+    guest_name: Your name
+    no_comments: No comments yet. Be the first to comment!
+    pending_approval: Your comment is pending approval
+    posted: Thanks for your comment.
+    replies: "%{count} replies"
+    reply: Reply
+    your_comment: Your comment
+  common:
+    and: and
+    back: Back
+    cancel: Cancel
+    coming_soon: Coming soon
+    confirm_delete: Are you sure you want to delete this?
+    create: Create
+    delete: Delete
+    edit: Edit
+    'false': 'No'
+    loading: Loading...
+    next: Next
+    no_results: No results found
+    or: or
+    previous: Previous
+    save: Save
+    search: Search
+    'true': 'Yes'
+    update: Update
+  content:
+    related_video: Related video
+  cta:
+    choose_plan: Choose Plan
+    contact_sales: Contact Sales
+    get_started: Get Started Free
+    join_movement: Join the Movement
+    start_free: Start Free
+  dashboard:
+    a11y:
+      close: Закрыть
+      collapse_sidebar: Свернуть боковую панель
+      interface_language: Язык интерфейса
+      toggle_navigation: Переключить навигацию
+      toggle_theme: Переключить тему
+      user_menu: Меню пользователя
+    access_denied: У вас нет прав для доступа к панели.
+    audience:
+      already_banned: Banned
+      ban: Permanent ban
+      ban_action: Ban
+      commenters: Commenters
+      comments_count: Comments
+      heading: Subscribers and commenters
+      last_activity: Last activity
+      no_commenters: No commenters yet.
+      no_subscribers: No subscribers yet.
+      reason_placeholder: Reason for ban
+      search: Search
+      search_placeholder: Search by email, username, first name or last name
+      subscribed_at: Subscribed at
+      subscribers: Newsletter subscribers
+      trust: Trusted commenter
+      trust_action: Trust
+      trusted_state: Trusted
+      untrust_action: Revoke
+    audit_logs:
+      index:
+        empty: Записей журнала аудита не найдено.
+        filter_all: Все
+        filter_creates: Создания
+        filter_deletes: Удаления
+        filter_updates: Обновления
+      show:
+        back: Назад к журналу аудита
+        changes: Изменения
+    categories:
+      form:
+        category_type: Тип
+        create: Создать категорию
+        description_placeholder: Описание категории
+        name_placeholder: Название категории
+        no_parent: "— Нет (корень) —"
+        parent: Родительская категория
+        position: Позиция
+        position_placeholder: '0'
+        slug_placeholder: slug-kategorii
+        update: Обновить категорию
+      index:
+        back: Назад к категориям
+        empty: Категорий пока нет.
+        empty_cta: Создать первую категорию
+        general_type: Общая
+        new: Новая категория
+      types:
+        general: Общая
+        photos: Фото
+        posts: Посты
+        videos: Видео
+    comments:
+      index:
+        empty: Нет комментариев для модерации.
+        filter_all: Все
+        filter_approved: Одобрены
+        filter_pending: Ожидают
+        filter_spam: Спам
+      show:
+        author: Автор
+        back: Назад к комментариям
+        date: Дата
+        mark_spam: Пометить как спам
+        'on': 'On'
+        status: Статус
+        'true': Объект
+    common:
+      active: Активен
+      anonymous: Аноним
+      approve: Одобрить
+      cancel: Отмена
+      clear_filter: Сбросить фильтр
+      confirm_delete: Вы уверены?
+      confirm_delete_category: Это отвяжет все посты от этой категории. Вы уверены?
+      custom: Своя
+      delete: Удалить
+      delete_forever: Удалить навсегда
+      details: Подробности
+      edit: Редактировать
+      editor:
+        bold: Bold
+        bullet_list: Bullet list
+        h2: H2
+        h3: H3
+        italic: Italic
+        link: Link
+        link_prompt: Link prompt
+        ordered_list: Ordered list
+        quote: Quote
+        redo: Redo
+        source: Source
+        undo: Undo
+        unlink: Unlink
+      inactive: Неактивен
+      mark_spam: Пометить как спам
+      none: "—"
+      pin: Закрепить как Top
+      save: Save
+      save_order_failed: Не удалось сохранить порядок. Обновите страницу.
+      search_placeholder: Поиск по названию…
+      system: Система
+      table:
+        action: Действие
+        actions: Действия
+        author: Автор
+        category: Категория
+        comment: Комментарий
+        created: Создано
+        date: Дата
+        logo: Логотип
+        name: Название
+        'on': 'On'
+        parent: Родительская
+        posts: Посты
+        provider: Провайдер
+        published: Опубликовано
+        resource: Ресурс
+        slug: Slug
+        status: Статус
+        thumbnail: Thumbnail
+        title: Заголовок
+        'true': Объект
+        type: Тип
+        updated: Обновлено
+        url: URL
+        user: Пользователь
+      unpin: Открепить из Top
+    confirm:
+      default_message: Вы уверены, что хотите продолжить?
+      default_title: Подтвердите действие
+      photos:
+        detail: Это действие необратимо. Файл фото вместе со всеми комментариями и
+          ответами, реакциями, вложениями и связями с тегами будет окончательно удалён.
+        message: Вы собираетесь удалить «%{title}».
+        title: Удалить это фото навсегда?
+      posts:
+        detail: Это действие необратимо. Статья и всё, что с ней связано — комментарии
+          и ответы, реакции, встроенные изображения, документы-вложения и связи с
+          тегами — будет окончательно удалено.
+        message: Вы собираетесь удалить «%{title}».
+        title: Удалить эту статью навсегда?
+      videos:
+        detail: Это действие необратимо. Видео и всё, что с ним связано — комментарии
+          и ответы, реакции, вложения и связи с тегами — будет окончательно удалено.
+          Посты, созданные из этого видео, будут отвязаны, но сохранены.
+        message: Вы собираетесь удалить «%{title}».
+        title: Удалить это видео навсегда?
+    flash:
+      audience:
+        banned: User has been permanently banned from this blog.
+        trusted: User can now comment without premoderation.
+        untrusted: Trusted commenter permission has been revoked.
+      categories:
+        created: Категория успешно создана.
+        deleted: Категория удалена.
+        updated: Категория успешно обновлена.
+      comments:
+        deleted: Комментарий удален.
+        updated: Комментарий обновлен.
+      gallery:
+        created: Галерея успешно создана.
+        deleted: Галерея окончательно удалена.
+        pinned: Галерея закреплена как Top галерея.
+        unpinned: Галерея откреплена из Top.
+        updated: Галерея успешно обновлена.
+      pages:
+        created: Страница успешно создана.
+        trashed: Страница перемещена в корзину.
+        updated: Страница успешно обновлена.
+      partners:
+        created: Партнер успешно создан.
+        deleted: Партнер удален.
+        updated: Партнер успешно обновлен.
+      photos:
+        created: Фото успешно создано.
+        deleted: Фото окончательно удалено.
+        pinned: Фото закреплено как Top фото.
+        trashed: Фото перемещено в корзину.
+        unpinned: Фото откреплено из Top.
+        updated: Фото успешно обновлено.
+      posts:
+        created: Пост успешно создан.
+        deleted: Пост окончательно удален.
+        pinned: Пост закреплен как Top статья.
+        trashed: Пост перемещен в корзину.
+        unpinned: Пост откреплен из Top.
+        updated: Пост успешно обновлен.
+      tags:
+        created: Тег успешно создан.
+        deleted: Тег удален.
+        updated: Тег успешно обновлен.
+      videos:
+        create_post_enqueued: Создание черновика поста из субтитров добавлено в очередь.
+        created: Видео успешно создано.
+        deleted: Видео окончательно удалено.
+        pinned: Видео закреплено как Top видео.
+        sync_channel_missing: Сначала укажите URL YouTube в настройках блога.
+        sync_enqueued: Синхронизация YouTube добавлена в очередь.
+        trashed: Видео перемещено в корзину.
+        unpinned: Видео откреплено из Top.
+        updated: Видео успешно обновлено.
+    gallery:
+      form:
+        back_to_list: Назад к галерее
+        cancel: Отмена
+        category: Категория
+        create: Создать галерею
+        delete: Удалить
+        description: Описание
+        description_placeholder: Полное описание галереи...
+        no_category: "— Нет —"
+        optional: необязательно
+        published_at: Дата публикации
+        slug: Slug
+        slug_placeholder: slug-galerei
+        status: Статус
+        tags:
+          create_button: Добавить тег
+          create_failed: Не удалось создать тег.
+          empty_name: Введите название тега.
+          hint: Выберите существующие теги или быстро создайте новый.
+          label: Теги
+          placeholder: Название нового тега
+        title: Заголовок
+        title_placeholder: Заголовок галереи
+        update: Обновить галерею
+      index:
+        empty: Пока нет галерей.
+        empty_cta: Создать галерею
+        new: Новая галерея
+        table:
+          thumbnail: Миниатюра
+      photos:
+        cover_badge: Обложка
+        cover_set: Обложка галереи обновлена.
+        drag_hint: Перетаскивайте строки, чтобы менять порядок фото.
+        dropzone_hint: или нажмите и выберите изображения с диска
+        dropzone_title: Перетащите файлы сюда
+        empty: В этой галерее пока нет фото.
+        empty_upload: Выберите хотя бы одно изображение.
+        heic_converting: Конвертация превью HEIC...
+        heic_failed: Не удалось показать превью HEIC.
+        move_down: Опустить ниже
+        move_up: Поднять выше
+        partial_upload: Загружено %{created} фото, %{failed} с ошибкой.
+        photo_deleted: Фото удалено.
+        photo_updated: Фото обновлено.
+        section_title: Фото в галерее
+        set_cover: Сделать обложкой
+        sort_failed: Не удалось сохранить порядок.
+        sort_saved: Порядок сохранен.
+        sort_saving: Сохранение порядка...
+        table:
+          cover: Обложка
+          order: Порядок
+          preview: Превью
+          slug: Slug
+          title: Заголовок
+        upload_action: Загрузить выбранные файлы
+        upload_done: Загружено
+        upload_failed: Ошибка загрузки
+        upload_progress: Загрузка
+        uploaded: Загружено %{count} фото.
+    home:
+      drafts: Черновики
+      new_post: Новый пост
+      no_drafts: Черновиков нет.
+      no_posts: Пока нет постов. Создайте первый!
+      recent_posts: Недавние посты
+      stat_comments: Комментарии
+      stat_gallery: Stat gallery
+      stat_pages: Страницы
+      stat_photos: Фото
+      stat_posts: Посты
+      stat_videos: Видео
+      view_all: Все
+    locales:
+      names:
+        de: Deutsch
+        en: English
+        es: Espanol
+        fr: Francais
+        lt: Lietuviu
+        pl: Polski
+        ru: Русский
+        uk: Українська
+    menu:
+      flash:
+        failed: 'Failed to save menu: %{error}'
+        saved: Menu saved.
+      heading: Heading
+      hint: Hint
+      note: Note
+      path: Path
+      save: Save
+      types:
+        page: Page
+        static: Static
+      visible: Visible
+    moderator_required: Этот раздел требует прав модератора.
+    navigation:
+      audience: Audience
+      audit_log: Журнал аудита
+      categories: Категории
+      comments: Комментарии
+      dashboard: Панель
+      gallery: Галерея
+      menu: Menu
+      pages: Страницы
+      partners: Партнеры
+      photos: Фото
+      posts: Посты
+      tags: Теги
+      team: Команда
+      videos: Видео
+    page_titles:
+      audience: Audience
+      audit_log: Журнал аудита
+      audit_log_entry: Запись журнала аудита
+      categories: Категории
+      comment_detail: Детали комментария
+      comments_moderation: Модерация комментариев
+      dashboard: Панель
+      edit_category: Редактировать категорию
+      edit_gallery: Редактировать галерею
+      edit_page: Редактировать страницу
+      edit_partner: Редактировать партнера
+      edit_photo: Редактировать фото
+      edit_post: Редактировать пост
+      edit_tag: Редактировать тег
+      edit_video: Редактировать видео
+      gallery: Галерея
+      new_category: Новая категория
+      new_gallery: Новая галерея
+      new_page: Новая страница
+      new_partner: Новый партнер
+      new_photo: Новое фото
+      new_post: Новый пост
+      new_tag: Новый тег
+      new_video: Новое видео
+      pages: Страницы
+      partners: Партнеры
+      photos: Фото
+      post: Пост
+      posts: Посты
+      settings: Настройки блога
+      tags: Теги
+      team: Команда
+      videos: Видео
+    pages:
+      form:
+        about_hero_hint: About hero hint
+        content: Контент
+        content_placeholder: Текст страницы...
+        create: Создать страницу
+        meta_description: Meta-описание
+        meta_description_placeholder: SEO-описание
+        meta_title: Meta-заголовок
+        meta_title_placeholder: SEO-заголовок
+        page_type: Тип
+        show_in_menu: Показать в меню навигации
+        slug_placeholder: slug-stranicy
+        status: Статус
+        title_placeholder: Заголовок страницы
+        update: Обновить страницу
+      index:
+        back: Назад к страницам
+        empty: Страницы не найдены.
+        empty_cta: Создать первую страницу
+        new: Новая страница
+      page_types:
+        about: О нас
+        contact: Контакты
+        custom: Своя
+        privacy: Конфиденциальность
+        terms: Условия
+      statuses:
+        draft: Черновик
+        published: Опубликовано
+    partners:
+      form:
+        active: Активен
+        create: Создать партнёра
+        description_placeholder: Описание партнёра
+        logo_heading: Логотип
+        logo_hint: Укажите inline SVG или URL изображения (PNG, JPG и т.д.)
+        logo_svg: Логотип (inline SVG)
+        logo_svg_placeholder: "<svg>...</svg>"
+        logo_url: Логотип (URL изображения)
+        logo_url_placeholder: https://example.com/logo.png
+        name_placeholder: Название партнёра
+        preview_image: Предпросмотр логотипа
+        preview_svg: Предпросмотр SVG
+        slug_placeholder: slug-partnera
+        update: Обновить партнёра
+        url_label: URL
+        url_placeholder: https://partner-site.com
+      index:
+        back: Назад к партнёрам
+        empty: Партнёров пока нет.
+        empty_cta: Добавить первого партнёра
+        new: Новый партнёр
+    photos:
+      form:
+        alt_text: Альтернативный текст
+        alt_text_placeholder: Опишите изображение для доступности
+        back_to_list: Назад к фото
+        cancel: Отмена
+        category: Категория
+        create: Создать фото
+        delete: Удалить
+        delete_confirm: Вы уверены?
+        description: Описание
+        description_placeholder: Полное описание фото...
+        excerpt: Краткое описание
+        excerpt_placeholder: Краткое описание
+        image: Файл изображения
+        no_category: "— Нет —"
+        optional: необязательно
+        published_at: Дата публикации
+        required_hint: Обязателен только файл изображения. Остальные поля необязательны
+          — заполняйте по желанию.
+        slug: Slug
+        slug_placeholder: slug-foto
+        status: Статус
+        title: Заголовок
+        title_placeholder: Заголовок фото
+        update: Обновить фото
+      index:
+        empty: Фото не найдены.
+        empty_cta: Загрузить первое фото
+        new: Новое фото
+    posts:
+      form:
+        category: Категория
+        comments_enabled: Разрешить комментарии
+        content: Контент (%{lang})
+        content_format: Формат контента
+        content_format_hint: Выберите, как вы пишете исходник. Публичный блог всегда
+          показывает очищенный HTML.
+        content_placeholder: Текст поста...
+        create: Создать пост
+        documents: Документы
+        featured: Избранный
+        featured_image: Главное изображение
+        inline_images: Изображения в тексте
+        inline_images_hint: Перетаскивайте для изменения порядка. Нажмите «Вставить»,
+          чтобы добавить плейсхолдер в редактор.
+        insert_image: Вставить изображение
+        lead: Лид (%{lang})
+        lead_placeholder: Краткое описание
+        no_category: "— Нет —"
+        published_at: Дата публикации
+        publishing: Публикация
+        related_video: Related video
+        related_video_hint: Related video hint
+        related_video_url: Related video url
+        seo_description: SEO-описание (%{lang})
+        seo_description_placeholder: SEO-описание
+        seo_keywords: SEO-ключевые слова (%{lang})
+        seo_keywords_placeholder: слово1, слово2
+        slug_placeholder: slug-posta
+        source: Source
+        source_hint: Source hint
+        source_name: Source name
+        source_name_placeholder: Source name placeholder
+        source_url: Source url
+        status: Статус
+        subtitle: Подзаголовок (%{lang})
+        subtitle_placeholder: Краткий подзаголовок
+        switch_format_warning: Смена формата конвертирует контент. Часть форматирования
+          может быть потеряна. Продолжить?
+        title: Заголовок (%{lang})
+        title_placeholder: Заголовок поста
+        translate_missing: Заполнить пустые переводы
+        translation_done: 'Переводы заполнены:'
+        translation_loading: Перевожу...
+        translation_missing_source: В активном языке нет контента для перевода.
+        translation_nothing: Нет пустых языковых версий для заполнения.
+        update: Обновить пост
+        upload_document: Загрузить
+        upload_image: Загрузить
+      index:
+        back: Назад к постам
+        empty: Посты не найдены.
+        empty_cta: Создать первый пост
+        new: Новый пост
+    settings:
+      available_languages: Доступные языки
+      available_languages_hint: Отметьте все языки, на которых вы публикуете материалы.
+        Читатели и команда смогут переключаться между ними.
+      comments_moderation_heading: Comments moderation
+      comments_premoderation_hint: When enabled, comments are pending by default.
+        Trusted users can still post without premoderation.
+      comments_premoderation_label: Enable premoderation for comments
+      default_language: Язык по умолчанию
+      default_language_hint: Используется, если предпочтение посетителя не определено.
+        Доступны только языки, выбранные выше.
+      description: Описание
+      description_placeholder: Опишите ваш блог
+      facebook: Facebook
+      flash:
+        failed: 'Не удалось сохранить настройки: %{error}'
+        saved: Настройки успешно сохранены.
+      general: Общие
+      instagram: Instagram
+      locale_codes_hint: Коды языков через запятую
+      localization: Локализация
+      multilingual_label: Мультиязычное поле
+      multilingual_legend: Выделенные подписи переводятся и сохраняются только для
+        активного языка интерфейса.
+      save: Сохранить настройки
+      site_name: Название сайта
+      site_name_placeholder: Мой блог
+      social_add: Добавить ссылку
+      social_links: Социальные ссылки
+      social_links_hint: Добавляйте только профили, которые нужно показывать публично.
+        Перетащите, чтобы изменить порядок.
+      social_platform: Социальная сеть
+      social_remove: Удалить
+      tagline: Слоган
+      tagline_placeholder: Короткий слоган
+      theme: Тема
+      theme_hint: Имя папки темы Liquid
+      theme_unavailable: This theme is not available for your blog.
+      twitter: Twitter / X
+      youtube: YouTube
+      youtube_channel_url: YouTube channel URL (video sync)
+      youtube_channel_url_hint: Used when you run “Sync YouTube” in Videos (for example
+        https://www.youtube.com/@handle/videos).
+      youtube_integration:
+        age_acknowledged: I am at least 18 years old and I am allowed to use this
+          YouTube session for imports on this site.
+        age_required: Confirm the statement above before saving cookies.
+        fingerprint: Checksum %{fp}
+        intro: Age-restricted and signed-in content needs a Netscape cookies export
+          for youtube.com. It is encrypted in the database; Sidekiq jobs only receive
+          your user id and read credentials inside the worker. A temporary cookies
+          file is passed to yt-dlp (the process list shows a path, not the secret).
+        netscape_help: Export with a browser extension (for example “Get cookies.txt
+          LOCALLY”). The file must include youtube.com rows.
+        netscape_label: cookies.txt (Netscape format)
+        netscape_placeholder: "# Netscape HTTP Cookie File …"
+        not_stored: No session cookies — public limits apply; age-gated videos may
+          be skipped.
+        remove: Remove stored cookies
+        stored: Session cookies on file
+        title: YouTube session (yt-dlp)
+    tags:
+      form:
+        create: Создать тег
+        name_placeholder: Название тега
+        slug_placeholder: slug-tega
+        update: Обновить тег
+      index:
+        back: Назад к тегам
+        empty: Тегов пока нет.
+        empty_cta: Создать первый тег
+        new: Новый тег
+      picker:
+        create_failed: Не удалось создать тег.
+        create_label: Создать
+        empty_name: Введите название тега.
+        hint: Начните вводить для поиска. Enter добавляет существующий тег или создает
+          новый.
+        label: Теги
+        placeholder: Добавить тег...
+        remove_label: Удалить
+    team:
+      flash:
+        already_member: Этот пользователь уже в вашей команде.
+        cannot_remove_self: Вы не можете удалить себя из своего блога.
+        invalid_role: Эта роль не разрешена для команды блога.
+        invitation_cancelled: Приглашение отменено.
+        invitation_failed: 'Не удалось создать приглашение: %{error}'
+        invitation_resend_failed: Не удалось повторно отправить приглашение.
+        invitation_resent: Приглашение отправлено повторно.
+        invitation_sent: Приглашение отправлено на %{email}.
+        member_added: "%{email} добавлен(а) в команду."
+        member_removed: Соавтор удалён.
+        role_updated: Роль обновлена.
+        update_failed: 'Не удалось обновить роль: %{error}'
+      heading: Команда и права
+      intro: Пригласите соавторов по электронной почте. Существующие аккаунты добавляются
+        сразу; новые получают приглашение и заданную роль автоматически после регистрации.
+      invitations:
+        cancel: Отменить
+        confirm_cancel: Отменить это приглашение?
+        email: Email
+        expires_at: Действительно до
+        heading: Ожидающие приглашения (%{count})
+        resend: Отправить снова
+        role: Роль
+      invite:
+        email_label: Email
+        email_placeholder: person@example.com
+        heading: Пригласить участника
+        hint: Если пользователя ещё нет на платформе, будет отправлено приглашение.
+          Роль будет назначена автоматически после принятия и регистрации.
+        role_label: Роль в этом блоге
+        submit: Добавить
+      members:
+        confirm_remove: Удалить этого человека из команды?
+        email: Email
+        empty: Пока нет соавторов.
+        granted: Присоединился(лась)
+        heading: Участники команды (%{count})
+        remove: Удалить
+        role: Роль
+        user: Имя
+        you: Вы
+      role_descriptions:
+        contributor: Публикует собственные материалы в этом блоге и получает все права
+          модератора (комментарии, спам, баны).
+        editor: 'Редактирует материалы в этом блоге: исправляет ошибки в текстах автора
+          и соавторов.'
+        moderator: 'Модерирует комментарии в этом блоге: помечает спам, удаляет оскорбительный
+          контент, банит пользователей.'
+    user_menu:
+      admin_panel: Админ-панель
+      blog_settings: Настройки блога
+      my_blog: Мой блог
+      profile: Профиль
+      sign_out: Выйти
+    videos:
+      create_post:
+        action: Создать пост
+        confirm: Создать черновик поста из субтитров видео?
+        confirm_action: Создать черновик
+        confirm_detail: LibreMedia добавит фоновую задачу, загрузит субтитры и создаст
+          черновик поста, связанный с этим видео.
+        confirm_title: Создать пост из субтитров
+        status: Статус черновика
+      form:
+        category: Категория
+        create: Создать видео
+        current_video: Current video
+        description: Описание
+        description_placeholder: Полное описание видео...
+        excerpt_placeholder: Краткое описание
+        no_category: "— Нет —"
+        provider: Провайдер
+        provider_blank: Выберите провайдера
+        published_at: Дата публикации
+        slug_placeholder: slug-video
+        status: Статус
+        title_placeholder: Заголовок видео
+        update: Обновить видео
+        video_file: Video file
+        video_file_hint: Video file hint
+        video_url: URL видео
+        video_url_placeholder: https://youtube.com/watch?v=...
+      index:
+        back: Назад к видео
+        empty: Видео не найдены.
+        empty_cta: Добавить первое видео
+        new: Новое видео
+        stage_fallback: "—"
+      provider_options:
+        self_hosted: Свой хостинг
+        vimeo: Vimeo
+        youtube: YouTube
+      sync:
+        action: Синхронизировать YouTube
+        last_run: Последняя синхронизация YouTube
+        stage: Этап
+        stats: Статистика
+        status: Статус
+    workspace:
+      label: Label
+      my_blog: My blog
+      owner: Owner
+      switched: Dashboard workspace changed.
+      unavailable: You do not have access to that dashboard workspace.
+  date:
+    formats:
+      long: "%d %B %Y"
+      short: "%d %b %Y"
+  devise:
+    passwords:
+      new:
+        send_me_reset_password_instructions: Send me reset password instructions
+    registrations:
+      new:
+        minimum_password_length: Minimum password length
+      updated: Ваш обліковий запис успішно оновлено.
+  doorkeeper:
+    authorizations:
+      buttons:
+        authorize: Authorize access
+        deny: Cancel
+  errors:
+    admin_required: Admin access required
+    forbidden: Access denied
+    internal_error: Something went wrong
+    not_found: Page not found
+    super_admin_required: Super admin access required
+    unauthorized: You are not authorized to perform this action
+    validation_failed: Validation failed
+  faq:
+    q1:
+      answer: Correct. LibreMedia does not claim to be open source and does not use
+        an OSI-approved license. The code is public by design, not by obligation.
+      question: This is not open source!
+    q2:
+      answer: No. We do not mislabel the project, do not use open source licenses
+        deceptively, and do not restrict rights retroactively. Everything is explicit
+        from day one.
+      question: You're abusing the open source community?
+    q3:
+      answer: Because AGPL is incompatible with sustainable SaaS development and does
+        not effectively prevent commercial parasitism or service cloning.
+      question: Why not AGPL?
+    q4:
+      answer: Because hosting and operating the platform IS the product. LibreMedia
+        already provides a free non-commercial tier via the official SaaS. Self-hosting
+        or running your own service is outside the scope of permitted use.
+      question: Why can't I host this myself?
+    q5:
+      answer: Because transparency and quality benefit everyone. Contributors submit
+        changes knowingly and under clear terms.
+      question: Why allow pull requests if the product is commercial?
+    q6:
+      answer: Forking or modifying the code beyond evaluation or contribution purposes
+        requires a commercial license. Unauthorized use violates the license and applicable
+        law.
+      question: What if I fork it privately?
+    short_title: FAQ
+    subtitle: Answers to questions about LibreMedia's licensing and business model.
+    title: Frequently Asked Questions
+  features:
+    blog:
+      description: Create your own space with customizable themes. Import from WordPress,
+        export anytime.
+      title: Personal Blog
+    chat:
+      description: End-to-end encrypted messaging ready for the post-quantum era.
+      title: Secure Chat
+    forum:
+      description: Build communities around topics that matter. Moderation tools you
+        control.
+      title: Community Forum
+    live:
+      description: Broadcast live with viewer interaction and direct monetization
+        support.
+      title: Live Streaming
+    reputation:
+      description: Evidence-based accountability for public figures and organizations.
+      title: Reputation System
+    subtitle: A complete platform for bloggers, journalists, and content creators
+      who value freedom of expression.
+    title: Everything You Need to Tell Your Story
+    video:
+      description: Host your own videos or embed from YouTube and Vimeo. No algorithmic
+        suppression.
+      title: Video Hosting
+  footer:
+    accessibility: Accessibility
+    careers: Careers
+    careers_note: Careers — no open positions
+    company: Company
+    contact: Contact
+    docs: Documentation
+    legal: Legal
+    privacy: Privacy Policy
+    product: Product
+    rights: All rights reserved.
+    tagline: Free Speech, Free Media
+    terms: Terms of Service
+  hero:
+    subtitle: LibreMedia is an independent publishing platform where journalists,
+      veterans, and truth-seekers can share their stories without fear of censorship.
+    title: Your Voice. Your Platform. Your Freedom.
+    watch_video: Watch Introduction
+  license:
+    badge: SOURCE-AVAILABLE COMMERCIAL LICENSE (SACL-1.0)
+    can_audit: Conduct security audits and code reviews
+    can_contribute: Modify solely for the purpose of submitting contributions (pull
+      requests)
+    can_do_title: What You Can Do
+    can_evaluate: Run locally solely for evaluation and testing purposes
+    can_view: View and analyze the source code
+    cannot_commercial: Use for commercial purposes without a license
+    cannot_compete: Create competing products or services
+    cannot_do_title: What You CANNOT Do
+    cannot_redistribute: Redistribute, sublicense, or sell
+    cannot_saas: Offer as SaaS, hosted service, or platform
+    contact_text: 'For commercial licensing and legal inquiries:'
+    contact_title: Contact
+    contributions_text: Any contribution submitted to the project is licensed to the
+      Licensor on an exclusive, perpetual, irrevocable, worldwide, royalty-free basis.
+    contributions_title: Contributions
+    copyright_title: Copyright Notice
+    disclaimer: THIS SOFTWARE IS NOT OPEN SOURCE. The code is public for viewing,
+      but commercial use requires a separate license.
+    full_text_intro: 'The full license text is available in the source repository:'
+    full_text_title: Full License Text
+    jurisdiction_text: This License shall be governed by and construed in accordance
+      with the laws of England and Wales. Any disputes shall be subject to the exclusive
+      jurisdiction of the courts of England and Wales.
+    jurisdiction_title: Governing Law
+    not_opensource_text: This License does not grant any rights under any OSI-approved
+      open source license. No part of the Software is subject to automatic relicensing
+      or conversion to MIT, Apache, GPL, or any other open source license.
+    not_opensource_title: This is NOT Open Source
+    page_title: License — LibreMedia
+    summary_text: This software is made available under the terms of the Source-Available
+      Commercial License. The source code is public by design, but this is NOT open
+      source.
+    summary_title: License Summary
+    title: License
+    view_on_github: View LICENSE on GitHub
+    warranty_text: THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+      EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+      FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+    warranty_title: Disclaimer of Warranty
+  nav:
+    about: About
+    admin: Admin Panel
+    blog: Blog
+    contact: Contact
+    control_panel: Control Panel
+    dashboard: Dashboard
+    features: Features
+    home: Home
+    login: Log in
+    logout: Log out
+    menu: Menu
+    my_blog: My Blog
+    photos: Photos
+    pricing: Pricing
+    profile: Profile
+    register: Get Started
+    settings: Settings
+    stop_impersonating: Stop impersonating
+    videos: Videos
+  navigation:
+    main: Main navigation
+  notifications:
+    comment_reply:
+      message: "%{actor} replied to your comment"
+      title: New reply
+    mark_all_read: Mark all as read
+    new_comment:
+      message: "%{actor} commented on your %{content_type}"
+      title: New comment
+    new_donation:
+      message: You received a donation of %{amount}
+      title: New donation
+    new_follower:
+      message: "%{actor} started following you"
+      title: New follower
+    no_notifications: No notifications
+    post_published:
+      message: Your post has been published
+      title: Post published
+    title: Notifications
+  partners:
+    join_message: Join a community that supports its own media — no state propaganda,
+      no corrupt sponsors, no censorship.
+    subtitle: Free media means independent media. True independence requires financial
+      independence — supported by conscious audiences.
+    title: Partner Media and Opinion Leaders
+  photos:
+    description: Description
+    no_photos: No photos yet
+    title: Title
+    upload_photo: Upload photo
+  posts:
+    archived: Archived
+    category: Category
+    comments: "%{count} comments"
+    content: Content
+    create_post: Create post
+    draft: Draft
+    edit_post: Edit post
+    featured: Featured
+    no_posts: No posts yet
+    pending: Pending review
+    published: Published
+    published_at: Published at
+    reading_time: "%{minutes} min read"
+    related_posts: Related posts
+    status: Status
+    tags: Tags
+    title: Title
+    views: "%{count} views"
+  price_plans:
+    basic: Basic
+    disk_space: "%{size} storage"
+    enterprise: Enterprise
+    features:
+      analytics: Basic analytics
+      basic_themes: Basic themes
+      custom_theme: Custom theme
+      export_data: Export data
+      external_video: External video (YouTube, Vimeo)
+      google_analytics: Google Analytics integration
+      premium_themes: Premium themes
+      priority_support: Priority support
+      remove_branding: Remove branding
+      self_hosted_video: Self-hosted video
+      vanity_domain: Custom domain
+    free: Free
+    per_month: "/month"
+    per_year: "/year"
+    posts_limit: "%{count} posts/month"
+    professional: Professional
+    unlimited_posts: Unlimited posts
+  pricing:
+    basic:
+      analytics: Basic analytics
+      forum_write: Full forum access
+      live: Live streaming
+      name: Basic
+      posts: "%{count} posts/month"
+      storage: "%{size} storage"
+      themes: All basic themes
+    enterprise:
+      ai: AI assistant
+      custom_theme: Custom theme design
+      delegation: Role delegation
+      name: Enterprise
+      priority_support: Priority 1-day support
+      reputation: Reputation moderator
+      storage: "%{size} storage"
+      unlimited: Unlimited posts
+    free:
+      chat: Chat access
+      forum_read: Forum read access
+      name: Free
+      posts: "%{count} posts/month"
+      storage: "%{size} storage"
+      themes: Basic themes
+    per_month: "/mo"
+    popular: Most Popular
+    professional:
+      analytics: Full analytics
+      domain: Custom domain
+      export: Data export
+      name: Professional
+      posts: "%{count} posts/month"
+      storage: "%{size} storage"
+      support: 3-day support response
+      video: Self-hosted video
+    subtitle: Start free, scale when you need to. No hidden fees, no surprises.
+    title: Simple, Transparent Pricing
+  privacy:
+    admin_address: 'Address:'
+    admin_company: 'Company:'
+    admin_email: 'Email:'
+    admin_intro: 'The data controller is:'
+    admin_title: 2. Data Controller
+    changes_text: We reserve the right to modify this Privacy Policy. Users will be
+      notified of any changes through the Platform or by email.
+    changes_title: 11. Changes to Privacy Policy
+    contact_intro: 'For matters related to personal data protection, please contact
+      us:'
+    contact_title: 12. Contact
+    cookies_text: The Platform uses cookies to ensure proper functionality, remember
+      user preferences, and analyze traffic. Detailed information is available in
+      our Cookie Policy.
+    cookies_title: 10. Cookies
+    data_content: 'Content data:'
+    data_content_desc: published content, comments, user-submitted materials
+    data_identity: 'Identity data:'
+    data_identity_desc: name, email address, phone number
+    data_optional: 'Optional data:'
+    data_optional_desc: date of birth, user preferences
+    data_scope_intro: 'The Platform collects the following personal data:'
+    data_scope_title: 3. Data We Collect
+    data_technical: 'Technical data:'
+    data_technical_desc: IP address, browser type, device information, system logs
+    intro_text: The LibreMedia platform is operated by Webgate Systems LTD. This Privacy
+      Policy describes how we collect, use, and protect your personal data when using
+      the Platform.
+    intro_title: 1. Introduction
+    last_updated: 'Last updated: %{date}'
+    legal_basis_1: Performance of a contract (Art. 6(1)(b) GDPR)
+    legal_basis_2: User consent (Art. 6(1)(a) GDPR)
+    legal_basis_3: Legal obligation (Art. 6(1)(c) GDPR)
+    legal_basis_4: Legitimate interests of the controller (Art. 6(1)(f) GDPR)
+    legal_basis_intro: 'Personal data processing is based on:'
+    legal_basis_title: 5. Legal Basis for Processing
+    page_title: Privacy Policy — LibreMedia
+    purpose_1: Providing services through the Platform
+    purpose_2: Managing user accounts
+    purpose_3: Identity verification and access authorization
+    purpose_4: Communication with users (notifications, technical support)
+    purpose_5: Statistical analysis and Platform improvement
+    purpose_6: Compliance with legal obligations
+    purpose_7: Fraud prevention and abuse detection
+    purpose_intro: 'Personal data is processed for the following purposes:'
+    purpose_title: 4. Purpose of Data Processing
+    retention_1: The duration of active Platform use
+    retention_2: The period required by law (e.g., tax regulations, document archiving)
+    retention_3: Until consent is withdrawn or objection is raised (where applicable)
+    retention_intro: 'Personal data is retained for:'
+    retention_title: 7. Data Retention
+    right_access: Access your personal data
+    right_complaint: Lodge a complaint with a supervisory authority
+    right_erasure: Erase your data ("right to be forgotten")
+    right_objection: Object to processing
+    right_portability: Data portability
+    right_rectification: Rectify (correct) your data
+    right_restriction: Restrict processing
+    right_withdraw: Withdraw consent at any time
+    rights_intro: 'You have the right to:'
+    rights_title: 8. Your Rights
+    security_text: We implement appropriate technical and organizational measures
+      to ensure data security, including connection encryption (HTTPS), regular backups,
+      and access controls.
+    security_title: 9. Data Security
+    sharing_1: Technical service providers (hosting, analytics) acting as data processors
+    sharing_2: Public authorities under applicable laws
+    sharing_3: Business partners only with user consent
+    sharing_intro: 'Personal data may be shared with:'
+    sharing_title: 6. Data Sharing
+    title: Privacy Policy
+  site:
+    description: Independent multimedia publishing platform for free expression
+    title: LibreMedia — Free Speech, Free Media
+  sso_authorize:
+    footer_note: You can revoke this access later in your account settings.
+    page_title: Authorize access
+    redirect_label: Redirect URI
+    scopes:
+      email: Read your email address
+      offline_access: Maintain access when you are offline
+      openid: Verify your identity
+      profile: Read your basic profile
+    scopes_title: Requested permissions
+    subtitle: Review the permissions requested by this application.
+    title: Authorize access
+    unknown_app: Unknown application
+  subscriptions:
+    cancel: Cancel subscription
+    current_plan: Current plan
+    days_remaining: "%{count} days remaining"
+    downgrade: Downgrade
+    expires_at: Expires at
+    features: Features
+    upgrade: Upgrade
+  tagline: Your voice, your platform
+  theme:
+    toggle: Toggle dark mode
+  themes:
+    am:
+      comments:
+        banned_from_blog: You are permanently banned from this blog.
+      contact:
+        sent: Wiadomosc zostala wyslana.
+      content:
+        related_video: Related video
+      newsletter:
+        subscribed: Zapisano do newslettera.
+  time:
+    formats:
+      date_only: "%d %B %Y"
+      long: "%d %B %Y at %H:%M"
+      short: "%d %b %Y"
+  users:
+    edit_profile: Edit profile
+    followers: Followers
+    following: Following
+    notifications: Notifications
+    photos: Photos
+    posts: Posts
+    profile: Profile
+    settings: Settings
+    videos: Videos
+  video:
+    not_supported: Your browser does not support video playback.
+  videos:
+    create_video: Add video
+    description: Description
+    duration: Duration
+    no_videos: No videos yet
+    provider: Provider
+    self_hosted: Self-hosted
+    title: Title

@@ -17,7 +17,7 @@ set :tmp_dir, -> { shared_path.join("tmp") }
 
 # NVM / Node
 set :nvm_type, :user
-set :nvm_node, "v24.13.0"
+set :nvm_node, "v26.13.0"
 # yarn nie mapujemy, bo Yarn 3 jest uruchamiany przez corepack (shim), a nie globalny bin
 set :nvm_map_bins, %w[node npm]
 
@@ -70,7 +70,7 @@ namespace :node do
           # Aktywujemy konkretną wersję Yarn dla usera (w ramach tego Node z nvm)
           execute :corepack, "prepare yarn@#{fetch(:yarn_version)} --activate"
           # Szybki sanity-check do logów (ułatwia debug)
-          execute :yarn, "--version"
+          execute :corepack, "yarn --version"
         end
       end
     end
@@ -89,7 +89,7 @@ namespace :node do
           # Zalecane na deployu/CI:
           # --immutable: fail jeśli lockfile nie pasuje
           # Jeśli czasem generujesz lock na serwerze (nie polecam), zmień na zwykłe `yarn install`.
-          execute :yarn, "install --immutable"
+          execute :corepack, "yarn install --immutable"
         end
       end
     end

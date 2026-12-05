@@ -21,6 +21,7 @@
     "@tiptap/extension-image": "^2.7.4",
     "@tiptap/extension-link": "^2.7.4",
     "@tiptap/extension-placeholder": "^2.7.4",
+    "@tiptap/pm": "^2.7.4",
     "@tiptap/starter-kit": "^2.7.4",
     "bootstrap": "^5.3.8",
     "bootstrap-icons": "^1.13.1",

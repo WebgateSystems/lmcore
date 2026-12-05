@@ -1,502 +1,1232 @@
+---
 lt:
-  app_name: "LibreMedia"
-  tagline: "Tavo balsas, tavo platforma"
-
-  # Site metadata
-  site:
-    title: "LibreMedia — Žodžio laisvė, Laisva žiniasklaida"
-    description: "Nepriklausoma multimedijos platforma žodžio laisvei"
-
-  # Navigation
-  navigation:
-    main: "Pagrindinė navigacija"
-
-  nav:
-    home: "Pradžia"
-    features: "Funkcijos"
-    pricing: "Kainos"
-    about: "Apie mus"
-    blog: "Blogas"
-    videos: "Vaizdo įrašai"
-    photos: "Nuotraukos"
-    contact: "Kontaktai"
-    login: "Prisijungti"
-    logout: "Atsijungti"
-    register: "Pradėti"
-    profile: "Profilis"
-    settings: "Nustatymai"
-    dashboard: "Valdymo skydas"
-    control_panel: "Valdymo skydas"
-    my_blog: "Mano tinklaraštis"
-    admin: "Administravimo skydas"
-    menu: "Meniu"
-
-  # Theme
-  theme:
-    toggle: "Perjungti tamsų režimą"
-
-  # Hero section
-  hero:
-    title: "Tavo balsas. Tavo platforma. Tavo laisvė."
-    subtitle: "LibreMedia yra nepriklausoma publikavimo platforma, kurioje žurnalistai, veteranai ir tiesos ieškotojai gali dalintis savo istorijomis be cenzūros baimės."
-    watch_video: "Žiūrėti įvadą"
-
-  # Trust badges
-  badges:
-    open_export: "Atviras eksportas"
-    no_lockin: "Be priklausomybės"
-    e2e_optional: "E2E šifravimas"
-
-  # Call to actions
-  cta:
-    get_started: "Pradėti nemokamai"
-    join_movement: "Prisijunk prie judėjimo"
-    start_free: "Pradėti nemokamai"
-    choose_plan: "Pasirinkti planą"
-    contact_sales: "Susisiekti su pardavimais"
-
-  # Features section
-  features:
-    title: "Viskas, ko reikia tavo istorijai papasakoti"
-    subtitle: "Pilna platforma tinklaraštininkams, žurnalistams ir turinio kūrėjams, vertinantiems žodžio laisvę."
-    blog:
-      title: "Asmeninis tinklaraštis"
-      description: "Sukurk savo erdvę su pritaikomomis temomis. Importuok iš WordPress, eksportuok bet kada."
-    video:
-      title: "Vaizdo įrašų talpinimas"
-      description: "Talpink savo vaizdo įrašus arba įterpk iš YouTube ir Vimeo. Be algoritminio slopinimo."
-    forum:
-      title: "Bendruomenės forumas"
-      description: "Kurk bendruomenes aplink svarbias temas. Moderavimo įrankiai, kuriuos kontroliuoji tu."
-    chat:
-      title: "Saugus pokalbis"
-      description: "End-to-end šifruota komunikacija, paruošta postkvancinei erai."
-    live:
-      title: "Tiesioginės transliacijos"
-      description: "Transliuok gyvai su žiūrovų sąveika ir tiesioginiu monetizavimu."
-    reputation:
-      title: "Reputacijos sistema"
-      description: "Viešų asmenų ir organizacijų atskaitomybė, paremta įrodymais."
-
-  # Pricing section
-  pricing:
-    title: "Paprastos, skaidrios kainos"
-    subtitle: "Pradėk nemokamai, plėsk kai reikia. Be paslėptų mokesčių, be staigmenų."
-    per_month: "/mėn."
-    popular: "Populiariausias"
-    free:
-      name: "Nemokamas"
-      posts: "%{count} įrašų/mėn."
-      storage: "%{size} vietos"
-      themes: "Pagrindinės temos"
-      chat: "Pokalbių prieiga"
-      forum_read: "Forumo skaitymas"
-    basic:
-      name: "Bazinis"
-      posts: "%{count} įrašų/mėn."
-      storage: "%{size} vietos"
-      themes: "Visos pagrindinės temos"
-      analytics: "Pagrindinė analitika"
-      forum_write: "Pilna forumo prieiga"
-      live: "Tiesioginės transliacijos"
-    professional:
-      name: "Profesionalus"
-      posts: "%{count} įrašų/mėn."
-      storage: "%{size} vietos"
-      video: "Savas vaizdo talpinimas"
-      domain: "Sava domenė"
-      analytics: "Pilna analitika"
-      export: "Duomenų eksportas"
-      support: "Atsakymas per 3 dienas"
-    enterprise:
-      name: "Enterprise"
-      unlimited: "Neriboti įrašai"
-      storage: "%{size} vietos"
-      custom_theme: "Individualus temos dizainas"
-      delegation: "Vaidmenų delegavimas"
-      ai: "AI asistentas"
-      reputation: "Reputacijos moderatorius"
-      priority_support: "Prioritetinis palaikymas per 1 dieną"
-
-  # About section
   about:
-    title: "Kodėl LibreMedia?"
-    description: "Tikime, kad žodžio laisvė yra demokratijos pagrindas. Algoritminės cenzūros ir platformų priklausomybės eroje mes suteikiame erdvę, kurioje tavo balsas gali būti išgirstas."
+    description: Tikime, kad žodžio laisvė yra demokratijos pagrindas. Algoritminės
+      cenzūros ir platformų priklausomybės eroje mes suteikiame erdvę, kurioje tavo
+      balsas gali būti išgirstas.
     point1:
-      title: "Be savavališkos cenzūros"
-      description: "Skaidrios moderavimo taisyklės. Be tylių blokavimų, be algoritminio slopinimo."
+      description: Skaidrios moderavimo taisyklės. Be tylių blokavimų, be algoritminio
+        slopinimo.
+      title: Be savavališkos cenzūros
     point2:
-      title: "Globalus pasiekiamumas"
-      description: "Pilnas daugiakalbis palaikymas. Pasiekite auditoriją Lenkijoje, Ukrainoje, Lietuvoje ir toliau."
+      description: Pilnas daugiakalbis palaikymas. Pasiekite auditoriją Lenkijoje,
+        Ukrainoje, Lietuvoje ir toliau.
+      title: Globalus pasiekiamumas
     point3:
-      title: "Bendruomenė pirmiausiai"
-      description: "Sukurta žurnalistams, veteranams, aktyvistams ir visiems, kurie vertina tiesą ir skaidrumą."
-
-  # FAQ section
-  faq:
-    short_title: "DUK"
-    title: "Dažniausiai Užduodami Klausimai"
-    subtitle: "Atsakymai į klausimus apie LibreMedia licencijavimą ir verslo modelį."
-    q1:
-      question: "Tai nėra atviras kodas!"
-      answer: "Teisingai. LibreMedia neteigia, kad yra atviras kodas ir nenaudoja OSI patvirtintos licencijos. Kodas yra viešas dėl projektinio pasirinkimo, ne dėl teisinio įpareigojimo."
-    q2:
-      question: "Ar piktnaudžiaujate atviro kodo bendruomene?"
-      answer: "Ne. Neteisingai nežymime projekto, apgaulingai nenaudojame atviro kodo licencijų ir neatimame teisių atgaline data. Viskas aišku nuo pirmos dienos."
-    q3:
-      question: "Kodėl ne AGPL?"
-      answer: "Nes AGPL nesuderinama su tvaria SaaS plėtra ir efektyviai neužkerta kelio komerciniam parazitavimui ar paslaugų klonavimui."
-    q4:
-      question: "Kodėl negaliu pats talpinti?"
-      answer: "Nes platformos talpinimas ir valdymas YRA produktas. LibreMedia jau teikia nemokamą nekomercinį planą per oficialų SaaS. Savitalpinimas ar savos paslaugos teikimas viršija leistino naudojimo ribas."
-    q5:
-      question: "Kodėl priimat pull request'us, jei produktas komercinis?"
-      answer: "Nes skaidrumas ir kokybė naudingi visiems. Bendraautoriai teikia pakeitimus sąmoningai ir aiškiomis sąlygomis."
-    q6:
-      question: "O jei aš privatiai forksiu?"
-      answer: "Kodo forkavimas ar modifikavimas ne evailiavimo ar kontribucijos tikslais reikalauja komercinės licencijos. Neleistinas naudojimas pažeidžia licenciją ir galiojančius įstatymus."
-
-  # Partners section
-  partners:
-    title: "Partnerinė žiniasklaida ir nuomonės lyderiai"
-    subtitle: "Laisva žiniasklaida reiškia nepriklausomą žiniasklaidą. Tikra nepriklausomybė reikalauja finansinės nepriklausomybės — palaikomos sąmoningų skaitytojų."
-    join_message: "Prisijunk prie bendruomenės, kuri pati išlaiko savo žiniasklaidą — be valstybinės propagandos, be korumpuotų rėmėjų, be cenzūros."
-
-  # Carousel navigation
-  carousel:
-    prev: "Ankstesnis"
-    next: "Kitas"
-
-  # License page
-  license:
-    title: "Licencija"
-    page_title: "Licencija — LibreMedia"
-    badge: "SOURCE-AVAILABLE COMMERCIAL LICENSE (SACL-1.0)"
-    copyright_title: "Autorių teisių informacija"
-    summary_title: "Licencijos santrauka"
-    summary_text: "Ši programinė įranga teikiama pagal Source-Available Commercial License sąlygas. Šaltinio kodas yra viešas dėl projektinio pasirinkimo, bet tai NĖRA atviras kodas."
-    disclaimer: "ŠI PROGRAMINĖ ĮRANGA NĖRA ATVIRO KODO. Kodas viešas peržiūrai, bet komerciniam naudojimui reikalinga atskira licencija."
-    can_do_title: "Ką galite daryti"
-    can_view: "Peržiūrėti ir analizuoti šaltinio kodą"
-    can_evaluate: "Vykdyti lokaliai tik vertinimo ir testavimo tikslais"
-    can_audit: "Atlikti saugumo auditą ir kodo peržiūrą"
-    can_contribute: "Modifikuoti tik kontribucijos (pull request) pateikimo tikslais"
-    cannot_do_title: "Ko NEGALITE daryti"
-    cannot_commercial: "Naudoti komerciniais tikslais be licencijos"
-    cannot_saas: "Siūlyti kaip SaaS, talpinimo paslaugą ar platformą"
-    cannot_redistribute: "Platinti, sublicencijuoti ar parduoti"
-    cannot_compete: "Kurti konkuruojančių produktų ar paslaugų"
-    contributions_title: "Kontribucijos"
-    contributions_text: "Bet kokia kontribucija, pateikta projektui, licencijuojama Licenciarui išskirtinai, amžinai, neatšaukiamai, visame pasaulyje ir be autorinių atlyginimų."
-    not_opensource_title: "Tai NĖRA atviras kodas"
-    not_opensource_text: "Ši licencija nesuteikia jokių teisių pagal jokią OSI patvirtintą atviro kodo licenciją. Jokia programinės įrangos dalis nepriklauso automatiniam perlicencijavimui ar konversijai į MIT, Apache, GPL ar kitą atviro kodo licenciją."
-    warranty_title: "Garantijos atsisakymas"
-    warranty_text: 'PROGRAMINĖ ĮRANGA TEIKIAMA „TOKIA, KOKIA YRA", BE JOKIŲ GARANTIJŲ, TIESIOGINIŲ AR NUMANOMŲ, ĮSKAITANT GARANTIJAS DĖL TINKAMUMO PARDUOTI AR TINKAMUMO TAM TIKRAM TIKSLUI.'
-    jurisdiction_title: "Taikoma teisė"
-    jurisdiction_text: "Ši Licencija valdoma ir aiškinama pagal Anglijos ir Velso įstatymus. Visi ginčai priklauso išskirtinei Anglijos ir Velso teismų jurisdikcijai."
-    full_text_title: "Pilnas licencijos tekstas"
-    full_text_intro: "Pilnas licencijos tekstas prieinamas šaltinio saugykloje:"
-    view_on_github: "Žiūrėti LICENSE GitHub"
-    contact_title: "Kontaktai"
-    contact_text: "Komercinių licencijų ir teisinių klausimų:"
-
-  # Footer
-  footer:
-    tagline: "Žodžio laisvė, Laisva žiniasklaida"
-    product: "Produktas"
-    company: "Įmonė"
-    legal: "Teisinė info"
-    docs: "Dokumentacija"
-    contact: "Kontaktai"
-    careers: "Karjera"
-    careers_note: "Karjera — nėra atvirų pozicijų"
-    privacy: "Privatumo politika"
-    terms: "Naudojimosi sąlygos"
-    accessibility: "Prieinamumas"
-    rights: "Visos teisės saugomos."
-
-  # Video
-  video:
-    not_supported: "Jūsų naršyklė nepalaiko vaizdo įrašų atkūrimo."
-
-  # Common
-  common:
-    save: "Išsaugoti"
-    cancel: "Atšaukti"
-    delete: "Ištrinti"
-    edit: "Redaguoti"
-    create: "Sukurti"
-    update: "Atnaujinti"
-    back: "Atgal"
-    next: "Toliau"
-    previous: "Atgal"
-    search: "Ieškoti"
-    loading: "Kraunama..."
-    no_results: "Rezultatų nerasta"
-    confirm_delete: "Ar tikrai norite tai ištrinti?"
-    yes: "Taip"
-    no: "Ne"
-    or: "arba"
-    and: "ir"
-
-  # Authentication
-  auth:
-    sign_in: "Prisijungti"
-    sign_up: "Registruotis"
-    sign_out: "Atsijungti"
-    forgot_password: "Pamiršote slaptažodį?"
-    reset_password: "Atstatyti slaptažodį"
-    email: "El. paštas"
-    password: "Slaptažodis"
-    password_confirmation: "Patvirtinkite slaptažodį"
-    remember_me: "Prisiminti mane"
-    no_account: "Neturite paskyros?"
-    have_account: "Jau turite paskyrą?"
-    display_name: "Rodomas vardas"
-    multilingual_label: "Daugiakalbis laukas"
-    multilingual_legend: "Ši reikšmė saugoma tik aktyviai sąsajos kalbai."
-    identity_fields_locked_hint: "Naudotojo vardą (username) gali keisti tik superadministratorius — tai susiję su paskyra visoje svetainėje."
-    new_password: "Naujas slaptažodis"
-    leave_blank_if_unchanged: "Palikite tuščią, jei nekeičiate"
-    current_password: "Dabartinis slaptažodis"
-    current_password_hint: "Reikalingas tik jei aukščiau nustatote naują slaptažodį."
-    update_profile: "Atnaujinti profilį"
-    invitation_intro: "Jūs buvote pakviestas (-a) prisijungti. Registruokitės naudodami %{email} — komandos vaidmuo bus suteiktas automatiškai."
-
-  # User
-  users:
-    profile: "Profilis"
-    edit_profile: "Redaguoti profilį"
-    followers: "Sekėjai"
-    following: "Sekama"
-    posts: "Įrašai"
-    videos: "Vaizdo įrašai"
-    photos: "Nuotraukos"
-    settings: "Nustatymai"
-    notifications: "Pranešimai"
-
-  # Posts
-  posts:
-    title: "Pavadinimas"
-    content: "Turinys"
-    category: "Kategorija"
-    tags: "Žymos"
-    status: "Būsena"
-    published_at: "Paskelbta"
-    draft: "Juodraštis"
-    pending: "Laukia patvirtinimo"
-    published: "Paskelbta"
-    archived: "Archyvuota"
-    featured: "Išskirta"
-    reading_time: "%{minutes} min skaitymo"
-    views: "%{count} peržiūrų"
-    comments: "%{count} komentarų"
-    related_posts: "Susiję įrašai"
-    no_posts: "Įrašų dar nėra"
-    create_post: "Sukurti įrašą"
-    edit_post: "Redaguoti įrašą"
-
-  # Videos
-  videos:
-    title: "Pavadinimas"
-    description: "Aprašymas"
-    duration: "Trukmė"
-    provider: "Šaltinis"
-    self_hosted: "Savas talpinimas"
-    no_videos: "Vaizdo įrašų nėra"
-    create_video: "Pridėti vaizdo įrašą"
-
-  # Photos
-  photos:
-    title: "Pavadinimas"
-    description: "Aprašymas"
-    no_photos: "Nuotraukų nėra"
-    upload_photo: "Įkelti nuotrauką"
-
-  # Comments
-  comments:
-    add_comment: "Pridėti komentarą"
-    your_comment: "Jūsų komentaras"
-    guest_name: "Jūsų vardas"
-    guest_email: "Jūsų el. paštas"
-    reply: "Atsakyti"
-    replies: "%{count} atsakymų"
-    pending_approval: "Jūsų komentaras laukia patvirtinimo"
-    no_comments: "Komentarų nėra. Būkite pirmas!"
-
-  # Notifications
-  notifications:
-    title: "Pranešimai"
-    mark_all_read: "Pažymėti visus kaip skaitytus"
-    no_notifications: "Pranešimų nėra"
-    new_comment:
-      title: "Naujas komentaras"
-      message: "%{actor} pakomentavo jūsų %{content_type}"
-    comment_reply:
-      title: "Naujas atsakymas"
-      message: "%{actor} atsakė į jūsų komentarą"
-    new_follower:
-      title: "Naujas sekėjas"
-      message: "%{actor} pradėjo jus sekti"
-    new_donation:
-      title: "Nauja auka"
-      message: "Gavote auką: %{amount}"
-    post_published:
-      title: "Įrašas paskelbtas"
-      message: "Jūsų įrašas buvo paskelbtas"
-
-  # Subscriptions
-  subscriptions:
-    current_plan: "Dabartinis planas"
-    upgrade: "Pagerinti"
-    downgrade: "Pabloginti"
-    cancel: "Atšaukti prenumeratą"
-    expires_at: "Galiojimas baigiasi"
-    days_remaining: "Liko %{count} dienų"
-    features: "Funkcijos"
-
-  # Price plans
-  price_plans:
-    free: "Nemokamas"
-    basic: "Bazinis"
-    professional: "Profesionalus"
-    enterprise: "Enterprise"
-    per_month: "/mėnesį"
-    per_year: "/metus"
-    posts_limit: "%{count} įrašų/mėn."
-    unlimited_posts: "Neriboti įrašai"
-    disk_space: "%{size} vietos"
-    features:
-      basic_themes: "Pagrindinės temos"
-      premium_themes: "Premium temos"
-      custom_theme: "Individuali tema"
-      external_video: "Išorinis video (YouTube, Vimeo)"
-      self_hosted_video: "Savas video"
-      vanity_domain: "Sava domenė"
-      analytics: "Pagrindinė analitika"
-      google_analytics: "Google Analytics integracija"
-      export_data: "Duomenų eksportas"
-      remove_branding: "Pašalinti prekės ženklą"
-      priority_support: "Prioritetinis palaikymas"
-
-  # Errors
-  errors:
-    not_found: "Puslapis nerastas"
-    unauthorized: "Neturite teisių atlikti šį veiksmą"
-    forbidden: "Prieiga uždrausta"
-    internal_error: "Kažkas nepavyko"
-    validation_failed: "Tikrinimas nepavyko"
-
-  # Privacy Policy page
-  privacy:
-    title: "Privatumo politika"
-    page_title: "Privatumo politika — LibreMedia"
-    last_updated: "Paskutinis atnaujinimas: %{date}"
-    intro_title: "1. Įvadas"
-    intro_text: "LibreMedia platformą valdo Webgate Systems LTD. Ši Privatumo politika aprašo, kaip renkame, naudojame ir saugome jūsų asmens duomenis naudojant Platformą."
-    admin_title: "2. Duomenų valdytojas"
-    admin_intro: "Duomenų valdytojas yra:"
-    admin_company: "Įmonė:"
-    admin_address: "Adresas:"
-    admin_email: "El. paštas:"
-    data_scope_title: "3. Renkami duomenys"
-    data_scope_intro: "Platforma renka šiuos asmens duomenis:"
-    data_identity: "Tapatybės duomenys:"
-    data_identity_desc: "vardas, pavardė, el. pašto adresas, telefono numeris"
-    data_content: "Turinio duomenys:"
-    data_content_desc: "publikuotas turinys, komentarai, vartotojo pateikta medžiaga"
-    data_technical: "Techniniai duomenys:"
-    data_technical_desc: "IP adresas, naršyklės tipas, įrenginio informacija, sistemos žurnalai"
-    data_optional: "Neprivalomi duomenys:"
-    data_optional_desc: "gimimo data, vartotojo nuostatos"
-    purpose_title: "4. Duomenų tvarkymo tikslai"
-    purpose_intro: "Asmens duomenys tvarkomi šiais tikslais:"
-    purpose_1: "Paslaugų teikimas per Platformą"
-    purpose_2: "Vartotojų paskyrų valdymas"
-    purpose_3: "Tapatybės tikrinimas ir prieigos autorizacija"
-    purpose_4: "Komunikacija su vartotojais (pranešimai, techninė pagalba)"
-    purpose_5: "Statistinė analizė ir Platformos tobulinimas"
-    purpose_6: "Teisinių įsipareigojimų vykdymas"
-    purpose_7: "Sukčiavimo ir piktnaudžiavimo prevencija"
-    legal_basis_title: "5. Teisinis tvarkymo pagrindas"
-    legal_basis_intro: "Asmens duomenų tvarkymas grindžiamas:"
-    legal_basis_1: "Sutarties vykdymu (BDAR 6 str. 1 d. b punktas)"
-    legal_basis_2: "Vartotojo sutikimu (BDAR 6 str. 1 d. a punktas)"
-    legal_basis_3: "Teisine prievole (BDAR 6 str. 1 d. c punktas)"
-    legal_basis_4: "Teisėtais valdytojo interesais (BDAR 6 str. 1 d. f punktas)"
-    sharing_title: "6. Duomenų dalijimasis"
-    sharing_intro: "Asmens duomenys gali būti perduodami:"
-    sharing_1: "Techninių paslaugų teikėjams (prieglobos, analitikos), veikiantiems kaip duomenų tvarkytojai"
-    sharing_2: "Valstybės institucijoms pagal galiojančius įstatymus"
-    sharing_3: "Verslo partneriams tik gavus vartotojo sutikimą"
-    retention_title: "7. Duomenų saugojimas"
-    retention_intro: "Asmens duomenys saugomi:"
-    retention_1: "Aktyvaus Platformos naudojimo laikotarpiu"
-    retention_2: "Įstatymų nustatytą laikotarpį (mokesčių taisyklės, dokumentų archyvavimas)"
-    retention_3: "Iki sutikimo atšaukimo arba prieštaravimo pareiškimo (kai taikoma)"
-    rights_title: "8. Jūsų teisės"
-    rights_intro: "Jūs turite teisę:"
-    right_access: "Susipažinti su savo asmens duomenimis"
-    right_rectification: "Ištaisyti (patikslinti) duomenis"
-    right_erasure: "Ištrinti duomenis (\"teisė būti pamirštam\")"
-    right_restriction: "Apriboti tvarkymą"
-    right_portability: "Perkelti duomenis"
-    right_objection: "Nesutikti su tvarkymu"
-    right_withdraw: "Bet kada atšaukti sutikimą"
-    right_complaint: "Pateikti skundą priežiūros institucijai"
-    security_title: "9. Duomenų saugumas"
-    security_text: "Taikome tinkamas technines ir organizacines priemones duomenų saugumui užtikrinti, įskaitant ryšio šifravimą (HTTPS), reguliarias atsargines kopijas ir prieigos kontrolę."
-    cookies_title: "10. Slapukai"
-    cookies_text: "Platforma naudoja slapukus tinkamam veikimui užtikrinti, vartotojo nuostatoms įsiminti ir srautui analizuoti. Išsami informacija pateikta mūsų Slapukų politikoje."
-    changes_title: "11. Privatumo politikos pakeitimai"
-    changes_text: "Pasiliekame teisę keisti šią Privatumo politiką. Apie bet kokius pakeitimus vartotojai bus informuoti per Platformą arba el. paštu."
-    contact_title: "12. Kontaktai"
-    contact_intro: "Klausimais, susijusiais su asmens duomenų apsauga, susisiekite su mumis:"
-
-  # Time
-  time:
-    formats:
-      short: "%Y-%m-%d"
-      long: "%Y m. %B %d d. %H:%M"
-      date_only: "%Y m. %B %d d."
-
-  # Date
-  date:
-    formats:
-      short: "%Y-%m-%d"
-      long: "%Y m. %B %d d."
-
-  # ActiveRecord
+      description: Sukurta žurnalistams, veteranams, aktyvistams ir visiems, kurie
+        vertina tiesą ir skaidrumą.
+      title: Bendruomenė pirmiausiai
+    title: Kodėl LibreMedia?
   activerecord:
-    models:
-      user: "Vartotojas"
-      post: "Įrašas"
-      video: "Vaizdo įrašas"
-      photo: "Nuotrauka"
-      comment: "Komentaras"
-      category: "Kategorija"
-      tag: "Žyma"
-      page: "Puslapis"
     attributes:
-      user:
-        email: "El. paštas"
-        password: "Slaptažodis"
-        username: "Vartotojo vardas"
-        first_name: "Vardas"
-        last_name: "Pavardė"
-        locale: "Kalba"
-        timezone: "Laiko juosta"
-        bio: "Aprašymas"
       post:
-        title: "Pavadinimas"
-        content: "Turinys"
-        slug: "Slug"
-        status: "Būsena"
+        content: Turinys
+        slug: Slug
+        status: Būsena
+        title: Pavadinimas
+      user:
+        avatar: Avatar
+        bio: Aprašymas
+        email: El. paštas
+        first_name: Vardas
+        last_name: Pavardė
+        locale: Kalba
+        password: Slaptažodis
+        timezone: Laiko juosta
+        username: Vartotojo vardas
     errors:
       models:
         user:
           attributes:
             email:
-              taken: "jau užregistruotas"
+              taken: jau užregistruotas
             username:
-              taken: "jau užimtas"
+              taken: jau užimtas
+    models:
+      category: Kategorija
+      comment: Komentaras
+      page: Puslapis
+      photo: Nuotrauka
+      post: Įrašas
+      tag: Žyma
+      user: Vartotojas
+      video: Vaizdo įrašas
+  app_name: LibreMedia
+  auth:
+    current_password: Dabartinis slaptažodis
+    current_password_hint: Reikalingas tik jei aukščiau nustatote naują slaptažodį.
+    display_name: Rodomas vardas
+    email: El. paštas
+    forgot_password: Pamiršote slaptažodį?
+    have_account: Jau turite paskyrą?
+    identity_fields_locked_hint: Naudotojo vardą (username) gali keisti tik superadministratorius
+      — tai susiję su paskyra visoje svetainėje.
+    invitation_intro: Jūs buvote pakviestas (-a) prisijungti. Registruokitės naudodami
+      %{email} — komandos vaidmuo bus suteiktas automatiškai.
+    leave_blank_if_unchanged: Palikite tuščią, jei nekeičiate
+    multilingual_label: Daugiakalbis laukas
+    multilingual_legend: Ši reikšmė saugoma tik aktyviai sąsajos kalbai.
+    new_password: Naujas slaptažodis
+    no_account: Neturite paskyros?
+    oauth_failed: Social login failed. Please try again.
+    or_continue_with: or Continue with
+    password: Slaptažodis
+    password_confirmation: Patvirtinkite slaptažodį
+    remember_me: Prisiminti mane
+    reset_password: Atstatyti slaptažodį
+    sign_in: Prisijungti
+    sign_in_with_apple: Continue with Apple
+    sign_in_with_facebook: Continue with Facebook
+    sign_in_with_google: Continue with Google
+    sign_out: Atsijungti
+    sign_up: Registruotis
+    sign_up_with_apple: Sign up with Apple
+    sign_up_with_facebook: Sign up with Facebook
+    sign_up_with_google: Sign up with Google
+    sso_failed: SSO sign in failed.
+    sso_state_mismatch: Invalid SSO state. Please retry login.
+    sso_user_not_found: Could not map SSO user.
+    update_profile: Atnaujinti profilį
+  badges:
+    e2e_optional: E2E šifravimas
+    no_lockin: Be priklausomybės
+    open_export: Atviras eksportas
+  carousel:
+    next: Kitas
+    prev: Ankstesnis
+  comments:
+    add_comment: Pridėti komentarą
+    banned_from_blog: You are permanently banned from this blog.
+    confirm_email_required: Please confirm your email address to comment.
+    cta_login: or sign in
+    cta_signup: Want to comment? Create an account first — it only takes a moment.
+    cta_signup_button: Create account
+    disabled: Comments are disabled for this post.
+    guest_email: Jūsų el. paštas
+    guest_name: Jūsų vardas
+    no_comments: Komentarų nėra. Būkite pirmas!
+    pending_approval: Jūsų komentaras laukia patvirtinimo
+    posted: Thanks for your comment.
+    replies: "%{count} atsakymų"
+    reply: Atsakyti
+    your_comment: Jūsų komentaras
+  common:
+    and: ir
+    back: Atgal
+    cancel: Atšaukti
+    coming_soon: Coming soon
+    confirm_delete: Ar tikrai norite tai ištrinti?
+    create: Sukurti
+    delete: Ištrinti
+    edit: Redaguoti
+    'false': Ne
+    loading: Kraunama...
+    next: Toliau
+    no_results: Rezultatų nerasta
+    or: arba
+    previous: Atgal
+    save: Išsaugoti
+    search: Ieškoti
+    'true': Taip
+    update: Atnaujinti
+  content:
+    related_video: Related video
+  cta:
+    choose_plan: Pasirinkti planą
+    contact_sales: Susisiekti su pardavimais
+    get_started: Pradėti nemokamai
+    join_movement: Prisijunk prie judėjimo
+    start_free: Pradėti nemokamai
+  dashboard:
+    a11y:
+      close: Close
+      collapse_sidebar: Collapse sidebar
+      interface_language: Interface language
+      toggle_navigation: Toggle navigation
+      toggle_theme: Toggle theme
+      user_menu: User menu
+    access_denied: You don't have permission to access the dashboard.
+    audience:
+      already_banned: Banned
+      ban: Permanent ban
+      ban_action: Ban
+      commenters: Commenters
+      comments_count: Comments
+      heading: Subscribers and commenters
+      last_activity: Last activity
+      no_commenters: No commenters yet.
+      no_subscribers: No subscribers yet.
+      reason_placeholder: Reason for ban
+      search: Search
+      search_placeholder: Search by email, username, first name or last name
+      subscribed_at: Subscribed at
+      subscribers: Newsletter subscribers
+      trust: Trusted commenter
+      trust_action: Trust
+      trusted_state: Trusted
+      untrust_action: Revoke
+    audit_logs:
+      index:
+        empty: No audit log entries found.
+        filter_all: All
+        filter_creates: Creates
+        filter_deletes: Deletes
+        filter_updates: Updates
+      show:
+        back: Back to audit log
+        changes: Changes
+    categories:
+      form:
+        category_type: Type
+        create: Create category
+        description_placeholder: Category description
+        name_placeholder: Category name
+        no_parent: "— None (root) —"
+        parent: Parent category
+        position: Position
+        position_placeholder: '0'
+        slug_placeholder: category-slug
+        update: Update category
+      index:
+        back: Back to categories
+        empty: No categories yet.
+        empty_cta: Create your first category
+        general_type: General
+        new: New category
+      types:
+        general: General
+        photos: Photos
+        posts: Posts
+        videos: Videos
+    comments:
+      index:
+        empty: No comments to moderate.
+        filter_all: All
+        filter_approved: Approved
+        filter_pending: Pending
+        filter_spam: Spam
+      show:
+        author: Author
+        back: Back to comments
+        date: Date
+        mark_spam: Mark as spam
+        'on': 'On'
+        status: Status
+        'true': 'On'
+    common:
+      active: Active
+      anonymous: Anonymous
+      approve: Approve
+      cancel: Cancel
+      clear_filter: Clear filter
+      confirm_delete: Are you sure?
+      confirm_delete_category: This will unlink all posts from this category. Are
+        you sure?
+      custom: Custom
+      delete: Delete
+      delete_forever: Delete forever
+      details: Details
+      edit: Edit
+      editor:
+        bold: Bold
+        bullet_list: Bullet list
+        h2: H2
+        h3: H3
+        italic: Italic
+        link: Link
+        link_prompt: Link prompt
+        ordered_list: Ordered list
+        quote: Quote
+        redo: Redo
+        source: Source
+        undo: Undo
+        unlink: Unlink
+      inactive: Inactive
+      mark_spam: Mark spam
+      none: "—"
+      pin: Pin as Top
+      save: Save
+      save_order_failed: Failed to save order. Please refresh.
+      search_placeholder: Search by title…
+      system: System
+      table:
+        action: Action
+        actions: Actions
+        author: Author
+        category: Category
+        comment: Comment
+        created: Created
+        date: Date
+        logo: Logo
+        name: Name
+        'on': 'On'
+        parent: Parent
+        posts: Posts
+        provider: Provider
+        published: Published
+        resource: Resource
+        slug: Slug
+        status: Status
+        thumbnail: Thumbnail
+        title: Title
+        'true': 'On'
+        type: Type
+        updated: Updated
+        url: URL
+        user: User
+      unpin: Unpin from Top
+    confirm:
+      default_message: Are you sure you want to continue?
+      default_title: Confirm action
+      photos:
+        detail: This action is irreversible. The photo file along with all of its
+          comments and replies, reactions, attachments and tag associations will be
+          permanently removed.
+        message: You are about to delete "%{title}".
+        title: Delete this photo forever?
+      posts:
+        detail: This action is irreversible. The article and everything attached to
+          it — comments and replies, reactions, inline images and document attachments,
+          and tag associations — will be permanently removed.
+        message: You are about to delete "%{title}".
+        title: Delete this article forever?
+      videos:
+        detail: This action is irreversible. The video and everything attached to
+          it — comments and replies, reactions, attachments and tag associations —
+          will be permanently removed. Posts that were generated from this video will
+          be unlinked but kept.
+        message: You are about to delete "%{title}".
+        title: Delete this video forever?
+    flash:
+      audience:
+        banned: User has been permanently banned from this blog.
+        trusted: User can now comment without premoderation.
+        untrusted: Trusted commenter permission has been revoked.
+      categories:
+        created: Category created successfully.
+        deleted: Category deleted.
+        updated: Category updated successfully.
+      comments:
+        deleted: Comment deleted.
+        updated: Comment updated.
+      gallery:
+        created: Gallery created successfully.
+        deleted: Gallery permanently deleted.
+        pinned: Gallery pinned as Top gallery.
+        unpinned: Gallery unpinned from Top.
+        updated: Gallery updated successfully.
+      pages:
+        created: Page created successfully.
+        trashed: Page moved to trash.
+        updated: Page updated successfully.
+      partners:
+        created: Partner created successfully.
+        deleted: Partner deleted.
+        updated: Partner updated successfully.
+      photos:
+        created: Photo created successfully.
+        deleted: Photo permanently deleted.
+        pinned: Photo pinned as Top photo.
+        trashed: Photo moved to trash.
+        unpinned: Photo unpinned from Top.
+        updated: Photo updated successfully.
+      posts:
+        created: Post created successfully.
+        deleted: Post permanently deleted.
+        pinned: Post pinned as Top article.
+        trashed: Post moved to trash.
+        unpinned: Post unpinned from Top.
+        updated: Post updated successfully.
+      tags:
+        created: Tag created successfully.
+        deleted: Tag deleted.
+        updated: Tag updated successfully.
+      videos:
+        create_post_enqueued: Creating a draft post from subtitles has been queued.
+        created: Video created successfully.
+        deleted: Video permanently deleted.
+        pinned: Video pinned as Top video.
+        sync_channel_missing: Set your YouTube URL in blog settings first.
+        sync_enqueued: YouTube sync has been queued.
+        trashed: Video moved to trash.
+        unpinned: Video unpinned from Top.
+        updated: Video updated successfully.
+    gallery:
+      form:
+        back_to_list: Back to gallery
+        cancel: Cancel
+        category: Category
+        create: Create gallery
+        delete: Delete
+        description: Description
+        description_placeholder: Full gallery description...
+        no_category: "— None —"
+        optional: optional
+        published_at: Publish date
+        slug: Slug
+        slug_placeholder: gallery-url-slug
+        status: Status
+        tags:
+          create_button: Add tag
+          create_failed: Could not create tag.
+          empty_name: Enter a tag name.
+          hint: Select existing tags or quickly create a new one.
+          label: Tags
+          placeholder: New tag name
+        title: Title
+        title_placeholder: Gallery title
+        update: Update gallery
+      index:
+        empty: No galleries yet.
+        empty_cta: Create gallery
+        new: New gallery
+        table:
+          thumbnail: Thumbnail
+      photos:
+        cover_badge: Cover
+        cover_set: Cover photo updated.
+        drag_hint: Drag rows to reorder photos.
+        dropzone_hint: or click and choose images from disk
+        dropzone_title: Drag and drop files here
+        empty: This gallery does not have photos yet.
+        empty_upload: Choose at least one image to upload.
+        heic_converting: Converting HEIC preview...
+        heic_failed: Could not render HEIC preview.
+        move_down: Move down
+        move_up: Move up
+        partial_upload: Uploaded %{created} photos, %{failed} failed.
+        photo_deleted: Photo deleted.
+        photo_updated: Photo updated.
+        section_title: Photos in gallery
+        set_cover: Set as cover
+        sort_failed: Failed to save order.
+        sort_saved: Order saved.
+        sort_saving: Saving order...
+        table:
+          cover: Cover
+          order: Order
+          preview: Preview
+          slug: Slug
+          title: Title
+        upload_action: Upload selected files
+        upload_done: Uploaded
+        upload_failed: Upload failed
+        upload_progress: Uploading
+        uploaded: Uploaded %{count} photos.
+    home:
+      drafts: Drafts
+      new_post: New post
+      no_drafts: No drafts at the moment.
+      no_posts: No posts yet. Create your first post!
+      recent_posts: Recent posts
+      stat_comments: Comments
+      stat_gallery: Stat gallery
+      stat_pages: Pages
+      stat_photos: Photos
+      stat_posts: Posts
+      stat_videos: Videos
+      view_all: View all
+    locales:
+      names:
+        de: Deutsch
+        en: English
+        es: Espanol
+        fr: Francais
+        lt: Lietuviu
+        pl: Polski
+        ru: Русский
+        uk: Українська
+    menu:
+      flash:
+        failed: 'Failed to save menu: %{error}'
+        saved: Menu saved.
+      heading: Heading
+      hint: Hint
+      note: Note
+      path: Path
+      save: Save
+      types:
+        page: Page
+        static: Static
+      visible: Visible
+    moderator_required: This section requires moderator privileges.
+    navigation:
+      audience: Audience
+      audit_log: Audit log
+      categories: Categories
+      comments: Comments
+      dashboard: Dashboard
+      gallery: Gallery
+      menu: Menu
+      pages: Pages
+      partners: Partners
+      photos: Photos
+      posts: Posts
+      tags: Tags
+      team: Team
+      videos: Videos
+    page_titles:
+      audience: Audience
+      audit_log: Audit log
+      audit_log_entry: Audit log entry
+      categories: Categories
+      comment_detail: Comment detail
+      comments_moderation: Comments moderation
+      dashboard: Dashboard
+      edit_category: Edit category
+      edit_gallery: Edit gallery
+      edit_page: Edit page
+      edit_partner: Edit partner
+      edit_photo: Edit photo
+      edit_post: Edit post
+      edit_tag: Edit tag
+      edit_video: Edit video
+      gallery: Gallery
+      new_category: New category
+      new_gallery: New gallery
+      new_page: New page
+      new_partner: New partner
+      new_photo: New photo
+      new_post: New post
+      new_tag: New tag
+      new_video: New video
+      pages: Pages
+      partners: Partners
+      photos: Photos
+      post: Post
+      posts: Posts
+      settings: Blog settings
+      tags: Tags
+      team: Team
+      videos: Videos
+    pages:
+      form:
+        about_hero_hint: About hero hint
+        content: Content
+        content_placeholder: Page content...
+        create: Create page
+        meta_description: Meta description
+        meta_description_placeholder: SEO description
+        meta_title: Meta title
+        meta_title_placeholder: SEO title
+        page_type: Type
+        show_in_menu: Show in navigation menu
+        slug_placeholder: page-url-slug
+        status: Status
+        title_placeholder: Page title
+        update: Update page
+      index:
+        back: Back to pages
+        empty: No pages found.
+        empty_cta: Create your first page
+        new: New page
+      page_types:
+        about: About
+        contact: Contact
+        custom: Custom
+        privacy: Privacy
+        terms: Terms
+      statuses:
+        draft: Draft
+        published: Published
+    partners:
+      form:
+        active: Active
+        create: Create partner
+        description_placeholder: Partner description
+        logo_heading: Logo
+        logo_hint: Provide either an inline SVG or a URL to an image (PNG, JPG, etc.)
+        logo_svg: Logo (inline SVG)
+        logo_svg_placeholder: "<svg>...</svg>"
+        logo_url: Logo (image URL)
+        logo_url_placeholder: https://example.com/logo.png
+        name_placeholder: Partner name
+        preview_image: Current logo preview
+        preview_svg: Current SVG preview
+        slug_placeholder: partner-slug
+        update: Update partner
+        url_label: URL
+        url_placeholder: https://partner-website.com
+      index:
+        back: Back to partners
+        empty: No partners yet.
+        empty_cta: Add your first partner
+        new: New partner
+    photos:
+      form:
+        alt_text: Alt text
+        alt_text_placeholder: Describe the image for accessibility
+        back_to_list: Back to photos
+        cancel: Cancel
+        category: Category
+        create: Create photo
+        delete: Delete
+        delete_confirm: Are you sure?
+        description: Description
+        description_placeholder: Full photo description...
+        excerpt: Short description
+        excerpt_placeholder: Short description
+        image: Image file
+        no_category: "— None —"
+        optional: optional
+        published_at: Publish date
+        required_hint: Only the image file is required. All other fields are optional
+          — fill them in if you want to.
+        slug: Slug
+        slug_placeholder: photo-url-slug
+        status: Status
+        title: Title
+        title_placeholder: Photo title
+        update: Update photo
+      index:
+        empty: No photos found.
+        empty_cta: Upload your first photo
+        new: New photo
+    posts:
+      form:
+        category: Category
+        comments_enabled: Allow comments
+        content: Content (%{lang})
+        content_format: Content format
+        content_format_hint: Choose how you write the source. The platform always
+          renders sanitized HTML on the public blog.
+        content_placeholder: Write your post content...
+        create: Create post
+        documents: Documents
+        featured: Featured
+        featured_image: Featured image
+        inline_images: Inline images
+        inline_images_hint: Drag to reorder. Click 'Insert' to put a placeholder into
+          the editor.
+        insert_image: Insert image
+        lead: Lead (%{lang})
+        lead_placeholder: Short description
+        no_category: "— None —"
+        published_at: Publish date
+        publishing: Publishing
+        related_video: Related video
+        related_video_hint: Related video hint
+        related_video_url: Related video url
+        seo_description: SEO description (%{lang})
+        seo_description_placeholder: SEO description
+        seo_keywords: SEO keywords (%{lang})
+        seo_keywords_placeholder: keyword1, keyword2
+        slug_placeholder: post-url-slug
+        source: Source
+        source_hint: Source hint
+        source_name: Source name
+        source_name_placeholder: Source name placeholder
+        source_url: Source url
+        status: Status
+        subtitle: Subtitle (%{lang})
+        subtitle_placeholder: Short subtitle
+        switch_format_warning: Switching format will convert your content. Some formatting
+          may be lost. Continue?
+        title: Title (%{lang})
+        title_placeholder: Post title
+        translate_missing: Fill empty translations
+        translation_done: 'Translations filled:'
+        translation_loading: Translating...
+        translation_missing_source: The active language has no content to translate.
+        translation_nothing: There are no empty language versions to fill.
+        update: Update post
+        upload_document: Upload
+        upload_image: Upload
+      index:
+        back: Back to posts
+        empty: No posts found.
+        empty_cta: Create your first post
+        new: New post
+    settings:
+      available_languages: Available languages
+      available_languages_hint: Pick every language your blog publishes content in.
+        Visitors and your team will be able to switch between them.
+      comments_moderation_heading: Comments moderation
+      comments_premoderation_hint: When enabled, comments are pending by default.
+        Trusted users can still post without premoderation.
+      comments_premoderation_label: Enable premoderation for comments
+      default_language: Default language
+      default_language_hint: Used when no preference is detected. Only languages selected
+        above are listed.
+      description: Description
+      description_placeholder: Describe your blog
+      facebook: Facebook
+      flash:
+        failed: 'Failed to save settings: %{error}'
+        saved: Settings saved successfully.
+      general: General
+      instagram: Instagram
+      locale_codes_hint: Comma-separated locale codes
+      localization: Localization
+      multilingual_label: Multilingual field
+      multilingual_legend: Highlighted labels are translated and saved only for the
+        active interface language.
+      save: Save settings
+      site_name: Site name
+      site_name_placeholder: My blog
+      social_add: Add social link
+      social_links: Social links
+      social_links_hint: Add only the social profiles you want to show publicly. Drag
+        to reorder them.
+      social_platform: Social network
+      social_remove: Remove
+      tagline: Tagline
+      tagline_placeholder: A short tagline
+      theme: Theme
+      theme_hint: Folder name of the Liquid theme to use
+      theme_unavailable: This theme is not available for your blog.
+      twitter: Twitter / X
+      youtube: YouTube (public link)
+      youtube_channel_url: YouTube channel URL (video sync)
+      youtube_channel_url_hint: Used when you run “Sync YouTube” in Videos (for example
+        https://www.youtube.com/@handle/videos).
+      youtube_integration:
+        age_acknowledged: I am at least 18 years old and I am allowed to use this
+          YouTube session for imports on this site.
+        age_required: Confirm the statement above before saving cookies.
+        fingerprint: Checksum %{fp}
+        intro: Age-restricted and signed-in content needs a Netscape cookies export
+          for youtube.com. It is encrypted in the database; Sidekiq jobs only receive
+          your user id and read credentials inside the worker. A temporary cookies
+          file is passed to yt-dlp (the process list shows a path, not the secret).
+        netscape_help: Export with a browser extension (for example “Get cookies.txt
+          LOCALLY”). The file must include youtube.com rows.
+        netscape_label: cookies.txt (Netscape format)
+        netscape_placeholder: "# Netscape HTTP Cookie File …"
+        not_stored: No session cookies — public limits apply; age-gated videos may
+          be skipped.
+        remove: Remove stored cookies
+        stored: Session cookies on file
+        title: YouTube session (yt-dlp)
+    tags:
+      form:
+        create: Create tag
+        name_placeholder: Tag name
+        slug_placeholder: tag-slug
+        update: Update tag
+      index:
+        back: Back to tags
+        empty: No tags yet.
+        empty_cta: Create your first tag
+        new: New tag
+      picker:
+        create_failed: Could not create tag.
+        create_label: Create
+        empty_name: Enter a tag name.
+        hint: Type to search. Press Enter to add an existing tag or create a new one.
+        label: Tags
+        placeholder: Add tag...
+        remove_label: Remove
+    team:
+      flash:
+        already_member: This user is already on your team.
+        cannot_remove_self: You cannot remove yourself from your own blog.
+        invalid_role: That role is not allowed for blog teams.
+        invitation_cancelled: Invitation cancelled.
+        invitation_failed: 'Could not create invitation: %{error}'
+        invitation_resend_failed: Invitation could not be resent.
+        invitation_resent: Invitation resent.
+        invitation_sent: Invitation sent to %{email}.
+        member_added: "%{email} has been added to your team."
+        member_removed: Collaborator removed.
+        role_updated: Role updated.
+        update_failed: 'Could not update role: %{error}'
+      heading: Team & permissions
+      intro: Invite collaborators by email. Existing accounts are added immediately;
+        new emails receive an invitation and gain the assigned role automatically
+        when they register.
+      invitations:
+        cancel: Cancel
+        confirm_cancel: Cancel this invitation?
+        email: Email
+        expires_at: Expires
+        heading: Pending invitations (%{count})
+        resend: Resend
+        role: Role
+      invite:
+        email_label: Email
+        email_placeholder: person@example.com
+        heading: Invite a teammate
+        hint: If the user is not yet on the platform an invitation email will be sent.
+          The role is granted as soon as they accept and register.
+        role_label: Role on this blog
+        submit: Add
+      members:
+        confirm_remove: Remove this person from the team?
+        email: Email
+        empty: No collaborators yet.
+        granted: Joined
+        heading: Team members (%{count})
+        remove: Remove
+        role: Role
+        user: Name
+        you: You
+      role_descriptions:
+        contributor: Publishes their own posts on this blog and gets all moderator
+          powers (comments, spam, bans).
+        editor: 'Edits content on this blog: corrects mistakes in posts written by
+          you and your contributors.'
+        moderator: 'Moderates comments on this blog: marks spam, removes abusive content,
+          bans users.'
+    user_menu:
+      admin_panel: Admin panel
+      blog_settings: Blog settings
+      my_blog: My blog
+      profile: Profile
+      sign_out: Sign out
+    videos:
+      create_post:
+        action: Create post
+        confirm: Create draft post from video subtitles?
+        confirm_action: Create draft
+        confirm_detail: LibreMedia will queue a background job that downloads subtitles
+          and creates a draft post linked to this video.
+        confirm_title: Create post from subtitles
+        status: Post draft job
+      form:
+        category: Category
+        create: Create video
+        current_video: Current video
+        description: Description
+        description_placeholder: Full video description...
+        excerpt_placeholder: Short description
+        no_category: "— None —"
+        provider: Provider
+        provider_blank: Select provider
+        published_at: Publish date
+        slug_placeholder: video-url-slug
+        status: Status
+        title_placeholder: Video title
+        update: Update video
+        video_file: Video file
+        video_file_hint: Video file hint
+        video_url: Video URL
+        video_url_placeholder: https://youtube.com/watch?v=...
+      index:
+        back: Back to videos
+        empty: No videos found.
+        empty_cta: Add your first video
+        new: New video
+        stage_fallback: "—"
+      provider_options:
+        self_hosted: Self-hosted
+        vimeo: Vimeo
+        youtube: YouTube
+      sync:
+        action: Sync YouTube
+        last_run: Last YouTube sync
+        stage: Stage
+        stats: Stats
+        status: Status
+    workspace:
+      label: Label
+      my_blog: My blog
+      owner: Owner
+      switched: Dashboard workspace changed.
+      unavailable: You do not have access to that dashboard workspace.
+  date:
+    formats:
+      long: "%Y m. %B %d d."
+      short: "%Y-%m-%d"
+  devise:
+    passwords:
+      new:
+        send_me_reset_password_instructions: Send me reset password instructions
+    registrations:
+      new:
+        minimum_password_length: Minimum password length
+      updated: Ваш обліковий запис успішно оновлено.
+  doorkeeper:
+    authorizations:
+      buttons:
+        authorize: Authorize access
+        deny: Cancel
+  errors:
+    admin_required: Admin access required
+    forbidden: Prieiga uždrausta
+    internal_error: Kažkas nepavyko
+    not_found: Puslapis nerastas
+    super_admin_required: Super admin access required
+    unauthorized: Neturite teisių atlikti šį veiksmą
+    validation_failed: Tikrinimas nepavyko
+  faq:
+    q1:
+      answer: Teisingai. LibreMedia neteigia, kad yra atviras kodas ir nenaudoja OSI
+        patvirtintos licencijos. Kodas yra viešas dėl projektinio pasirinkimo, ne
+        dėl teisinio įpareigojimo.
+      question: Tai nėra atviras kodas!
+    q2:
+      answer: Ne. Neteisingai nežymime projekto, apgaulingai nenaudojame atviro kodo
+        licencijų ir neatimame teisių atgaline data. Viskas aišku nuo pirmos dienos.
+      question: Ar piktnaudžiaujate atviro kodo bendruomene?
+    q3:
+      answer: Nes AGPL nesuderinama su tvaria SaaS plėtra ir efektyviai neužkerta
+        kelio komerciniam parazitavimui ar paslaugų klonavimui.
+      question: Kodėl ne AGPL?
+    q4:
+      answer: Nes platformos talpinimas ir valdymas YRA produktas. LibreMedia jau
+        teikia nemokamą nekomercinį planą per oficialų SaaS. Savitalpinimas ar savos
+        paslaugos teikimas viršija leistino naudojimo ribas.
+      question: Kodėl negaliu pats talpinti?
+    q5:
+      answer: Nes skaidrumas ir kokybė naudingi visiems. Bendraautoriai teikia pakeitimus
+        sąmoningai ir aiškiomis sąlygomis.
+      question: Kodėl priimat pull request'us, jei produktas komercinis?
+    q6:
+      answer: Kodo forkavimas ar modifikavimas ne evailiavimo ar kontribucijos tikslais
+        reikalauja komercinės licencijos. Neleistinas naudojimas pažeidžia licenciją
+        ir galiojančius įstatymus.
+      question: O jei aš privatiai forksiu?
+    short_title: DUK
+    subtitle: Atsakymai į klausimus apie LibreMedia licencijavimą ir verslo modelį.
+    title: Dažniausiai Užduodami Klausimai
+  features:
+    blog:
+      description: Sukurk savo erdvę su pritaikomomis temomis. Importuok iš WordPress,
+        eksportuok bet kada.
+      title: Asmeninis tinklaraštis
+    chat:
+      description: End-to-end šifruota komunikacija, paruošta postkvancinei erai.
+      title: Saugus pokalbis
+    forum:
+      description: Kurk bendruomenes aplink svarbias temas. Moderavimo įrankiai, kuriuos
+        kontroliuoji tu.
+      title: Bendruomenės forumas
+    live:
+      description: Transliuok gyvai su žiūrovų sąveika ir tiesioginiu monetizavimu.
+      title: Tiesioginės transliacijos
+    reputation:
+      description: Viešų asmenų ir organizacijų atskaitomybė, paremta įrodymais.
+      title: Reputacijos sistema
+    subtitle: Pilna platforma tinklaraštininkams, žurnalistams ir turinio kūrėjams,
+      vertinantiems žodžio laisvę.
+    title: Viskas, ko reikia tavo istorijai papasakoti
+    video:
+      description: Talpink savo vaizdo įrašus arba įterpk iš YouTube ir Vimeo. Be
+        algoritminio slopinimo.
+      title: Vaizdo įrašų talpinimas
+  footer:
+    accessibility: Prieinamumas
+    careers: Karjera
+    careers_note: Karjera — nėra atvirų pozicijų
+    company: Įmonė
+    contact: Kontaktai
+    docs: Dokumentacija
+    legal: Teisinė info
+    privacy: Privatumo politika
+    product: Produktas
+    rights: Visos teisės saugomos.
+    tagline: Žodžio laisvė, Laisva žiniasklaida
+    terms: Naudojimosi sąlygos
+  hero:
+    subtitle: LibreMedia yra nepriklausoma publikavimo platforma, kurioje žurnalistai,
+      veteranai ir tiesos ieškotojai gali dalintis savo istorijomis be cenzūros baimės.
+    title: Tavo balsas. Tavo platforma. Tavo laisvė.
+    watch_video: Žiūrėti įvadą
+  license:
+    badge: SOURCE-AVAILABLE COMMERCIAL LICENSE (SACL-1.0)
+    can_audit: Atlikti saugumo auditą ir kodo peržiūrą
+    can_contribute: Modifikuoti tik kontribucijos (pull request) pateikimo tikslais
+    can_do_title: Ką galite daryti
+    can_evaluate: Vykdyti lokaliai tik vertinimo ir testavimo tikslais
+    can_view: Peržiūrėti ir analizuoti šaltinio kodą
+    cannot_commercial: Naudoti komerciniais tikslais be licencijos
+    cannot_compete: Kurti konkuruojančių produktų ar paslaugų
+    cannot_do_title: Ko NEGALITE daryti
+    cannot_redistribute: Platinti, sublicencijuoti ar parduoti
+    cannot_saas: Siūlyti kaip SaaS, talpinimo paslaugą ar platformą
+    contact_text: 'Komercinių licencijų ir teisinių klausimų:'
+    contact_title: Kontaktai
+    contributions_text: Bet kokia kontribucija, pateikta projektui, licencijuojama
+      Licenciarui išskirtinai, amžinai, neatšaukiamai, visame pasaulyje ir be autorinių
+      atlyginimų.
+    contributions_title: Kontribucijos
+    copyright_title: Autorių teisių informacija
+    disclaimer: ŠI PROGRAMINĖ ĮRANGA NĖRA ATVIRO KODO. Kodas viešas peržiūrai, bet
+      komerciniam naudojimui reikalinga atskira licencija.
+    full_text_intro: 'Pilnas licencijos tekstas prieinamas šaltinio saugykloje:'
+    full_text_title: Pilnas licencijos tekstas
+    jurisdiction_text: Ši Licencija valdoma ir aiškinama pagal Anglijos ir Velso įstatymus.
+      Visi ginčai priklauso išskirtinei Anglijos ir Velso teismų jurisdikcijai.
+    jurisdiction_title: Taikoma teisė
+    not_opensource_text: Ši licencija nesuteikia jokių teisių pagal jokią OSI patvirtintą
+      atviro kodo licenciją. Jokia programinės įrangos dalis nepriklauso automatiniam
+      perlicencijavimui ar konversijai į MIT, Apache, GPL ar kitą atviro kodo licenciją.
+    not_opensource_title: Tai NĖRA atviras kodas
+    page_title: Licencija — LibreMedia
+    summary_text: Ši programinė įranga teikiama pagal Source-Available Commercial
+      License sąlygas. Šaltinio kodas yra viešas dėl projektinio pasirinkimo, bet
+      tai NĖRA atviras kodas.
+    summary_title: Licencijos santrauka
+    title: Licencija
+    view_on_github: Žiūrėti LICENSE GitHub
+    warranty_text: PROGRAMINĖ ĮRANGA TEIKIAMA „TOKIA, KOKIA YRA", BE JOKIŲ GARANTIJŲ,
+      TIESIOGINIŲ AR NUMANOMŲ, ĮSKAITANT GARANTIJAS DĖL TINKAMUMO PARDUOTI AR TINKAMUMO
+      TAM TIKRAM TIKSLUI.
+    warranty_title: Garantijos atsisakymas
+  nav:
+    about: Apie mus
+    admin: Administravimo skydas
+    blog: Blogas
+    contact: Kontaktai
+    control_panel: Valdymo skydas
+    dashboard: Valdymo skydas
+    features: Funkcijos
+    home: Pradžia
+    login: Prisijungti
+    logout: Atsijungti
+    menu: Meniu
+    my_blog: Mano tinklaraštis
+    photos: Nuotraukos
+    pricing: Kainos
+    profile: Profilis
+    register: Pradėti
+    settings: Nustatymai
+    stop_impersonating: Stop impersonating
+    videos: Vaizdo įrašai
+  navigation:
+    main: Pagrindinė navigacija
+  notifications:
+    comment_reply:
+      message: "%{actor} atsakė į jūsų komentarą"
+      title: Naujas atsakymas
+    mark_all_read: Pažymėti visus kaip skaitytus
+    new_comment:
+      message: "%{actor} pakomentavo jūsų %{content_type}"
+      title: Naujas komentaras
+    new_donation:
+      message: 'Gavote auką: %{amount}'
+      title: Nauja auka
+    new_follower:
+      message: "%{actor} pradėjo jus sekti"
+      title: Naujas sekėjas
+    no_notifications: Pranešimų nėra
+    post_published:
+      message: Jūsų įrašas buvo paskelbtas
+      title: Įrašas paskelbtas
+    title: Pranešimai
+  partners:
+    join_message: Prisijunk prie bendruomenės, kuri pati išlaiko savo žiniasklaidą
+      — be valstybinės propagandos, be korumpuotų rėmėjų, be cenzūros.
+    subtitle: Laisva žiniasklaida reiškia nepriklausomą žiniasklaidą. Tikra nepriklausomybė
+      reikalauja finansinės nepriklausomybės — palaikomos sąmoningų skaitytojų.
+    title: Partnerinė žiniasklaida ir nuomonės lyderiai
+  photos:
+    description: Aprašymas
+    no_photos: Nuotraukų nėra
+    title: Pavadinimas
+    upload_photo: Įkelti nuotrauką
+  posts:
+    archived: Archyvuota
+    category: Kategorija
+    comments: "%{count} komentarų"
+    content: Turinys
+    create_post: Sukurti įrašą
+    draft: Juodraštis
+    edit_post: Redaguoti įrašą
+    featured: Išskirta
+    no_posts: Įrašų dar nėra
+    pending: Laukia patvirtinimo
+    published: Paskelbta
+    published_at: Paskelbta
+    reading_time: "%{minutes} min skaitymo"
+    related_posts: Susiję įrašai
+    status: Būsena
+    tags: Žymos
+    title: Pavadinimas
+    views: "%{count} peržiūrų"
+  price_plans:
+    basic: Bazinis
+    disk_space: "%{size} vietos"
+    enterprise: Enterprise
+    features:
+      analytics: Pagrindinė analitika
+      basic_themes: Pagrindinės temos
+      custom_theme: Individuali tema
+      export_data: Duomenų eksportas
+      external_video: Išorinis video (YouTube, Vimeo)
+      google_analytics: Google Analytics integracija
+      premium_themes: Premium temos
+      priority_support: Prioritetinis palaikymas
+      remove_branding: Pašalinti prekės ženklą
+      self_hosted_video: Savas video
+      vanity_domain: Sava domenė
+    free: Nemokamas
+    per_month: "/mėnesį"
+    per_year: "/metus"
+    posts_limit: "%{count} įrašų/mėn."
+    professional: Profesionalus
+    unlimited_posts: Neriboti įrašai
+  pricing:
+    basic:
+      analytics: Pagrindinė analitika
+      forum_write: Pilna forumo prieiga
+      live: Tiesioginės transliacijos
+      name: Bazinis
+      posts: "%{count} įrašų/mėn."
+      storage: "%{size} vietos"
+      themes: Visos pagrindinės temos
+    enterprise:
+      ai: AI asistentas
+      custom_theme: Individualus temos dizainas
+      delegation: Vaidmenų delegavimas
+      name: Enterprise
+      priority_support: Prioritetinis palaikymas per 1 dieną
+      reputation: Reputacijos moderatorius
+      storage: "%{size} vietos"
+      unlimited: Neriboti įrašai
+    free:
+      chat: Pokalbių prieiga
+      forum_read: Forumo skaitymas
+      name: Nemokamas
+      posts: "%{count} įrašų/mėn."
+      storage: "%{size} vietos"
+      themes: Pagrindinės temos
+    per_month: "/mėn."
+    popular: Populiariausias
+    professional:
+      analytics: Pilna analitika
+      domain: Sava domenė
+      export: Duomenų eksportas
+      name: Profesionalus
+      posts: "%{count} įrašų/mėn."
+      storage: "%{size} vietos"
+      support: Atsakymas per 3 dienas
+      video: Savas vaizdo talpinimas
+    subtitle: Pradėk nemokamai, plėsk kai reikia. Be paslėptų mokesčių, be staigmenų.
+    title: Paprastos, skaidrios kainos
+  privacy:
+    admin_address: 'Adresas:'
+    admin_company: 'Įmonė:'
+    admin_email: 'El. paštas:'
+    admin_intro: 'Duomenų valdytojas yra:'
+    admin_title: 2. Duomenų valdytojas
+    changes_text: Pasiliekame teisę keisti šią Privatumo politiką. Apie bet kokius
+      pakeitimus vartotojai bus informuoti per Platformą arba el. paštu.
+    changes_title: 11. Privatumo politikos pakeitimai
+    contact_intro: 'Klausimais, susijusiais su asmens duomenų apsauga, susisiekite
+      su mumis:'
+    contact_title: 12. Kontaktai
+    cookies_text: Platforma naudoja slapukus tinkamam veikimui užtikrinti, vartotojo
+      nuostatoms įsiminti ir srautui analizuoti. Išsami informacija pateikta mūsų
+      Slapukų politikoje.
+    cookies_title: 10. Slapukai
+    data_content: 'Turinio duomenys:'
+    data_content_desc: publikuotas turinys, komentarai, vartotojo pateikta medžiaga
+    data_identity: 'Tapatybės duomenys:'
+    data_identity_desc: vardas, pavardė, el. pašto adresas, telefono numeris
+    data_optional: 'Neprivalomi duomenys:'
+    data_optional_desc: gimimo data, vartotojo nuostatos
+    data_scope_intro: 'Platforma renka šiuos asmens duomenis:'
+    data_scope_title: 3. Renkami duomenys
+    data_technical: 'Techniniai duomenys:'
+    data_technical_desc: IP adresas, naršyklės tipas, įrenginio informacija, sistemos
+      žurnalai
+    intro_text: LibreMedia platformą valdo Webgate Systems LTD. Ši Privatumo politika
+      aprašo, kaip renkame, naudojame ir saugome jūsų asmens duomenis naudojant Platformą.
+    intro_title: 1. Įvadas
+    last_updated: 'Paskutinis atnaujinimas: %{date}'
+    legal_basis_1: Sutarties vykdymu (BDAR 6 str. 1 d. b punktas)
+    legal_basis_2: Vartotojo sutikimu (BDAR 6 str. 1 d. a punktas)
+    legal_basis_3: Teisine prievole (BDAR 6 str. 1 d. c punktas)
+    legal_basis_4: Teisėtais valdytojo interesais (BDAR 6 str. 1 d. f punktas)
+    legal_basis_intro: 'Asmens duomenų tvarkymas grindžiamas:'
+    legal_basis_title: 5. Teisinis tvarkymo pagrindas
+    page_title: Privatumo politika — LibreMedia
+    purpose_1: Paslaugų teikimas per Platformą
+    purpose_2: Vartotojų paskyrų valdymas
+    purpose_3: Tapatybės tikrinimas ir prieigos autorizacija
+    purpose_4: Komunikacija su vartotojais (pranešimai, techninė pagalba)
+    purpose_5: Statistinė analizė ir Platformos tobulinimas
+    purpose_6: Teisinių įsipareigojimų vykdymas
+    purpose_7: Sukčiavimo ir piktnaudžiavimo prevencija
+    purpose_intro: 'Asmens duomenys tvarkomi šiais tikslais:'
+    purpose_title: 4. Duomenų tvarkymo tikslai
+    retention_1: Aktyvaus Platformos naudojimo laikotarpiu
+    retention_2: Įstatymų nustatytą laikotarpį (mokesčių taisyklės, dokumentų archyvavimas)
+    retention_3: Iki sutikimo atšaukimo arba prieštaravimo pareiškimo (kai taikoma)
+    retention_intro: 'Asmens duomenys saugomi:'
+    retention_title: 7. Duomenų saugojimas
+    right_access: Susipažinti su savo asmens duomenimis
+    right_complaint: Pateikti skundą priežiūros institucijai
+    right_erasure: Ištrinti duomenis ("teisė būti pamirštam")
+    right_objection: Nesutikti su tvarkymu
+    right_portability: Perkelti duomenis
+    right_rectification: Ištaisyti (patikslinti) duomenis
+    right_restriction: Apriboti tvarkymą
+    right_withdraw: Bet kada atšaukti sutikimą
+    rights_intro: 'Jūs turite teisę:'
+    rights_title: 8. Jūsų teisės
+    security_text: Taikome tinkamas technines ir organizacines priemones duomenų saugumui
+      užtikrinti, įskaitant ryšio šifravimą (HTTPS), reguliarias atsargines kopijas
+      ir prieigos kontrolę.
+    security_title: 9. Duomenų saugumas
+    sharing_1: Techninių paslaugų teikėjams (prieglobos, analitikos), veikiantiems
+      kaip duomenų tvarkytojai
+    sharing_2: Valstybės institucijoms pagal galiojančius įstatymus
+    sharing_3: Verslo partneriams tik gavus vartotojo sutikimą
+    sharing_intro: 'Asmens duomenys gali būti perduodami:'
+    sharing_title: 6. Duomenų dalijimasis
+    title: Privatumo politika
+  site:
+    description: Nepriklausoma multimedijos platforma žodžio laisvei
+    title: LibreMedia — Žodžio laisvė, Laisva žiniasklaida
+  sso_authorize:
+    footer_note: You can revoke this access later in your account settings.
+    page_title: Authorize access
+    redirect_label: Redirect URI
+    scopes:
+      email: Read your email address
+      offline_access: Maintain access when you are offline
+      openid: Verify your identity
+      profile: Read your basic profile
+    scopes_title: Requested permissions
+    subtitle: Review the permissions requested by this application.
+    title: Authorize access
+    unknown_app: Unknown application
+  subscriptions:
+    cancel: Atšaukti prenumeratą
+    current_plan: Dabartinis planas
+    days_remaining: Liko %{count} dienų
+    downgrade: Pabloginti
+    expires_at: Galiojimas baigiasi
+    features: Funkcijos
+    upgrade: Pagerinti
+  tagline: Tavo balsas, tavo platforma
+  theme:
+    toggle: Perjungti tamsų režimą
+  themes:
+    am:
+      comments:
+        banned_from_blog: You are permanently banned from this blog.
+      contact:
+        sent: Wiadomosc zostala wyslana.
+      content:
+        related_video: Related video
+      newsletter:
+        subscribed: Zapisano do newslettera.
+  time:
+    formats:
+      date_only: "%Y m. %B %d d."
+      long: "%Y m. %B %d d. %H:%M"
+      short: "%Y-%m-%d"
+  users:
+    edit_profile: Redaguoti profilį
+    followers: Sekėjai
+    following: Sekama
+    notifications: Pranešimai
+    photos: Nuotraukos
+    posts: Įrašai
+    profile: Profilis
+    settings: Nustatymai
+    videos: Vaizdo įrašai
+  video:
+    not_supported: Jūsų naršyklė nepalaiko vaizdo įrašų atkūrimo.
+  videos:
+    create_video: Pridėti vaizdo įrašą
+    description: Aprašymas
+    duration: Trukmė
+    no_videos: Vaizdo įrašų nėra
+    provider: Šaltinis
+    self_hosted: Savas talpinimas
+    title: Pavadinimas

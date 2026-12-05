@@ -1,518 +1,1227 @@
+---
 uk:
-  app_name: "LibreMedia"
-  tagline: "Твій голос, твоя платформа"
-
-  # Site metadata
-  site:
-    title: "LibreMedia — Свобода Слова, Вільні Медіа"
-    description: "Незалежна мультимедійна платформа для свободи вираження"
-
-  # Navigation
-  navigation:
-    main: "Головна навігація"
-
-  nav:
-    home: "Головна"
-    features: "Функції"
-    pricing: "Ціни"
-    about: "Про нас"
-    blog: "Блог"
-    videos: "Відео"
-    photos: "Фото"
-    contact: "Контакти"
-    login: "Увійти"
-    logout: "Вийти"
-    register: "Почати"
-    profile: "Профіль"
-    settings: "Налаштування"
-    dashboard: "Панель"
-    control_panel: "Панель керування"
-    my_blog: "Мій блог"
-    admin: "Панель адміністратора"
-    menu: "Меню"
-
-  # Theme
-  theme:
-    toggle: "Переключити темну тему"
-
-  # Hero section
-  hero:
-    title: "Твій Голос. Твоя Платформа. Твоя Свобода."
-    subtitle: "LibreMedia — це незалежна платформа публікацій, де журналісти, ветерани та шукачі правди можуть ділитися своїми історіями без страху перед цензурою."
-    watch_video: "Дивитись вступ"
-
-  # Trust badges
-  badges:
-    open_export: "Відкритий експорт"
-    no_lockin: "Без залежності"
-    e2e_optional: "E2E шифрування"
-
-  # Call to actions
-  cta:
-    get_started: "Почати безкоштовно"
-    join_movement: "Приєднатися до руху"
-    start_free: "Почати безкоштовно"
-    choose_plan: "Обрати план"
-    contact_sales: "Зв'язатися з продажами"
-
-  # Features section
-  features:
-    title: "Все, що потрібно для вашої історії"
-    subtitle: "Повна платформа для блогерів, журналістів та творців контенту, які цінують свободу слова."
-    blog:
-      title: "Особистий Блог"
-      description: "Створіть власний простір з налаштовуваними темами. Імпортуйте з WordPress, експортуйте будь-коли."
-    video:
-      title: "Відео Хостинг"
-      description: "Розміщуйте власне відео або вбудовуйте з YouTube та Vimeo. Без алгоритмічного придушення."
-    forum:
-      title: "Форум Спільноти"
-      description: "Будуйте спільноти навколо важливих тем. Інструменти модерації під вашим контролем."
-    chat:
-      title: "Безпечний Чат"
-      description: "Наскрізне шифрування, готове до пост-квантової ери."
-    live:
-      title: "Прямі Трансляції"
-      description: "Транслюйте наживо з взаємодією глядачів та прямою монетизацією."
-    reputation:
-      title: "Система Репутації"
-      description: "Відповідальність публічних осіб та організацій на основі доказів."
-
-  # Pricing section
-  pricing:
-    title: "Простий, Прозорий Прайс"
-    subtitle: "Почніть безкоштовно, масштабуйте коли потрібно. Без прихованих платежів."
-    per_month: "/міс."
-    popular: "Найпопулярніший"
-    free:
-      name: "Безкоштовний"
-      posts: "%{count} постів/місяць"
-      storage: "%{size} сховища"
-      themes: "Базові теми"
-      chat: "Доступ до чату"
-      forum_read: "Читання форуму"
-    basic:
-      name: "Базовий"
-      posts: "%{count} постів/місяць"
-      storage: "%{size} сховища"
-      themes: "Всі базові теми"
-      analytics: "Базова аналітика"
-      forum_write: "Повний доступ до форуму"
-      live: "Прямі трансляції"
-    professional:
-      name: "Професійний"
-      posts: "%{count} постів/місяць"
-      storage: "%{size} сховища"
-      video: "Власний хостинг відео"
-      domain: "Власний домен"
-      analytics: "Повна аналітика"
-      export: "Експорт даних"
-      support: "Відповідь за 3 дні"
-    enterprise:
-      name: "Enterprise"
-      unlimited: "Необмежені пости"
-      storage: "%{size} сховища"
-      custom_theme: "Власний дизайн теми"
-      delegation: "Делегування ролей"
-      ai: "AI асистент"
-      reputation: "Модератор репутації"
-      priority_support: "Пріоритетна підтримка 1 день"
-
-  # About section
   about:
-    title: "Чому LibreMedia?"
-    description: "Ми віримо, що свобода слова є основою демократії. В епоху алгоритмічної цензури та залежності від платформ, ми надаємо простір, де ваш голос буде почутий."
+    description: Ми віримо, що свобода слова є основою демократії. В епоху алгоритмічної
+      цензури та залежності від платформ, ми надаємо простір, де ваш голос буде почутий.
     point1:
-      title: "Без довільної цензури"
-      description: "Прозорі правила модерації. Без тіньових банів, без алгоритмічного придушення."
+      description: Прозорі правила модерації. Без тіньових банів, без алгоритмічного
+        придушення.
+      title: Без довільної цензури
     point2:
-      title: "Глобальне охоплення"
-      description: "Повна багатомовна підтримка. Досягайте аудиторії в Польщі, Україні, Литві та далі."
+      description: Повна багатомовна підтримка. Досягайте аудиторії в Польщі, Україні,
+        Литві та далі.
+      title: Глобальне охоплення
     point3:
-      title: "Спільнота на першому місці"
-      description: "Створено для журналістів, ветеранів, активістів та всіх, хто цінує правду та прозорість."
-
-  # FAQ section
-  faq:
-    short_title: "FAQ"
-    title: "Часті Запитання"
-    subtitle: "Відповіді на питання щодо ліцензування та бізнес-моделі LibreMedia."
-    q1:
-      question: "Це не open source!"
-      answer: "Правильно. LibreMedia не претендує на статус open source і не використовує ліцензію, схвалену OSI. Код публічний за задумом, а не за зобов'язанням."
-    q2:
-      question: "Ви зловживаєте спільнотою open source?"
-      answer: "Ні. Ми не маркуємо проект неправильно, не використовуємо ліцензії open source оманливо і не обмежуємо права заднім числом. Все явно з першого дня."
-    q3:
-      question: "Чому не AGPL?"
-      answer: "Тому що AGPL несумісна зі сталим розвитком SaaS і не запобігає ефективно комерційному паразитизму або клонуванню сервісів."
-    q4:
-      question: "Чому я не можу хостити це самостійно?"
-      answer: "Тому що хостинг та експлуатація платформи Є продуктом. LibreMedia вже надає безкоштовний некомерційний рівень через офіційний SaaS. Самостійний хостинг виходить за межі дозволеного використання."
-    q5:
-      question: "Чому приймаєте pull request'и, якщо продукт комерційний?"
-      answer: "Тому що прозорість і якість вигідні всім. Контриб'ютори надсилають зміни свідомо та на чітких умовах."
-    q6:
-      question: "Що якщо я зроблю приватний форк?"
-      answer: "Форк або модифікація коду поза цілями оцінки чи внесків вимагає комерційної ліцензії. Несанкціоноване використання порушує ліцензію та чинне законодавство."
-
-  # Partners section
-  partners:
-    title: "Партнерські Медіа та Лідери Думок"
-    subtitle: "Вільні медіа означають незалежні медіа. Справжня незалежність вимагає фінансової незалежності — підтриманої свідомою аудиторією."
-    join_message: "Приєднуйтесь до спільноти, яка сама підтримує свої медіа — без державної пропаганди, без корумпованих спонсорів, без цензури."
-
-  # Carousel navigation
-  carousel:
-    prev: "Попередній"
-    next: "Наступний"
-
-  # License page
-  license:
-    title: "Ліцензія"
-    page_title: "Ліцензія — LibreMedia"
-    badge: "SOURCE-AVAILABLE COMMERCIAL LICENSE (SACL-1.0)"
-    copyright_title: "Інформація про авторські права"
-    summary_title: "Резюме ліцензії"
-    summary_text: "Це програмне забезпечення надається на умовах ліцензії Source-Available Commercial License. Вихідний код є публічним за задумом, але це НЕ є open source."
-    disclaimer: "ЦЕ ПРОГРАМНЕ ЗАБЕЗПЕЧЕННЯ НЕ Є OPEN SOURCE. Код публічний для перегляду, але комерційне використання вимагає окремої ліцензії."
-    can_do_title: "Що можна робити"
-    can_view: "Переглядати та аналізувати вихідний код"
-    can_evaluate: "Запускати локально виключно для оцінки та тестування"
-    can_audit: "Проводити аудит безпеки та огляд коду"
-    can_contribute: "Модифікувати виключно для подання внесків (pull request)"
-    cannot_do_title: "Чого НЕ можна робити"
-    cannot_commercial: "Використовувати в комерційних цілях без ліцензії"
-    cannot_saas: "Пропонувати як SaaS, хостинг-сервіс або платформу"
-    cannot_redistribute: "Розповсюджувати, субліцензувати або продавати"
-    cannot_compete: "Створювати конкуруючі продукти або сервіси"
-    contributions_title: "Внески (Contributions)"
-    contributions_text: "Будь-який внесок, поданий до проекту, ліцензується на користь Ліцензіара на ексклюзивній, безстроковій, безвідкличній, всесвітній та безоплатній основі."
-    not_opensource_title: "Це НЕ є Open Source"
-    not_opensource_text: "Ця ліцензія не надає жодних прав за будь-якою ліцензією open source, схваленою OSI. Жодна частина програмного забезпечення не підлягає автоматичному переліцензуванню або конвертації в MIT, Apache, GPL чи іншу ліцензію open source."
-    warranty_title: "Відмова від гарантій"
-    warranty_text: "ПРОГРАМНЕ ЗАБЕЗПЕЧЕННЯ НАДАЄТЬСЯ «ЯК Є», БЕЗ БУДЬ-ЯКИХ ГАРАНТІЙ, ЯВНИХ ЧИ НЕЯВНИХ, ВКЛЮЧАЮЧИ ГАРАНТІЇ ПРИДАТНОСТІ ДЛЯ ПРОДАЖУ АБО ПРИДАТНОСТІ ДЛЯ ПЕВНОЇ МЕТИ."
-    jurisdiction_title: "Застосовне право"
-    jurisdiction_text: "Ця Ліцензія регулюється та тлумачиться відповідно до законодавства Англії та Уельсу. Всі спори підлягають виключній юрисдикції судів Англії та Уельсу."
-    full_text_title: "Повний текст ліцензії"
-    full_text_intro: "Повний текст ліцензії доступний у репозиторії:"
-    view_on_github: "Переглянути LICENSE на GitHub"
-    contact_title: "Контакти"
-    contact_text: "З питань комерційного ліцензування та юридичних запитів:"
-
-  # Footer
-  footer:
-    tagline: "Свобода Слова, Вільні Медіа"
-    product: "Продукт"
-    company: "Компанія"
-    legal: "Правове"
-    docs: "Документація"
-    contact: "Контакти"
-    careers: "Кар'єра"
-    careers_note: "Кар'єра — немає відкритих вакансій"
-    privacy: "Політика Конфіденційності"
-    terms: "Умови Використання"
-    accessibility: "Доступність"
-    rights: "Всі права захищені."
-
-  # Video
-  video:
-    not_supported: "Ваш браузер не підтримує відтворення відео."
-
-  # Common
-  common:
-    save: "Зберегти"
-    cancel: "Скасувати"
-    delete: "Видалити"
-    edit: "Редагувати"
-    create: "Створити"
-    update: "Оновити"
-    back: "Назад"
-    next: "Далі"
-    previous: "Назад"
-    search: "Пошук"
-    loading: "Завантаження..."
-    no_results: "Результатів не знайдено"
-    confirm_delete: "Ви впевнені, що хочете це видалити?"
-    yes: "Так"
-    no: "Ні"
-    or: "або"
-    and: "та"
-
-  # Authentication
+      description: Створено для журналістів, ветеранів, активістів та всіх, хто цінує
+        правду та прозорість.
+      title: Спільнота на першому місці
+    title: Чому LibreMedia?
+  activerecord:
+    attributes:
+      post:
+        content: Зміст
+        slug: Slug
+        status: Статус
+        title: Заголовок
+      user:
+        avatar: Avatar
+        bio: Біографія
+        email: Email
+        first_name: Ім'я
+        last_name: Прізвище
+        locale: Мова
+        password: Пароль
+        timezone: Часовий пояс
+        username: Ім'я користувача
+    errors:
+      models:
+        user:
+          attributes:
+            email:
+              taken: is already registered
+            username:
+              taken: is already taken
+    models:
+      category: Категорія
+      comment: Коментар
+      page: Сторінка
+      photo: Фото
+      post: Пост
+      tag: Тег
+      user: Користувач
+      video: Відео
+  app_name: LibreMedia
   auth:
-    sign_in: "Увійти"
-    sign_up: "Зареєструватися"
-    sign_out: "Вийти"
-    forgot_password: "Забули пароль?"
-    reset_password: "Скинути пароль"
-    email: "Email"
-    password: "Пароль"
-    password_confirmation: "Підтвердіть пароль"
-    remember_me: "Запам'ятати мене"
-    no_account: "Немає акаунту?"
-    have_account: "Вже маєте акаунт?"
-    display_name: "Публічне ім'я"
-    multilingual_label: "Багатомовне поле"
-    multilingual_legend: "Це значення зберігається лише для активної мови інтерфейсу."
-    identity_fields_locked_hint: "Змінити ім'я користувача (username) може лише суперадміністратор — це впливає на обліковий запис на всьому сайті."
-    new_password: "Новий пароль"
-    leave_blank_if_unchanged: "Залиште порожнім, якщо не змінюєте"
-    current_password: "Поточний пароль"
-    current_password_hint: "Потрібен лише коли ви вказуєте новий пароль вище."
-    update_profile: "Оновити профіль"
-    invitation_intro: "Вас запросили долучитися. Зареєструйтесь, використовуючи %{email} — вашу роль у команді буде надано автоматично."
-    sign_in_with_google: "Продовжити з Google"
-    sign_in_with_facebook: "Продовжити з Facebook"
-    sign_in_with_apple: "Продовжити з Apple"
-    sign_up_with_google: "Зареєструватися через Google"
-    sign_up_with_facebook: "Зареєструватися через Facebook"
-    sign_up_with_apple: "Зареєструватися через Apple"
-    or_continue_with: "або продовжити через"
-    oauth_failed: "Соціальний вхід не вдався. Спробуйте ще раз."
-    sso_state_mismatch: "Некоректний стан SSO. Будь ласка, спробуйте увійти знову."
-    sso_failed: "Вхід через SSO не вдався."
-    sso_user_not_found: "Не вдалося зіставити користувача SSO."
-
+    current_password: Поточний пароль
+    current_password_hint: Потрібен лише коли ви вказуєте новий пароль вище.
+    display_name: Публічне ім'я
+    email: Email
+    forgot_password: Забули пароль?
+    have_account: Вже маєте акаунт?
+    identity_fields_locked_hint: Змінити ім'я користувача (username) може лише суперадміністратор
+      — це впливає на обліковий запис на всьому сайті.
+    invitation_intro: Вас запросили долучитися. Зареєструйтесь, використовуючи %{email}
+      — вашу роль у команді буде надано автоматично.
+    leave_blank_if_unchanged: Залиште порожнім, якщо не змінюєте
+    multilingual_label: Багатомовне поле
+    multilingual_legend: Це значення зберігається лише для активної мови інтерфейсу.
+    new_password: Новий пароль
+    no_account: Немає акаунту?
+    oauth_failed: Соціальний вхід не вдався. Спробуйте ще раз.
+    or_continue_with: або продовжити через
+    password: Пароль
+    password_confirmation: Підтвердіть пароль
+    remember_me: Запам'ятати мене
+    reset_password: Скинути пароль
+    sign_in: Увійти
+    sign_in_with_apple: Продовжити з Apple
+    sign_in_with_facebook: Продовжити з Facebook
+    sign_in_with_google: Продовжити з Google
+    sign_out: Вийти
+    sign_up: Зареєструватися
+    sign_up_with_apple: Зареєструватися через Apple
+    sign_up_with_facebook: Зареєструватися через Facebook
+    sign_up_with_google: Зареєструватися через Google
+    sso_failed: Вхід через SSO не вдався.
+    sso_state_mismatch: Некоректний стан SSO. Будь ласка, спробуйте увійти знову.
+    sso_user_not_found: Не вдалося зіставити користувача SSO.
+    update_profile: Оновити профіль
+  badges:
+    e2e_optional: E2E шифрування
+    no_lockin: Без залежності
+    open_export: Відкритий експорт
+  carousel:
+    next: Наступний
+    prev: Попередній
+  comments:
+    add_comment: Додати коментар
+    banned_from_blog: Ви отримали безстроковий бан на цьому блозі.
+    confirm_email_required: Please confirm your email address to comment.
+    cta_login: or sign in
+    cta_signup: Want to comment? Create an account first — it only takes a moment.
+    cta_signup_button: Create account
+    disabled: Comments are disabled for this post.
+    guest_email: Ваш email
+    guest_name: Ваше ім'я
+    no_comments: Коментарів поки немає. Будьте першим!
+    pending_approval: Ваш коментар очікує на схвалення
+    posted: Дякуємо за ваш коментар.
+    replies: "%{count} відповідей"
+    reply: Відповісти
+    your_comment: Ваш коментар
+  common:
+    and: та
+    back: Назад
+    cancel: Скасувати
+    coming_soon: Coming soon
+    confirm_delete: Ви впевнені, що хочете це видалити?
+    create: Створити
+    delete: Видалити
+    edit: Редагувати
+    'false': Ні
+    loading: Завантаження...
+    next: Далі
+    no_results: Результатів не знайдено
+    or: або
+    previous: Назад
+    save: Зберегти
+    search: Пошук
+    'true': Так
+    update: Оновити
+  content:
+    related_video: Related video
+  cta:
+    choose_plan: Обрати план
+    contact_sales: Зв'язатися з продажами
+    get_started: Почати безкоштовно
+    join_movement: Приєднатися до руху
+    start_free: Почати безкоштовно
+  dashboard:
+    a11y:
+      close: Закрити
+      collapse_sidebar: Згорнути бокову панель
+      interface_language: Мова інтерфейсу
+      toggle_navigation: Перемкнути навігацію
+      toggle_theme: Перемкнути тему
+      user_menu: Меню користувача
+    access_denied: У вас немає прав доступу до панелі.
+    audience:
+      already_banned: Banned
+      ban: Permanent ban
+      ban_action: Ban
+      commenters: Commenters
+      comments_count: Comments
+      heading: Subscribers and commenters
+      last_activity: Last activity
+      no_commenters: No commenters yet.
+      no_subscribers: No subscribers yet.
+      reason_placeholder: Reason for ban
+      search: Search
+      search_placeholder: Search by email, username, first name or last name
+      subscribed_at: Subscribed at
+      subscribers: Newsletter subscribers
+      trust: Trusted commenter
+      trust_action: Trust
+      trusted_state: Trusted
+      untrust_action: Revoke
+    audit_logs:
+      index:
+        empty: Записів журналу аудиту не знайдено.
+        filter_all: Усі
+        filter_creates: Створення
+        filter_deletes: Видалення
+        filter_updates: Оновлення
+      show:
+        back: Назад до журналу аудиту
+        changes: Зміни
+    categories:
+      form:
+        category_type: Тип
+        create: Створити категорію
+        description_placeholder: Опис категорії
+        name_placeholder: Назва категорії
+        no_parent: "— Немає (корінь) —"
+        parent: Батьківська категорія
+        position: Позиція
+        position_placeholder: '0'
+        slug_placeholder: slug-kategoriyi
+        update: Оновити категорію
+      index:
+        back: Назад до категорій
+        empty: Категорій ще немає.
+        empty_cta: Створити першу категорію
+        general_type: Загальна
+        new: Нова категорія
+      types:
+        general: Загальна
+        photos: Фото
+        posts: Пости
+        videos: Відео
+    comments:
+      index:
+        empty: Немає коментарів для модерації.
+        filter_all: Усі
+        filter_approved: Схвалені
+        filter_pending: Очікують
+        filter_spam: Спам
+      show:
+        author: Автор
+        back: Назад до коментарів
+        date: Дата
+        mark_spam: Позначити як спам
+        'on': 'On'
+        status: Статус
+        'true': Об'єкт
+    common:
+      active: Активний
+      anonymous: Анонім
+      approve: Схвалити
+      cancel: Скасувати
+      clear_filter: Скинути фільтр
+      confirm_delete: Ви впевнені?
+      confirm_delete_category: Це від’єднає всі пости від цієї категорії. Ви впевнені?
+      custom: Власний
+      delete: Видалити
+      delete_forever: Видалити назавжди
+      details: Деталі
+      edit: Редагувати
+      editor:
+        bold: Bold
+        bullet_list: Bullet list
+        h2: H2
+        h3: H3
+        italic: Italic
+        link: Link
+        link_prompt: Link prompt
+        ordered_list: Ordered list
+        quote: Quote
+        redo: Redo
+        source: Source
+        undo: Undo
+        unlink: Unlink
+      inactive: Неактивний
+      mark_spam: Позначити як спам
+      none: "—"
+      pin: Закріпити як Top
+      save: Save
+      save_order_failed: Не вдалося зберегти порядок. Оновіть сторінку.
+      search_placeholder: Пошук за назвою…
+      system: Система
+      table:
+        action: Дія
+        actions: Дії
+        author: Автор
+        category: Категорія
+        comment: Коментар
+        created: Створено
+        date: Дата
+        logo: Логотип
+        name: Назва
+        'on': 'On'
+        parent: Батьківська
+        posts: Пости
+        provider: Провайдер
+        published: Опубліковано
+        resource: Ресурс
+        slug: Slug
+        status: Статус
+        thumbnail: Thumbnail
+        title: Заголовок
+        'true': Об'єкт
+        type: Тип
+        updated: Оновлено
+        url: URL
+        user: Користувач
+      unpin: Відкріпити з Top
+    confirm:
+      default_message: Ви впевнені, що хочете продовжити?
+      default_title: Підтвердьте дію
+      photos:
+        detail: Цю дію не можна скасувати. Файл фото разом з усіма коментарями й відповідями,
+          реакціями, вкладеннями та зв'язками з тегами буде остаточно видалено.
+        message: Ви збираєтесь видалити «%{title}».
+        title: Видалити це фото назавжди?
+      posts:
+        detail: Цю дію не можна скасувати. Статтю та все, що до неї прикріплене —
+          коментарі й відповіді, реакції, вбудовані зображення, документи-вкладення
+          й зв'язки з тегами — буде остаточно видалено.
+        message: Ви збираєтесь видалити «%{title}».
+        title: Видалити цю статтю назавжди?
+      videos:
+        detail: Цю дію не можна скасувати. Відео та все, що до нього прикріплене —
+          коментарі й відповіді, реакції, вкладення й зв'язки з тегами — буде остаточно
+          видалено. Пости, створені з цього відео, буде відв'язано, але збережено.
+        message: Ви збираєтесь видалити «%{title}».
+        title: Видалити це відео назавжди?
+    flash:
+      audience:
+        banned: User has been permanently banned from this blog.
+        trusted: User can now comment without premoderation.
+        untrusted: Trusted commenter permission has been revoked.
+      categories:
+        created: Категорію успішно створено.
+        deleted: Категорію видалено.
+        updated: Категорію успішно оновлено.
+      comments:
+        deleted: Коментар видалено.
+        updated: Коментар оновлено.
+      gallery:
+        created: Галерею успішно створено.
+        deleted: Галерею остаточно видалено.
+        pinned: Галерею закріплено як Top галерею.
+        unpinned: Галерею відкріплено з Top.
+        updated: Галерею успішно оновлено.
+      pages:
+        created: Сторінку успішно створено.
+        trashed: Сторінку переміщено до кошика.
+        updated: Сторінку успішно оновлено.
+      partners:
+        created: Партнера успішно створено.
+        deleted: Партнера видалено.
+        updated: Партнера успішно оновлено.
+      photos:
+        created: Фото успішно створено.
+        deleted: Фото остаточно видалено.
+        pinned: Фото закріплено як Top фото.
+        trashed: Фото переміщено до кошика.
+        unpinned: Фото відкріплено з Top.
+        updated: Фото успішно оновлено.
+      posts:
+        created: Пост успішно створено.
+        deleted: Пост остаточно видалено.
+        pinned: Пост закріплено як Top статтю.
+        trashed: Пост переміщено до кошика.
+        unpinned: Пост відкріплено з Top.
+        updated: Пост успішно оновлено.
+      tags:
+        created: Тег успішно створено.
+        deleted: Тег видалено.
+        updated: Тег успішно оновлено.
+      videos:
+        create_post_enqueued: Створення чернетки поста із субтитрів додано до черги.
+        created: Відео успішно створено.
+        deleted: Відео остаточно видалено.
+        pinned: Відео закріплено як Top відео.
+        sync_channel_missing: Спочатку вкажіть URL YouTube у налаштуваннях блогу.
+        sync_enqueued: Синхронізацію YouTube додано до черги.
+        trashed: Відео переміщено до кошика.
+        unpinned: Відео відкріплено з Top.
+        updated: Відео успішно оновлено.
+    gallery:
+      form:
+        back_to_list: Назад до галереї
+        cancel: Скасувати
+        category: Категорія
+        create: Створити галерею
+        delete: Видалити
+        description: Опис
+        description_placeholder: Повний опис галереї...
+        no_category: "— Немає —"
+        optional: необов'язкове
+        published_at: Дата публікації
+        slug: Slug
+        slug_placeholder: slug-galereyi
+        status: Статус
+        tags:
+          create_button: Додати тег
+          create_failed: Не вдалося створити тег.
+          empty_name: Вкажіть назву тегу.
+          hint: Виберіть наявні теги або швидко створіть новий.
+          label: Теги
+          placeholder: Назва нового тегу
+        title: Заголовок
+        title_placeholder: Заголовок галереї
+        update: Оновити галерею
+      index:
+        empty: Поки що немає галерей.
+        empty_cta: Створити галерею
+        new: Нова галерея
+        table:
+          thumbnail: Мініатюра
+      photos:
+        cover_badge: Обкладинка
+        cover_set: Фото обкладинки оновлено.
+        drag_hint: Перетягуйте рядки, щоб змінити порядок фото.
+        dropzone_hint: або натисніть і виберіть зображення з диска
+        dropzone_title: Перетягніть файли сюди
+        empty: У цій галереї ще немає фото.
+        empty_upload: Оберіть щонайменше одне зображення.
+        heic_converting: Конвертація превʼю HEIC...
+        heic_failed: Не вдалося показати превʼю HEIC.
+        move_down: Опустити нижче
+        move_up: Підняти вище
+        partial_upload: Завантажено %{created} фото, %{failed} з помилкою.
+        photo_deleted: Фото видалено.
+        photo_updated: Фото оновлено.
+        section_title: Фото в галереї
+        set_cover: Зробити обкладинкою
+        sort_failed: Не вдалося зберегти порядок.
+        sort_saved: Порядок збережено.
+        sort_saving: Збереження порядку...
+        table:
+          cover: Обкладинка
+          order: Порядок
+          preview: Попередній перегляд
+          slug: Slug
+          title: Заголовок
+        upload_action: Завантажити вибрані файли
+        upload_done: Завантажено
+        upload_failed: Помилка завантаження
+        upload_progress: Завантаження
+        uploaded: Завантажено %{count} фото.
+    home:
+      drafts: Чернетки
+      new_post: Новий пост
+      no_drafts: Чернеток немає.
+      no_posts: Поки немає постів. Створіть перший!
+      recent_posts: Останні пости
+      stat_comments: Коментарі
+      stat_gallery: Stat gallery
+      stat_pages: Сторінки
+      stat_photos: Фото
+      stat_posts: Пости
+      stat_videos: Відео
+      view_all: Усі
+    locales:
+      names:
+        de: Deutsch
+        en: English
+        es: Espanol
+        fr: Francais
+        lt: Lietuviu
+        pl: Polski
+        ru: Русский
+        uk: Українська
+    menu:
+      flash:
+        failed: 'Failed to save menu: %{error}'
+        saved: Menu saved.
+      heading: Heading
+      hint: Hint
+      note: Note
+      path: Path
+      save: Save
+      types:
+        page: Page
+        static: Static
+      visible: Visible
+    moderator_required: Цей розділ потребує прав модератора.
+    navigation:
+      audience: Audience
+      audit_log: Журнал аудиту
+      categories: Категорії
+      comments: Коментарі
+      dashboard: Панель
+      gallery: Галерея
+      menu: Menu
+      pages: Сторінки
+      partners: Партнери
+      photos: Фото
+      posts: Пости
+      tags: Теги
+      team: Команда
+      videos: Відео
+    page_titles:
+      audience: Audience
+      audit_log: Журнал аудиту
+      audit_log_entry: Запис журналу аудиту
+      categories: Категорії
+      comment_detail: Деталі коментаря
+      comments_moderation: Модерація коментарів
+      dashboard: Панель
+      edit_category: Редагувати категорію
+      edit_gallery: Редагувати галерею
+      edit_page: Редагувати сторінку
+      edit_partner: Редагувати партнера
+      edit_photo: Редагувати фото
+      edit_post: Редагувати пост
+      edit_tag: Редагувати тег
+      edit_video: Редагувати відео
+      gallery: Галерея
+      new_category: Нова категорія
+      new_gallery: Нова галерея
+      new_page: Нова сторінка
+      new_partner: Новий партнер
+      new_photo: Нове фото
+      new_post: Новий пост
+      new_tag: Новий тег
+      new_video: Нове відео
+      pages: Сторінки
+      partners: Партнери
+      photos: Фото
+      post: Пост
+      posts: Пости
+      settings: Налаштування блогу
+      tags: Теги
+      team: Команда
+      videos: Відео
+    pages:
+      form:
+        about_hero_hint: About hero hint
+        content: Контент
+        content_placeholder: Текст сторінки...
+        create: Створити сторінку
+        meta_description: Meta-опис
+        meta_description_placeholder: SEO-опис
+        meta_title: Meta-заголовок
+        meta_title_placeholder: SEO-заголовок
+        page_type: Тип
+        show_in_menu: Показати в меню навігації
+        slug_placeholder: slug-storinky
+        status: Статус
+        title_placeholder: Заголовок сторінки
+        update: Оновити сторінку
+      index:
+        back: Назад до сторінок
+        empty: Сторінок не знайдено.
+        empty_cta: Створити першу сторінку
+        new: Нова сторінка
+      page_types:
+        about: Про нас
+        contact: Контакти
+        custom: Власна
+        privacy: Конфіденційність
+        terms: Умови
+      statuses:
+        draft: Чернетка
+        published: Опубліковано
+    partners:
+      form:
+        active: Активний
+        create: Створити партнера
+        description_placeholder: Опис партнера
+        logo_heading: Логотип
+        logo_hint: Вкажіть inline SVG або URL зображення (PNG, JPG тощо)
+        logo_svg: Логотип (inline SVG)
+        logo_svg_placeholder: "<svg>...</svg>"
+        logo_url: Логотип (URL зображення)
+        logo_url_placeholder: https://example.com/logo.png
+        name_placeholder: Назва партнера
+        preview_image: Перегляд логотипу
+        preview_svg: Перегляд SVG
+        slug_placeholder: slug-partnera
+        update: Оновити партнера
+        url_label: URL
+        url_placeholder: https://partner-site.com
+      index:
+        back: Назад до партнерів
+        empty: Партнерів ще немає.
+        empty_cta: Додати першого партнера
+        new: Новий партнер
+    photos:
+      form:
+        alt_text: Альтернативний текст
+        alt_text_placeholder: Опишіть зображення для доступності
+        back_to_list: Назад до фото
+        cancel: Скасувати
+        category: Категорія
+        create: Створити фото
+        delete: Видалити
+        delete_confirm: Ви впевнені?
+        description: Опис
+        description_placeholder: Повний опис фото...
+        excerpt: Короткий опис
+        excerpt_placeholder: Короткий опис
+        image: Файл зображення
+        no_category: "— Немає —"
+        optional: необов'язкове
+        published_at: Дата публікації
+        required_hint: Обов'язковим є лише файл зображення. Решта полів — необов'язкові,
+          заповнюйте за бажанням.
+        slug: Slug
+        slug_placeholder: slug-foto
+        status: Статус
+        title: Заголовок
+        title_placeholder: Заголовок фото
+        update: Оновити фото
+      index:
+        empty: Фото не знайдено.
+        empty_cta: Завантажити перше фото
+        new: Нове фото
+    posts:
+      form:
+        category: Категорія
+        comments_enabled: Дозволити коментарі
+        content: Контент (%{lang})
+        content_format: Формат контенту
+        content_format_hint: Оберіть, як ви пишете джерело. Публічний блог завжди
+          показує очищений HTML.
+        content_placeholder: Текст поста...
+        create: Створити пост
+        documents: Документи
+        featured: Виділений
+        featured_image: Головне зображення
+        inline_images: Зображення у тексті
+        inline_images_hint: Перетягуйте для зміни порядку. Натисніть «Вставити», щоб
+          додати плейсхолдер у редактор.
+        insert_image: Вставити зображення
+        lead: Лід (%{lang})
+        lead_placeholder: Короткий опис
+        no_category: "— Немає —"
+        published_at: Дата публікації
+        publishing: Публікація
+        related_video: Related video
+        related_video_hint: Related video hint
+        related_video_url: Related video url
+        seo_description: SEO-опис (%{lang})
+        seo_description_placeholder: SEO-опис
+        seo_keywords: SEO-ключові слова (%{lang})
+        seo_keywords_placeholder: слово1, слово2
+        slug_placeholder: slug-posta
+        source: Source
+        source_hint: Source hint
+        source_name: Source name
+        source_name_placeholder: Source name placeholder
+        source_url: Source url
+        status: Статус
+        subtitle: Підзаголовок (%{lang})
+        subtitle_placeholder: Короткий підзаголовок
+        switch_format_warning: Зміна формату конвертує контент. Частина форматування
+          може бути втрачена. Продовжити?
+        title: Заголовок (%{lang})
+        title_placeholder: Заголовок поста
+        translate_missing: Заповнити порожні переклади
+        translation_done: 'Переклади заповнено:'
+        translation_loading: Перекладаю...
+        translation_missing_source: Активна мова не має контенту для перекладу.
+        translation_nothing: Немає порожніх мовних версій для заповнення.
+        update: Оновити пост
+        upload_document: Завантажити
+        upload_image: Завантажити
+      index:
+        back: Назад до постів
+        empty: Постів не знайдено.
+        empty_cta: Створити перший пост
+        new: Новий пост
+    settings:
+      available_languages: Доступні мови
+      available_languages_hint: Позначте всі мови, якими публікує блог. Читачі й команда
+        зможуть між ними перемикатися.
+      comments_moderation_heading: Comments moderation
+      comments_premoderation_hint: When enabled, comments are pending by default.
+        Trusted users can still post without premoderation.
+      comments_premoderation_label: Enable premoderation for comments
+      default_language: Мова за замовчуванням
+      default_language_hint: Використовується, якщо не вдалося визначити вподобання
+        відвідувача. Доступні лише мови, обрані вище.
+      description: Опис
+      description_placeholder: Опишіть свій блог
+      facebook: Facebook
+      flash:
+        failed: 'Не вдалося зберегти налаштування: %{error}'
+        saved: Налаштування успішно збережено.
+      general: Загальні
+      instagram: Instagram
+      locale_codes_hint: Коди мов через кому
+      localization: Локалізація
+      multilingual_label: Багатомовне поле
+      multilingual_legend: Підсвічені підписи перекладаються та зберігаються лише
+        для активної мови інтерфейсу.
+      save: Зберегти налаштування
+      site_name: Назва сайту
+      site_name_placeholder: Мій блог
+      social_add: Додати посилання
+      social_links: Соціальні посилання
+      social_links_hint: Додавайте лише профілі, які треба показувати публічно. Перетягніть,
+        щоб змінити порядок.
+      social_platform: Соціальна мережа
+      social_remove: Видалити
+      tagline: Слоган
+      tagline_placeholder: Короткий слоган
+      theme: Тема
+      theme_hint: Назва папки теми Liquid
+      theme_unavailable: This theme is not available for your blog.
+      twitter: Twitter / X
+      youtube: YouTube
+      youtube_channel_url: YouTube channel URL (video sync)
+      youtube_channel_url_hint: Used when you run “Sync YouTube” in Videos (for example
+        https://www.youtube.com/@handle/videos).
+      youtube_integration:
+        age_acknowledged: I am at least 18 years old and I am allowed to use this
+          YouTube session for imports on this site.
+        age_required: Confirm the statement above before saving cookies.
+        fingerprint: Checksum %{fp}
+        intro: Age-restricted and signed-in content needs a Netscape cookies export
+          for youtube.com. It is encrypted in the database; Sidekiq jobs only receive
+          your user id and read credentials inside the worker. A temporary cookies
+          file is passed to yt-dlp (the process list shows a path, not the secret).
+        netscape_help: Export with a browser extension (for example “Get cookies.txt
+          LOCALLY”). The file must include youtube.com rows.
+        netscape_label: cookies.txt (Netscape format)
+        netscape_placeholder: "# Netscape HTTP Cookie File …"
+        not_stored: No session cookies — public limits apply; age-gated videos may
+          be skipped.
+        remove: Remove stored cookies
+        stored: Session cookies on file
+        title: YouTube session (yt-dlp)
+    tags:
+      form:
+        create: Створити тег
+        name_placeholder: Назва тегу
+        slug_placeholder: slug-tegu
+        update: Оновити тег
+      index:
+        back: Назад до тегів
+        empty: Тегів ще немає.
+        empty_cta: Створити перший тег
+        new: Новий тег
+      picker:
+        create_failed: Не вдалося створити тег.
+        create_label: Створити
+        empty_name: Введіть назву тегу.
+        hint: Почніть вводити для пошуку. Enter додає наявний тег або створює новий.
+        label: Теги
+        placeholder: Додати тег...
+        remove_label: Видалити
+    team:
+      flash:
+        already_member: Ця особа вже є в команді.
+        cannot_remove_self: Ви не можете видалити себе зі свого блогу.
+        invalid_role: Ця роль не дозволена для команди блогу.
+        invitation_cancelled: Запрошення скасовано.
+        invitation_failed: 'Не вдалося створити запрошення: %{error}'
+        invitation_resend_failed: Не вдалося повторно надіслати запрошення.
+        invitation_resent: Запрошення надіслано повторно.
+        invitation_sent: Запрошення надіслано на %{email}.
+        member_added: "%{email} додано до команди."
+        member_removed: Співавтора видалено.
+        role_updated: Роль оновлено.
+        update_failed: 'Не вдалося оновити роль: %{error}'
+      heading: Команда та права
+      intro: Запросіть співавторів електронною поштою. Існуючі облікові записи додаються
+        одразу; нові отримують запрошення та обрану роль після реєстрації.
+      invitations:
+        cancel: Скасувати
+        confirm_cancel: Скасувати це запрошення?
+        email: Email
+        expires_at: Дійсне до
+        heading: Очікувані запрошення (%{count})
+        resend: Надіслати знову
+        role: Роль
+      invite:
+        email_label: Email
+        email_placeholder: person@example.com
+        heading: Запросити учасника
+        hint: Якщо користувача ще немає на платформі, буде надіслано лист із запрошенням.
+          Роль буде надана автоматично після прийняття та реєстрації.
+        role_label: Роль на цьому блозі
+        submit: Додати
+      members:
+        confirm_remove: Видалити цю особу з команди?
+        email: Email
+        empty: Поки що немає співавторів.
+        granted: Приєднався(лась)
+        heading: Учасники команди (%{count})
+        remove: Видалити
+        role: Роль
+        user: Ім'я
+        you: Ви
+      role_descriptions:
+        contributor: Публікує власні матеріали на цьому блозі та отримує всі повноваження
+          модератора (коментарі, спам, бани).
+        editor: 'Редагує матеріали на цьому блозі: виправляє помилки в текстах ваших
+          та співавторів.'
+        moderator: 'Модерує коментарі на цьому блозі: позначає спам, видаляє образливий
+          вміст, банить користувачів.'
+    user_menu:
+      admin_panel: Адмін-панель
+      blog_settings: Налаштування блогу
+      my_blog: Мій блог
+      profile: Профіль
+      sign_out: Вийти
+    videos:
+      create_post:
+        action: Створити пост
+        confirm: Створити чернетку поста з субтитрів відео?
+        confirm_action: Створити чернетку
+        confirm_detail: LibreMedia додасть фонове завдання, завантажить субтитри та
+          створить чернетку поста, повʼязану з цим відео.
+        confirm_title: Створити пост із субтитрів
+        status: Статус чернетки
+      form:
+        category: Категорія
+        create: Створити відео
+        current_video: Current video
+        description: Опис
+        description_placeholder: Повний опис відео...
+        excerpt_placeholder: Короткий опис
+        no_category: "— Немає —"
+        provider: Провайдер
+        provider_blank: Оберіть провайдера
+        published_at: Дата публікації
+        slug_placeholder: slug-video
+        status: Статус
+        title_placeholder: Заголовок відео
+        update: Оновити відео
+        video_file: Video file
+        video_file_hint: Video file hint
+        video_url: URL відео
+        video_url_placeholder: https://youtube.com/watch?v=...
+      index:
+        back: Назад до відео
+        empty: Відео не знайдено.
+        empty_cta: Додати перше відео
+        new: Нове відео
+        stage_fallback: "—"
+      provider_options:
+        self_hosted: Власний хостинг
+        vimeo: Vimeo
+        youtube: YouTube
+      sync:
+        action: Синхронізувати YouTube
+        last_run: Остання синхронізація YouTube
+        stage: Етап
+        stats: Статистика
+        status: Статус
+    workspace:
+      label: Label
+      my_blog: My blog
+      owner: Owner
+      switched: Dashboard workspace changed.
+      unavailable: You do not have access to that dashboard workspace.
+  date:
+    formats:
+      long: "%d %B %Y"
+      short: "%d %b %Y"
+  devise:
+    passwords:
+      new:
+        send_me_reset_password_instructions: Send me reset password instructions
+    registrations:
+      new:
+        minimum_password_length: Minimum password length
+      updated: Ваш обліковий запис успішно оновлено.
   doorkeeper:
     authorizations:
       buttons:
-        authorize: "Надати доступ"
-        deny: "Скасувати"
-
-  sso_authorize:
-    page_title: "Авторизація доступу"
-    title: "Авторизація доступу"
-    subtitle: "Перевірте дозволи, які запитує застосунок."
-    unknown_app: "Невідомий застосунок"
-    redirect_label: "URI перенаправлення"
-    scopes_title: "Запитані дозволи"
-    footer_note: "Цей доступ можна буде відкликати пізніше в налаштуваннях облікового запису."
-    scopes:
-      openid: "Підтвердження вашої особи"
-      profile: "Читання базових даних профілю"
-      email: "Читання вашої електронної пошти"
-      offline_access: "Збереження доступу, коли ви офлайн"
-
-  # User
-  users:
-    profile: "Профіль"
-    edit_profile: "Редагувати профіль"
-    followers: "Підписники"
-    following: "Підписки"
-    posts: "Пости"
-    videos: "Відео"
-    photos: "Фото"
-    settings: "Налаштування"
-    notifications: "Сповіщення"
-
-  # Posts
-  posts:
-    title: "Заголовок"
-    content: "Зміст"
-    category: "Категорія"
-    tags: "Теги"
-    status: "Статус"
-    published_at: "Опубліковано"
-    draft: "Чернетка"
-    pending: "На перевірці"
-    published: "Опубліковано"
-    archived: "В архіві"
-    featured: "Обране"
-    reading_time: "%{minutes} хв читання"
-    views: "%{count} переглядів"
-    comments: "%{count} коментарів"
-    related_posts: "Схожі пости"
-    no_posts: "Постів поки немає"
-    create_post: "Створити пост"
-    edit_post: "Редагувати пост"
-
-  # Videos
-  videos:
-    title: "Заголовок"
-    description: "Опис"
-    duration: "Тривалість"
-    provider: "Джерело"
-    self_hosted: "Власний хостинг"
-    no_videos: "Відео поки немає"
-    create_video: "Додати відео"
-
-  # Photos
-  photos:
-    title: "Заголовок"
-    description: "Опис"
-    no_photos: "Фото поки немає"
-    upload_photo: "Завантажити фото"
-
-  # Comments
-  comments:
-    add_comment: "Додати коментар"
-    your_comment: "Ваш коментар"
-    guest_name: "Ваше ім'я"
-    guest_email: "Ваш email"
-    reply: "Відповісти"
-    replies: "%{count} відповідей"
-    posted: "Дякуємо за ваш коментар."
-    pending_approval: "Ваш коментар очікує на схвалення"
-    no_comments: "Коментарів поки немає. Будьте першим!"
-    banned_from_blog: "Ви отримали безстроковий бан на цьому блозі."
-
-  devise:
-    registrations:
-      updated: "Ваш обліковий запис успішно оновлено."
-
-  # Notifications
+        authorize: Надати доступ
+        deny: Скасувати
+  errors:
+    admin_required: Admin access required
+    forbidden: Доступ заборонено
+    internal_error: Щось пішло не так
+    not_found: Сторінку не знайдено
+    super_admin_required: Super admin access required
+    unauthorized: У вас немає прав для виконання цієї дії
+    validation_failed: Помилка валідації
+  faq:
+    q1:
+      answer: Правильно. LibreMedia не претендує на статус open source і не використовує
+        ліцензію, схвалену OSI. Код публічний за задумом, а не за зобов'язанням.
+      question: Це не open source!
+    q2:
+      answer: Ні. Ми не маркуємо проект неправильно, не використовуємо ліцензії open
+        source оманливо і не обмежуємо права заднім числом. Все явно з першого дня.
+      question: Ви зловживаєте спільнотою open source?
+    q3:
+      answer: Тому що AGPL несумісна зі сталим розвитком SaaS і не запобігає ефективно
+        комерційному паразитизму або клонуванню сервісів.
+      question: Чому не AGPL?
+    q4:
+      answer: Тому що хостинг та експлуатація платформи Є продуктом. LibreMedia вже
+        надає безкоштовний некомерційний рівень через офіційний SaaS. Самостійний
+        хостинг виходить за межі дозволеного використання.
+      question: Чому я не можу хостити це самостійно?
+    q5:
+      answer: Тому що прозорість і якість вигідні всім. Контриб'ютори надсилають зміни
+        свідомо та на чітких умовах.
+      question: Чому приймаєте pull request'и, якщо продукт комерційний?
+    q6:
+      answer: Форк або модифікація коду поза цілями оцінки чи внесків вимагає комерційної
+        ліцензії. Несанкціоноване використання порушує ліцензію та чинне законодавство.
+      question: Що якщо я зроблю приватний форк?
+    short_title: FAQ
+    subtitle: Відповіді на питання щодо ліцензування та бізнес-моделі LibreMedia.
+    title: Часті Запитання
+  features:
+    blog:
+      description: Створіть власний простір з налаштовуваними темами. Імпортуйте з
+        WordPress, експортуйте будь-коли.
+      title: Особистий Блог
+    chat:
+      description: Наскрізне шифрування, готове до пост-квантової ери.
+      title: Безпечний Чат
+    forum:
+      description: Будуйте спільноти навколо важливих тем. Інструменти модерації під
+        вашим контролем.
+      title: Форум Спільноти
+    live:
+      description: Транслюйте наживо з взаємодією глядачів та прямою монетизацією.
+      title: Прямі Трансляції
+    reputation:
+      description: Відповідальність публічних осіб та організацій на основі доказів.
+      title: Система Репутації
+    subtitle: Повна платформа для блогерів, журналістів та творців контенту, які цінують
+      свободу слова.
+    title: Все, що потрібно для вашої історії
+    video:
+      description: Розміщуйте власне відео або вбудовуйте з YouTube та Vimeo. Без
+        алгоритмічного придушення.
+      title: Відео Хостинг
+  footer:
+    accessibility: Доступність
+    careers: Кар'єра
+    careers_note: Кар'єра — немає відкритих вакансій
+    company: Компанія
+    contact: Контакти
+    docs: Документація
+    legal: Правове
+    privacy: Політика Конфіденційності
+    product: Продукт
+    rights: Всі права захищені.
+    tagline: Свобода Слова, Вільні Медіа
+    terms: Умови Використання
+  hero:
+    subtitle: LibreMedia — це незалежна платформа публікацій, де журналісти, ветерани
+      та шукачі правди можуть ділитися своїми історіями без страху перед цензурою.
+    title: Твій Голос. Твоя Платформа. Твоя Свобода.
+    watch_video: Дивитись вступ
+  license:
+    badge: SOURCE-AVAILABLE COMMERCIAL LICENSE (SACL-1.0)
+    can_audit: Проводити аудит безпеки та огляд коду
+    can_contribute: Модифікувати виключно для подання внесків (pull request)
+    can_do_title: Що можна робити
+    can_evaluate: Запускати локально виключно для оцінки та тестування
+    can_view: Переглядати та аналізувати вихідний код
+    cannot_commercial: Використовувати в комерційних цілях без ліцензії
+    cannot_compete: Створювати конкуруючі продукти або сервіси
+    cannot_do_title: Чого НЕ можна робити
+    cannot_redistribute: Розповсюджувати, субліцензувати або продавати
+    cannot_saas: Пропонувати як SaaS, хостинг-сервіс або платформу
+    contact_text: 'З питань комерційного ліцензування та юридичних запитів:'
+    contact_title: Контакти
+    contributions_text: Будь-який внесок, поданий до проекту, ліцензується на користь
+      Ліцензіара на ексклюзивній, безстроковій, безвідкличній, всесвітній та безоплатній
+      основі.
+    contributions_title: Внески (Contributions)
+    copyright_title: Інформація про авторські права
+    disclaimer: ЦЕ ПРОГРАМНЕ ЗАБЕЗПЕЧЕННЯ НЕ Є OPEN SOURCE. Код публічний для перегляду,
+      але комерційне використання вимагає окремої ліцензії.
+    full_text_intro: 'Повний текст ліцензії доступний у репозиторії:'
+    full_text_title: Повний текст ліцензії
+    jurisdiction_text: Ця Ліцензія регулюється та тлумачиться відповідно до законодавства
+      Англії та Уельсу. Всі спори підлягають виключній юрисдикції судів Англії та
+      Уельсу.
+    jurisdiction_title: Застосовне право
+    not_opensource_text: Ця ліцензія не надає жодних прав за будь-якою ліцензією open
+      source, схваленою OSI. Жодна частина програмного забезпечення не підлягає автоматичному
+      переліцензуванню або конвертації в MIT, Apache, GPL чи іншу ліцензію open source.
+    not_opensource_title: Це НЕ є Open Source
+    page_title: Ліцензія — LibreMedia
+    summary_text: Це програмне забезпечення надається на умовах ліцензії Source-Available
+      Commercial License. Вихідний код є публічним за задумом, але це НЕ є open source.
+    summary_title: Резюме ліцензії
+    title: Ліцензія
+    view_on_github: Переглянути LICENSE на GitHub
+    warranty_text: ПРОГРАМНЕ ЗАБЕЗПЕЧЕННЯ НАДАЄТЬСЯ «ЯК Є», БЕЗ БУДЬ-ЯКИХ ГАРАНТІЙ,
+      ЯВНИХ ЧИ НЕЯВНИХ, ВКЛЮЧАЮЧИ ГАРАНТІЇ ПРИДАТНОСТІ ДЛЯ ПРОДАЖУ АБО ПРИДАТНОСТІ
+      ДЛЯ ПЕВНОЇ МЕТИ.
+    warranty_title: Відмова від гарантій
+  nav:
+    about: Про нас
+    admin: Панель адміністратора
+    blog: Блог
+    contact: Контакти
+    control_panel: Панель керування
+    dashboard: Панель
+    features: Функції
+    home: Головна
+    login: Увійти
+    logout: Вийти
+    menu: Меню
+    my_blog: Мій блог
+    photos: Фото
+    pricing: Ціни
+    profile: Профіль
+    register: Почати
+    settings: Налаштування
+    stop_impersonating: Stop impersonating
+    videos: Відео
+  navigation:
+    main: Головна навігація
   notifications:
-    title: "Сповіщення"
-    mark_all_read: "Позначити всі як прочитані"
-    no_notifications: "Немає сповіщень"
-    new_comment:
-      title: "Новий коментар"
-      message: "%{actor} прокоментував ваш %{content_type}"
     comment_reply:
-      title: "Нова відповідь"
       message: "%{actor} відповів на ваш коментар"
-    new_follower:
-      title: "Новий підписник"
-      message: "%{actor} підписався на вас"
+      title: Нова відповідь
+    mark_all_read: Позначити всі як прочитані
+    new_comment:
+      message: "%{actor} прокоментував ваш %{content_type}"
+      title: Новий коментар
     new_donation:
-      title: "Нова пожертва"
-      message: "Ви отримали пожертву %{amount}"
+      message: Ви отримали пожертву %{amount}
+      title: Нова пожертва
+    new_follower:
+      message: "%{actor} підписався на вас"
+      title: Новий підписник
+    no_notifications: Немає сповіщень
     post_published:
-      title: "Пост опубліковано"
-      message: "Ваш пост було опубліковано"
-
-  # Subscriptions
-  subscriptions:
-    current_plan: "Поточний план"
-    upgrade: "Покращити"
-    downgrade: "Знизити"
-    cancel: "Скасувати підписку"
-    expires_at: "Закінчується"
-    days_remaining: "Залишилось %{count} днів"
-    features: "Функції"
-
-  # Price plans
+      message: Ваш пост було опубліковано
+      title: Пост опубліковано
+    title: Сповіщення
+  partners:
+    join_message: Приєднуйтесь до спільноти, яка сама підтримує свої медіа — без державної
+      пропаганди, без корумпованих спонсорів, без цензури.
+    subtitle: Вільні медіа означають незалежні медіа. Справжня незалежність вимагає
+      фінансової незалежності — підтриманої свідомою аудиторією.
+    title: Партнерські Медіа та Лідери Думок
+  photos:
+    description: Опис
+    no_photos: Фото поки немає
+    title: Заголовок
+    upload_photo: Завантажити фото
+  posts:
+    archived: В архіві
+    category: Категорія
+    comments: "%{count} коментарів"
+    content: Зміст
+    create_post: Створити пост
+    draft: Чернетка
+    edit_post: Редагувати пост
+    featured: Обране
+    no_posts: Постів поки немає
+    pending: На перевірці
+    published: Опубліковано
+    published_at: Опубліковано
+    reading_time: "%{minutes} хв читання"
+    related_posts: Схожі пости
+    status: Статус
+    tags: Теги
+    title: Заголовок
+    views: "%{count} переглядів"
   price_plans:
-    free: "Безкоштовний"
-    basic: "Базовий"
-    professional: "Професійний"
-    enterprise: "Enterprise"
+    basic: Базовий
+    disk_space: "%{size} сховища"
+    enterprise: Enterprise
+    features:
+      analytics: Базова аналітика
+      basic_themes: Базові теми
+      custom_theme: Власна тема
+      export_data: Експорт даних
+      external_video: Зовнішнє відео (YouTube, Vimeo)
+      google_analytics: Інтеграція з Google Analytics
+      premium_themes: Premium теми
+      priority_support: Пріоритетна підтримка
+      remove_branding: Видалити брендинг
+      self_hosted_video: Власне відео
+      vanity_domain: Власний домен
+    free: Безкоштовний
     per_month: "/місяць"
     per_year: "/рік"
     posts_limit: "%{count} постів/місяць"
-    unlimited_posts: "Необмежена кількість постів"
-    disk_space: "%{size} сховища"
-    features:
-      basic_themes: "Базові теми"
-      premium_themes: "Premium теми"
-      custom_theme: "Власна тема"
-      external_video: "Зовнішнє відео (YouTube, Vimeo)"
-      self_hosted_video: "Власне відео"
-      vanity_domain: "Власний домен"
-      analytics: "Базова аналітика"
-      google_analytics: "Інтеграція з Google Analytics"
-      export_data: "Експорт даних"
-      remove_branding: "Видалити брендинг"
-      priority_support: "Пріоритетна підтримка"
-
-  # Errors
-  errors:
-    not_found: "Сторінку не знайдено"
-    unauthorized: "У вас немає прав для виконання цієї дії"
-    forbidden: "Доступ заборонено"
-    internal_error: "Щось пішло не так"
-    validation_failed: "Помилка валідації"
-
-  # Privacy Policy page
+    professional: Професійний
+    unlimited_posts: Необмежена кількість постів
+  pricing:
+    basic:
+      analytics: Базова аналітика
+      forum_write: Повний доступ до форуму
+      live: Прямі трансляції
+      name: Базовий
+      posts: "%{count} постів/місяць"
+      storage: "%{size} сховища"
+      themes: Всі базові теми
+    enterprise:
+      ai: AI асистент
+      custom_theme: Власний дизайн теми
+      delegation: Делегування ролей
+      name: Enterprise
+      priority_support: Пріоритетна підтримка 1 день
+      reputation: Модератор репутації
+      storage: "%{size} сховища"
+      unlimited: Необмежені пости
+    free:
+      chat: Доступ до чату
+      forum_read: Читання форуму
+      name: Безкоштовний
+      posts: "%{count} постів/місяць"
+      storage: "%{size} сховища"
+      themes: Базові теми
+    per_month: "/міс."
+    popular: Найпопулярніший
+    professional:
+      analytics: Повна аналітика
+      domain: Власний домен
+      export: Експорт даних
+      name: Професійний
+      posts: "%{count} постів/місяць"
+      storage: "%{size} сховища"
+      support: Відповідь за 3 дні
+      video: Власний хостинг відео
+    subtitle: Почніть безкоштовно, масштабуйте коли потрібно. Без прихованих платежів.
+    title: Простий, Прозорий Прайс
   privacy:
-    title: "Політика Конфіденційності"
-    page_title: "Політика Конфіденційності — LibreMedia"
-    last_updated: "Останнє оновлення: %{date}"
-    intro_title: "1. Вступ"
-    intro_text: "Платформа LibreMedia управляється компанією Webgate Systems LTD. Ця Політика конфіденційності описує правила обробки персональних даних користувачів Платформи."
-    admin_title: "2. Адміністратор даних"
-    admin_intro: "Адміністратором персональних даних є:"
-    admin_company: "Компанія:"
-    admin_address: "Адреса:"
-    admin_email: "Email:"
-    data_scope_title: "3. Дані, які ми збираємо"
-    data_scope_intro: "Платформа збирає наступні персональні дані:"
-    data_identity: "Ідентифікаційні дані:"
-    data_identity_desc: "ім'я, прізвище, email, номер телефону"
-    data_content: "Дані контенту:"
-    data_content_desc: "опублікований контент, коментарі, матеріали користувача"
-    data_technical: "Технічні дані:"
-    data_technical_desc: "IP-адреса, тип браузера, інформація про пристрій, системні логи"
-    data_optional: "Опціональні дані:"
-    data_optional_desc: "дата народження, уподобання користувача"
-    purpose_title: "4. Мета обробки даних"
-    purpose_intro: "Персональні дані обробляються з наступними цілями:"
-    purpose_1: "Надання послуг через Платформу"
-    purpose_2: "Управління обліковими записами користувачів"
-    purpose_3: "Верифікація особи та авторизація доступу"
-    purpose_4: "Комунікація з користувачами (сповіщення, технічна підтримка)"
-    purpose_5: "Статистичний аналіз та покращення Платформи"
-    purpose_6: "Виконання правових зобов'язань"
-    purpose_7: "Запобігання шахрайству та зловживанням"
-    legal_basis_title: "5. Правова основа обробки"
-    legal_basis_intro: "Обробка персональних даних здійснюється на підставі:"
-    legal_basis_1: "Виконання договору (ст. 6(1)(b) GDPR)"
-    legal_basis_2: "Згоди користувача (ст. 6(1)(a) GDPR)"
-    legal_basis_3: "Юридичного зобов'язання (ст. 6(1)(c) GDPR)"
-    legal_basis_4: "Законних інтересів адміністратора (ст. 6(1)(f) GDPR)"
-    sharing_title: "6. Передача даних"
-    sharing_intro: "Персональні дані можуть передаватися:"
-    sharing_1: "Постачальникам технічних послуг (хостинг, аналітика), що діють як обробники даних"
-    sharing_2: "Державним органам відповідно до чинного законодавства"
-    sharing_3: "Бізнес-партнерам лише за згодою користувача"
-    retention_title: "7. Зберігання даних"
-    retention_intro: "Персональні дані зберігаються протягом:"
-    retention_1: "Активного використання Платформи користувачем"
-    retention_2: "Періоду, передбаченого законом (податкові правила, архівування документів)"
-    retention_3: "До відкликання згоди або подання заперечення (якщо застосовується)"
-    rights_title: "8. Ваші права"
-    rights_intro: "Ви маєте право на:"
-    right_access: "Доступ до своїх персональних даних"
-    right_rectification: "Виправлення (коригування) даних"
-    right_erasure: "Видалення даних (\"право бути забутим\")"
-    right_restriction: "Обмеження обробки"
-    right_portability: "Перенесення даних"
-    right_objection: "Заперечення проти обробки"
-    right_withdraw: "Відкликання згоди в будь-який момент"
-    right_complaint: "Подання скарги до наглядового органу"
-    security_title: "9. Безпека даних"
-    security_text: "Ми застосовуємо відповідні технічні та організаційні заходи для забезпечення безпеки даних, включаючи шифрування з'єднань (HTTPS), регулярне резервне копіювання та контроль доступу."
-    cookies_title: "10. Файли cookies"
-    cookies_text: "Платформа використовує файли cookies для забезпечення належного функціонування, запам'ятовування уподобань користувача та аналізу трафіку. Детальна інформація доступна в нашій Політиці cookies."
-    changes_title: "11. Зміни в політиці конфіденційності"
-    changes_text: "Ми залишаємо за собою право вносити зміни до цієї Політики конфіденційності. Користувачі будуть повідомлені про будь-які зміни через Платформу або електронною поштою."
-    contact_title: "12. Контакти"
-    contact_intro: "З питань захисту персональних даних зверніться до нас:"
-
-  # ActiveRecord
-  activerecord:
-    models:
-      user: "Користувач"
-      post: "Пост"
-      video: "Відео"
-      photo: "Фото"
-      comment: "Коментар"
-      category: "Категорія"
-      tag: "Тег"
-      page: "Сторінка"
-    attributes:
-      user:
-        email: "Email"
-        password: "Пароль"
-        username: "Ім'я користувача"
-        first_name: "Ім'я"
-        last_name: "Прізвище"
-        locale: "Мова"
-        timezone: "Часовий пояс"
-        bio: "Біографія"
-      post:
-        title: "Заголовок"
-        content: "Зміст"
-        slug: "Slug"
-        status: "Статус"
+    admin_address: 'Адреса:'
+    admin_company: 'Компанія:'
+    admin_email: 'Email:'
+    admin_intro: 'Адміністратором персональних даних є:'
+    admin_title: 2. Адміністратор даних
+    changes_text: Ми залишаємо за собою право вносити зміни до цієї Політики конфіденційності.
+      Користувачі будуть повідомлені про будь-які зміни через Платформу або електронною
+      поштою.
+    changes_title: 11. Зміни в політиці конфіденційності
+    contact_intro: 'З питань захисту персональних даних зверніться до нас:'
+    contact_title: 12. Контакти
+    cookies_text: Платформа використовує файли cookies для забезпечення належного
+      функціонування, запам'ятовування уподобань користувача та аналізу трафіку. Детальна
+      інформація доступна в нашій Політиці cookies.
+    cookies_title: 10. Файли cookies
+    data_content: 'Дані контенту:'
+    data_content_desc: опублікований контент, коментарі, матеріали користувача
+    data_identity: 'Ідентифікаційні дані:'
+    data_identity_desc: ім'я, прізвище, email, номер телефону
+    data_optional: 'Опціональні дані:'
+    data_optional_desc: дата народження, уподобання користувача
+    data_scope_intro: 'Платформа збирає наступні персональні дані:'
+    data_scope_title: 3. Дані, які ми збираємо
+    data_technical: 'Технічні дані:'
+    data_technical_desc: IP-адреса, тип браузера, інформація про пристрій, системні
+      логи
+    intro_text: Платформа LibreMedia управляється компанією Webgate Systems LTD. Ця
+      Політика конфіденційності описує правила обробки персональних даних користувачів
+      Платформи.
+    intro_title: 1. Вступ
+    last_updated: 'Останнє оновлення: %{date}'
+    legal_basis_1: Виконання договору (ст. 6(1)(b) GDPR)
+    legal_basis_2: Згоди користувача (ст. 6(1)(a) GDPR)
+    legal_basis_3: Юридичного зобов'язання (ст. 6(1)(c) GDPR)
+    legal_basis_4: Законних інтересів адміністратора (ст. 6(1)(f) GDPR)
+    legal_basis_intro: 'Обробка персональних даних здійснюється на підставі:'
+    legal_basis_title: 5. Правова основа обробки
+    page_title: Політика Конфіденційності — LibreMedia
+    purpose_1: Надання послуг через Платформу
+    purpose_2: Управління обліковими записами користувачів
+    purpose_3: Верифікація особи та авторизація доступу
+    purpose_4: Комунікація з користувачами (сповіщення, технічна підтримка)
+    purpose_5: Статистичний аналіз та покращення Платформи
+    purpose_6: Виконання правових зобов'язань
+    purpose_7: Запобігання шахрайству та зловживанням
+    purpose_intro: 'Персональні дані обробляються з наступними цілями:'
+    purpose_title: 4. Мета обробки даних
+    retention_1: Активного використання Платформи користувачем
+    retention_2: Періоду, передбаченого законом (податкові правила, архівування документів)
+    retention_3: До відкликання згоди або подання заперечення (якщо застосовується)
+    retention_intro: 'Персональні дані зберігаються протягом:'
+    retention_title: 7. Зберігання даних
+    right_access: Доступ до своїх персональних даних
+    right_complaint: Подання скарги до наглядового органу
+    right_erasure: Видалення даних ("право бути забутим")
+    right_objection: Заперечення проти обробки
+    right_portability: Перенесення даних
+    right_rectification: Виправлення (коригування) даних
+    right_restriction: Обмеження обробки
+    right_withdraw: Відкликання згоди в будь-який момент
+    rights_intro: 'Ви маєте право на:'
+    rights_title: 8. Ваші права
+    security_text: Ми застосовуємо відповідні технічні та організаційні заходи для
+      забезпечення безпеки даних, включаючи шифрування з'єднань (HTTPS), регулярне
+      резервне копіювання та контроль доступу.
+    security_title: 9. Безпека даних
+    sharing_1: Постачальникам технічних послуг (хостинг, аналітика), що діють як обробники
+      даних
+    sharing_2: Державним органам відповідно до чинного законодавства
+    sharing_3: Бізнес-партнерам лише за згодою користувача
+    sharing_intro: 'Персональні дані можуть передаватися:'
+    sharing_title: 6. Передача даних
+    title: Політика Конфіденційності
+  site:
+    description: Незалежна мультимедійна платформа для свободи вираження
+    title: LibreMedia — Свобода Слова, Вільні Медіа
+  sso_authorize:
+    footer_note: Цей доступ можна буде відкликати пізніше в налаштуваннях облікового
+      запису.
+    page_title: Авторизація доступу
+    redirect_label: URI перенаправлення
+    scopes:
+      email: Читання вашої електронної пошти
+      offline_access: Збереження доступу, коли ви офлайн
+      openid: Підтвердження вашої особи
+      profile: Читання базових даних профілю
+    scopes_title: Запитані дозволи
+    subtitle: Перевірте дозволи, які запитує застосунок.
+    title: Авторизація доступу
+    unknown_app: Невідомий застосунок
+  subscriptions:
+    cancel: Скасувати підписку
+    current_plan: Поточний план
+    days_remaining: Залишилось %{count} днів
+    downgrade: Знизити
+    expires_at: Закінчується
+    features: Функції
+    upgrade: Покращити
+  tagline: Твій голос, твоя платформа
+  theme:
+    toggle: Переключити темну тему
+  themes:
+    am:
+      comments:
+        banned_from_blog: You are permanently banned from this blog.
+      contact:
+        sent: Wiadomosc zostala wyslana.
+      content:
+        related_video: Related video
+      newsletter:
+        subscribed: Zapisano do newslettera.
+  time:
+    formats:
+      date_only: "%d %B %Y"
+      long: "%d %B %Y at %H:%M"
+      short: "%d %b %Y"
+  users:
+    edit_profile: Редагувати профіль
+    followers: Підписники
+    following: Підписки
+    notifications: Сповіщення
+    photos: Фото
+    posts: Пости
+    profile: Профіль
+    settings: Налаштування
+    videos: Відео
+  video:
+    not_supported: Ваш браузер не підтримує відтворення відео.
+  videos:
+    create_video: Додати відео
+    description: Опис
+    duration: Тривалість
+    no_videos: Відео поки немає
+    provider: Джерело
+    self_hosted: Власний хостинг
+    title: Заголовок

@@ -677,6 +677,32 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@tiptap/pm@npm:^2.7.4":
+  version: 2.27.3
+  resolution: "@tiptap/pm@npm:2.27.3"
+  dependencies:
+    prosemirror-changeset: ^2.3.0
+    prosemirror-collab: ^1.3.1
+    prosemirror-commands: ^1.6.2
+    prosemirror-dropcursor: ^1.8.1
+    prosemirror-gapcursor: ^1.3.2
+    prosemirror-history: ^1.4.1
+    prosemirror-inputrules: ^1.4.0
+    prosemirror-keymap: ^1.2.2
+    prosemirror-markdown: ^1.13.1
+    prosemirror-menu: ^1.2.4
+    prosemirror-model: ^1.23.0
+    prosemirror-schema-basic: ^1.2.3
+    prosemirror-schema-list: ^1.4.1
+    prosemirror-state: ^1.4.3
+    prosemirror-tables: ^1.6.4
+    prosemirror-trailing-node: ^3.0.0
+    prosemirror-transform: ^1.10.2
+    prosemirror-view: ^1.42.3
+  checksum: 620c720cf10fa5db3f6a251276e01198fd04246aa65817815f258dc2394a3ef75190fdcc75939e0faaf8e8466c45e671dfa2b284e385b3d2965b163b53e11da1
+  languageName: node
+  linkType: hard
+
 "@tiptap/starter-kit@npm:^2.7.4":
   version: 2.27.2
   resolution: "@tiptap/starter-kit@npm:2.27.2"
@@ -788,6 +814,7 @@ __metadata:
     "@tiptap/extension-image": ^2.7.4
     "@tiptap/extension-link": ^2.7.4
     "@tiptap/extension-placeholder": ^2.7.4
+    "@tiptap/pm": ^2.7.4
     "@tiptap/starter-kit": ^2.7.4
     bootstrap: ^5.3.8
     bootstrap-icons: ^1.13.1
@@ -1524,6 +1551,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"prosemirror-model@npm:^1.25.12":
+  version: 1.25.13
+  resolution: "prosemirror-model@npm:1.25.13"
+  dependencies:
+    orderedmap: ^2.0.0
+  checksum: 0bc36934020f38054af1f1f2d187287f06fd0c70d1bd05cb3a2c0db55754e601539d393ae85173b0258ca9335c209a32705719f76e6a205e6a4964aa9311255f
+  languageName: node
+  linkType: hard
+
 "prosemirror-schema-basic@npm:^1.2.3":
   version: 1.2.4
   resolution: "prosemirror-schema-basic@npm:1.2.4"
@@ -1599,6 +1635,17 @@ __metadata:
     prosemirror-state: ^1.0.0
     prosemirror-transform: ^1.1.0
   checksum: b0c3e464a33eda2eccf52e2bc8e3d6cc1740833b5242b384dd0839ecb129cd005f49c24127b5b905f3f2af8e4fe3a0ff09f12ed23df1e53284bd4639137d53c2
+  languageName: node
+  linkType: hard
+
+"prosemirror-view@npm:^1.42.3":
+  version: 1.44.1
+  resolution: "prosemirror-view@npm:1.44.1"
+  dependencies:
+    prosemirror-model: ^1.25.12
+    prosemirror-state: ^1.0.0
+    prosemirror-transform: ^1.1.0
+  checksum: e82e5f776ad73f8fcf6f823511eba97f5a0c7b01c56fa547694b1dc4154fb98b7ab1acb3619a03b302fb32547d3f4d67c3e1215f58c24d7b08b79e80b241d188
   languageName: node
   linkType: hard
 

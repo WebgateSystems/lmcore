@@ -1,0 +1,15 @@
+---
+openapi: 3.0.1
+info:
+  title: LibreMedia API
+  version: v1
+paths: {}
+servers:
+- url: http://localhost:3000
+  description: Local development
+components:
+  securitySchemes:
+    bearer_auth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT

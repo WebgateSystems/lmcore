@@ -1,0 +1,51 @@
+base_locale: en
+locales: [en, pl, uk, ru, lt]
+
+data:
+  read:
+    - config/locales/**/*.yml
+  write:
+    - config/locales/%{locale}.yml
+
+search:
+  paths:
+    - app/
+    - config/
+    - lib/
+  exclude:
+    - app/assets
+    - app/assets/builds
+    - app/javascript
+    - config/locales
+    - config/routes.rb
+    - docs
+    - node_modules
+    - public
+    - vendor
+
+ignore_unused:
+  - activerecord.*
+  - app_name
+  - auth.*
+  - comments.*
+  - common.*
+  - content.*
+  - cta.*
+  - dashboard.*
+  - date.*
+  - devise.*
+  - errors.*
+  - footer.*
+  - nav.*
+  - notifications.*
+  - photos.*
+  - posts.*
+  - price_plans.*
+  - pricing.*
+  - privacy.*
+  - subscriptions.*
+  - tagline
+  - themes.*
+  - time.*
+  - users.*
+  - videos.*

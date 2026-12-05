@@ -1,540 +1,1233 @@
+---
 en:
-  app_name: "LibreMedia"
-  tagline: "Your voice, your platform"
-
-  # Site metadata
-  site:
-    title: "LibreMedia — Free Speech, Free Media"
-    description: "Independent multimedia publishing platform for free expression"
-
-  # Navigation
-  navigation:
-    main: "Main navigation"
-
-  nav:
-    home: "Home"
-    features: "Features"
-    pricing: "Pricing"
-    about: "About"
-    blog: "Blog"
-    videos: "Videos"
-    photos: "Photos"
-    contact: "Contact"
-    login: "Log in"
-    logout: "Log out"
-    register: "Get Started"
-    profile: "Profile"
-    settings: "Settings"
-    dashboard: "Dashboard"
-    control_panel: "Control Panel"
-    my_blog: "My Blog"
-    admin: "Admin Panel"
-    menu: "Menu"
-
-  # Theme
-  theme:
-    toggle: "Toggle dark mode"
-
-  # Hero section
-  hero:
-    title: "Your Voice. Your Platform. Your Freedom."
-    subtitle: "LibreMedia is an independent publishing platform where journalists, veterans, and truth-seekers can share their stories without fear of censorship."
-    watch_video: "Watch Introduction"
-
-  # Trust badges
-  badges:
-    open_export: "Open Export"
-    no_lockin: "No Lock-in"
-    e2e_optional: "E2E Encryption"
-
-  # Call to actions
-  cta:
-    get_started: "Get Started Free"
-    join_movement: "Join the Movement"
-    start_free: "Start Free"
-    choose_plan: "Choose Plan"
-    contact_sales: "Contact Sales"
-
-  # Features section
-  features:
-    title: "Everything You Need to Tell Your Story"
-    subtitle: "A complete platform for bloggers, journalists, and content creators who value freedom of expression."
-    blog:
-      title: "Personal Blog"
-      description: "Create your own space with customizable themes. Import from WordPress, export anytime."
-    video:
-      title: "Video Hosting"
-      description: "Host your own videos or embed from YouTube and Vimeo. No algorithmic suppression."
-    forum:
-      title: "Community Forum"
-      description: "Build communities around topics that matter. Moderation tools you control."
-    chat:
-      title: "Secure Chat"
-      description: "End-to-end encrypted messaging ready for the post-quantum era."
-    live:
-      title: "Live Streaming"
-      description: "Broadcast live with viewer interaction and direct monetization support."
-    reputation:
-      title: "Reputation System"
-      description: "Evidence-based accountability for public figures and organizations."
-
-  # Pricing section
-  pricing:
-    title: "Simple, Transparent Pricing"
-    subtitle: "Start free, scale when you need to. No hidden fees, no surprises."
-    per_month: "/mo"
-    popular: "Most Popular"
-    free:
-      name: "Free"
-      posts: "%{count} posts/month"
-      storage: "%{size} storage"
-      themes: "Basic themes"
-      chat: "Chat access"
-      forum_read: "Forum read access"
-    basic:
-      name: "Basic"
-      posts: "%{count} posts/month"
-      storage: "%{size} storage"
-      themes: "All basic themes"
-      analytics: "Basic analytics"
-      forum_write: "Full forum access"
-      live: "Live streaming"
-    professional:
-      name: "Professional"
-      posts: "%{count} posts/month"
-      storage: "%{size} storage"
-      video: "Self-hosted video"
-      domain: "Custom domain"
-      analytics: "Full analytics"
-      export: "Data export"
-      support: "3-day support response"
-    enterprise:
-      name: "Enterprise"
-      unlimited: "Unlimited posts"
-      storage: "%{size} storage"
-      custom_theme: "Custom theme design"
-      delegation: "Role delegation"
-      ai: "AI assistant"
-      reputation: "Reputation moderator"
-      priority_support: "Priority 1-day support"
-
-  # About section
   about:
-    title: "Why LibreMedia?"
-    description: "We believe free expression is fundamental to democracy. In an era of algorithmic censorship and platform lock-in, we provide a space where your voice can be heard."
+    description: We believe free expression is fundamental to democracy. In an era
+      of algorithmic censorship and platform lock-in, we provide a space where your
+      voice can be heard.
     point1:
-      title: "No Arbitrary Censorship"
-      description: "Clear, transparent moderation policies. No shadow bans, no algorithmic suppression."
+      description: Clear, transparent moderation policies. No shadow bans, no algorithmic
+        suppression.
+      title: No Arbitrary Censorship
     point2:
-      title: "Global Reach"
-      description: "Full multilingual support. Reach audiences in Poland, Ukraine, Lithuania, and beyond."
+      description: Full multilingual support. Reach audiences in Poland, Ukraine,
+        Lithuania, and beyond.
+      title: Global Reach
     point3:
-      title: "Community First"
-      description: "Built for journalists, veterans, activists, and anyone who values truth and transparency."
-
-  # FAQ section
-  faq:
-    short_title: "FAQ"
-    title: "Frequently Asked Questions"
-    subtitle: "Answers to questions about LibreMedia's licensing and business model."
-    q1:
-      question: "This is not open source!"
-      answer: "Correct. LibreMedia does not claim to be open source and does not use an OSI-approved license. The code is public by design, not by obligation."
-    q2:
-      question: "You're abusing the open source community?"
-      answer: "No. We do not mislabel the project, do not use open source licenses deceptively, and do not restrict rights retroactively. Everything is explicit from day one."
-    q3:
-      question: "Why not AGPL?"
-      answer: "Because AGPL is incompatible with sustainable SaaS development and does not effectively prevent commercial parasitism or service cloning."
-    q4:
-      question: "Why can't I host this myself?"
-      answer: "Because hosting and operating the platform IS the product. LibreMedia already provides a free non-commercial tier via the official SaaS. Self-hosting or running your own service is outside the scope of permitted use."
-    q5:
-      question: "Why allow pull requests if the product is commercial?"
-      answer: "Because transparency and quality benefit everyone. Contributors submit changes knowingly and under clear terms."
-    q6:
-      question: "What if I fork it privately?"
-      answer: "Forking or modifying the code beyond evaluation or contribution purposes requires a commercial license. Unauthorized use violates the license and applicable law."
-
-  # Partners section
-  partners:
-    title: "Partner Media and Opinion Leaders"
-    subtitle: "Free media means independent media. True independence requires financial independence — supported by conscious audiences."
-    join_message: "Join a community that supports its own media — no state propaganda, no corrupt sponsors, no censorship."
-
-  # Carousel navigation
-  carousel:
-    prev: "Previous"
-    next: "Next"
-
-  # License page
-  license:
-    title: "License"
-    page_title: "License — LibreMedia"
-    badge: "SOURCE-AVAILABLE COMMERCIAL LICENSE (SACL-1.0)"
-    copyright_title: "Copyright Notice"
-    summary_title: "License Summary"
-    summary_text: "This software is made available under the terms of the Source-Available Commercial License. The source code is public by design, but this is NOT open source."
-    disclaimer: "THIS SOFTWARE IS NOT OPEN SOURCE. The code is public for viewing, but commercial use requires a separate license."
-    can_do_title: "What You Can Do"
-    can_view: "View and analyze the source code"
-    can_evaluate: "Run locally solely for evaluation and testing purposes"
-    can_audit: "Conduct security audits and code reviews"
-    can_contribute: "Modify solely for the purpose of submitting contributions (pull requests)"
-    cannot_do_title: "What You CANNOT Do"
-    cannot_commercial: "Use for commercial purposes without a license"
-    cannot_saas: "Offer as SaaS, hosted service, or platform"
-    cannot_redistribute: "Redistribute, sublicense, or sell"
-    cannot_compete: "Create competing products or services"
-    contributions_title: "Contributions"
-    contributions_text: "Any contribution submitted to the project is licensed to the Licensor on an exclusive, perpetual, irrevocable, worldwide, royalty-free basis."
-    not_opensource_title: "This is NOT Open Source"
-    not_opensource_text: "This License does not grant any rights under any OSI-approved open source license. No part of the Software is subject to automatic relicensing or conversion to MIT, Apache, GPL, or any other open source license."
-    warranty_title: "Disclaimer of Warranty"
-    warranty_text: "THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT."
-    jurisdiction_title: "Governing Law"
-    jurisdiction_text: "This License shall be governed by and construed in accordance with the laws of England and Wales. Any disputes shall be subject to the exclusive jurisdiction of the courts of England and Wales."
-    full_text_title: "Full License Text"
-    full_text_intro: "The full license text is available in the source repository:"
-    view_on_github: "View LICENSE on GitHub"
-    contact_title: "Contact"
-    contact_text: "For commercial licensing and legal inquiries:"
-
-  # Footer
-  footer:
-    tagline: "Free Speech, Free Media"
-    product: "Product"
-    company: "Company"
-    legal: "Legal"
-    docs: "Documentation"
-    contact: "Contact"
-    careers: "Careers"
-    careers_note: "Careers — no open positions"
-    privacy: "Privacy Policy"
-    terms: "Terms of Service"
-    accessibility: "Accessibility"
-    rights: "All rights reserved."
-
-  # Video
-  video:
-    not_supported: "Your browser does not support video playback."
-
-  # Common
-  common:
-    save: "Save"
-    cancel: "Cancel"
-    delete: "Delete"
-    edit: "Edit"
-    create: "Create"
-    update: "Update"
-    back: "Back"
-    next: "Next"
-    previous: "Previous"
-    search: "Search"
-    loading: "Loading..."
-    no_results: "No results found"
-    confirm_delete: "Are you sure you want to delete this?"
-    yes: "Yes"
-    no: "No"
-    or: "or"
-    and: "and"
-
-  # Authentication
-  auth:
-    sign_in: "Sign in"
-    sign_up: "Sign up"
-    sign_out: "Sign out"
-    forgot_password: "Forgot password?"
-    reset_password: "Reset password"
-    email: "Email"
-    password: "Password"
-    password_confirmation: "Confirm password"
-    remember_me: "Remember me"
-    no_account: "Don't have an account?"
-    have_account: "Already have an account?"
-    display_name: "Display name"
-    multilingual_label: "Multilingual field"
-    multilingual_legend: "This value is edited for the active interface language only."
-    identity_fields_locked_hint: "Only a super administrator can change your username. It is tied to your account across the site."
-    new_password: "New password"
-    leave_blank_if_unchanged: "Leave blank if unchanged"
-    current_password: "Current password"
-    current_password_hint: "Only required when you choose a new password above."
-    update_profile: "Update profile"
-    invitation_intro: "You were invited to join. Sign up using %{email} -- your team role will be granted automatically."
-    sign_in_with_google: "Continue with Google"
-    sign_in_with_facebook: "Continue with Facebook"
-    sign_in_with_apple: "Continue with Apple"
-    sign_up_with_google: "Sign up with Google"
-    sign_up_with_facebook: "Sign up with Facebook"
-    sign_up_with_apple: "Sign up with Apple"
-    or_continue_with: "or Continue with"
-    oauth_failed: "Social login failed. Please try again."
-    sso_state_mismatch: "Invalid SSO state. Please retry login."
-    sso_failed: "SSO sign in failed."
-    sso_user_not_found: "Could not map SSO user."
-
-  doorkeeper:
-    authorizations:
-      buttons:
-        authorize: "Authorize access"
-        deny: "Cancel"
-
-  sso_authorize:
-    page_title: "Authorize access"
-    title: "Authorize access"
-    subtitle: "Review the permissions requested by this application."
-    unknown_app: "Unknown application"
-    redirect_label: "Redirect URI"
-    scopes_title: "Requested permissions"
-    footer_note: "You can revoke this access later in your account settings."
-    scopes:
-      openid: "Verify your identity"
-      profile: "Read your basic profile"
-      email: "Read your email address"
-      offline_access: "Maintain access when you are offline"
-
-  # User
-  users:
-    profile: "Profile"
-    edit_profile: "Edit profile"
-    followers: "Followers"
-    following: "Following"
-    posts: "Posts"
-    videos: "Videos"
-    photos: "Photos"
-    settings: "Settings"
-    notifications: "Notifications"
-
-  # Posts
-  posts:
-    title: "Title"
-    content: "Content"
-    category: "Category"
-    tags: "Tags"
-    status: "Status"
-    published_at: "Published at"
-    draft: "Draft"
-    pending: "Pending review"
-    published: "Published"
-    archived: "Archived"
-    featured: "Featured"
-    reading_time: "%{minutes} min read"
-    views: "%{count} views"
-    comments: "%{count} comments"
-    related_posts: "Related posts"
-    no_posts: "No posts yet"
-    create_post: "Create post"
-    edit_post: "Edit post"
-
-  # Videos
-  videos:
-    title: "Title"
-    description: "Description"
-    duration: "Duration"
-    provider: "Provider"
-    self_hosted: "Self-hosted"
-    no_videos: "No videos yet"
-    create_video: "Add video"
-
-  # Photos
-  photos:
-    title: "Title"
-    description: "Description"
-    no_photos: "No photos yet"
-    upload_photo: "Upload photo"
-
-  # Comments
-  comments:
-    add_comment: "Add comment"
-    your_comment: "Your comment"
-    guest_name: "Your name"
-    guest_email: "Your email"
-    reply: "Reply"
-    replies: "%{count} replies"
-    pending_approval: "Your comment is pending approval"
-    no_comments: "No comments yet. Be the first to comment!"
-    posted: "Thanks for your comment."
-    disabled: "Comments are disabled for this post."
-    confirm_email_required: "Please confirm your email address to comment."
-    cta_signup: "Want to comment? Create an account first — it only takes a moment."
-    cta_signup_button: "Create account"
-    cta_login: "or sign in"
-    banned_from_blog: "You are permanently banned from this blog."
-
-  # Notifications
-  notifications:
-    title: "Notifications"
-    mark_all_read: "Mark all as read"
-    no_notifications: "No notifications"
-    new_comment:
-      title: "New comment"
-      message: "%{actor} commented on your %{content_type}"
-    comment_reply:
-      title: "New reply"
-      message: "%{actor} replied to your comment"
-    new_follower:
-      title: "New follower"
-      message: "%{actor} started following you"
-    new_donation:
-      title: "New donation"
-      message: "You received a donation of %{amount}"
-    post_published:
-      title: "Post published"
-      message: "Your post has been published"
-
-  # Subscriptions
-  subscriptions:
-    current_plan: "Current plan"
-    upgrade: "Upgrade"
-    downgrade: "Downgrade"
-    cancel: "Cancel subscription"
-    expires_at: "Expires at"
-    days_remaining: "%{count} days remaining"
-    features: "Features"
-
-  # Price plans
-  price_plans:
-    free: "Free"
-    basic: "Basic"
-    professional: "Professional"
-    enterprise: "Enterprise"
-    per_month: "/month"
-    per_year: "/year"
-    posts_limit: "%{count} posts/month"
-    unlimited_posts: "Unlimited posts"
-    disk_space: "%{size} storage"
-    features:
-      basic_themes: "Basic themes"
-      premium_themes: "Premium themes"
-      custom_theme: "Custom theme"
-      external_video: "External video (YouTube, Vimeo)"
-      self_hosted_video: "Self-hosted video"
-      vanity_domain: "Custom domain"
-      analytics: "Basic analytics"
-      google_analytics: "Google Analytics integration"
-      export_data: "Export data"
-      remove_branding: "Remove branding"
-      priority_support: "Priority support"
-
-  # Errors
-  errors:
-    not_found: "Page not found"
-    unauthorized: "You are not authorized to perform this action"
-    forbidden: "Access denied"
-    internal_error: "Something went wrong"
-    validation_failed: "Validation failed"
-
-  # Time
-  time:
-    formats:
-      short: "%d %b %Y"
-      long: "%d %B %Y at %H:%M"
-      date_only: "%d %B %Y"
-
-  # Date
-  date:
-    formats:
-      short: "%d %b %Y"
-      long: "%d %B %Y"
-
-  # Privacy Policy page
-  privacy:
-    title: "Privacy Policy"
-    page_title: "Privacy Policy — LibreMedia"
-    last_updated: "Last updated: %{date}"
-    intro_title: "1. Introduction"
-    intro_text: "The LibreMedia platform is operated by Webgate Systems LTD. This Privacy Policy describes how we collect, use, and protect your personal data when using the Platform."
-    admin_title: "2. Data Controller"
-    admin_intro: "The data controller is:"
-    admin_company: "Company:"
-    admin_address: "Address:"
-    admin_email: "Email:"
-    data_scope_title: "3. Data We Collect"
-    data_scope_intro: "The Platform collects the following personal data:"
-    data_identity: "Identity data:"
-    data_identity_desc: "name, email address, phone number"
-    data_content: "Content data:"
-    data_content_desc: "published content, comments, user-submitted materials"
-    data_technical: "Technical data:"
-    data_technical_desc: "IP address, browser type, device information, system logs"
-    data_optional: "Optional data:"
-    data_optional_desc: "date of birth, user preferences"
-    purpose_title: "4. Purpose of Data Processing"
-    purpose_intro: "Personal data is processed for the following purposes:"
-    purpose_1: "Providing services through the Platform"
-    purpose_2: "Managing user accounts"
-    purpose_3: "Identity verification and access authorization"
-    purpose_4: "Communication with users (notifications, technical support)"
-    purpose_5: "Statistical analysis and Platform improvement"
-    purpose_6: "Compliance with legal obligations"
-    purpose_7: "Fraud prevention and abuse detection"
-    legal_basis_title: "5. Legal Basis for Processing"
-    legal_basis_intro: "Personal data processing is based on:"
-    legal_basis_1: "Performance of a contract (Art. 6(1)(b) GDPR)"
-    legal_basis_2: "User consent (Art. 6(1)(a) GDPR)"
-    legal_basis_3: "Legal obligation (Art. 6(1)(c) GDPR)"
-    legal_basis_4: "Legitimate interests of the controller (Art. 6(1)(f) GDPR)"
-    sharing_title: "6. Data Sharing"
-    sharing_intro: "Personal data may be shared with:"
-    sharing_1: "Technical service providers (hosting, analytics) acting as data processors"
-    sharing_2: "Public authorities under applicable laws"
-    sharing_3: "Business partners only with user consent"
-    retention_title: "7. Data Retention"
-    retention_intro: "Personal data is retained for:"
-    retention_1: "The duration of active Platform use"
-    retention_2: "The period required by law (e.g., tax regulations, document archiving)"
-    retention_3: "Until consent is withdrawn or objection is raised (where applicable)"
-    rights_title: "8. Your Rights"
-    rights_intro: "You have the right to:"
-    right_access: "Access your personal data"
-    right_rectification: "Rectify (correct) your data"
-    right_erasure: "Erase your data (\"right to be forgotten\")"
-    right_restriction: "Restrict processing"
-    right_portability: "Data portability"
-    right_objection: "Object to processing"
-    right_withdraw: "Withdraw consent at any time"
-    right_complaint: "Lodge a complaint with a supervisory authority"
-    security_title: "9. Data Security"
-    security_text: "We implement appropriate technical and organizational measures to ensure data security, including connection encryption (HTTPS), regular backups, and access controls."
-    cookies_title: "10. Cookies"
-    cookies_text: "The Platform uses cookies to ensure proper functionality, remember user preferences, and analyze traffic. Detailed information is available in our Cookie Policy."
-    changes_title: "11. Changes to Privacy Policy"
-    changes_text: "We reserve the right to modify this Privacy Policy. Users will be notified of any changes through the Platform or by email."
-    contact_title: "12. Contact"
-    contact_intro: "For matters related to personal data protection, please contact us:"
-
-  # ActiveRecord
+      description: Built for journalists, veterans, activists, and anyone who values
+        truth and transparency.
+      title: Community First
+    title: Why LibreMedia?
   activerecord:
-    models:
-      user: "User"
-      post: "Post"
-      video: "Video"
-      photo: "Photo"
-      comment: "Comment"
-      category: "Category"
-      tag: "Tag"
-      page: "Page"
     attributes:
-      user:
-        email: "Email"
-        password: "Password"
-        username: "Username"
-        first_name: "First name"
-        last_name: "Last name"
-        locale: "Language"
-        timezone: "Time zone"
-        bio: "Bio"
       post:
-        title: "Title"
-        content: "Content"
-        slug: "Slug"
-        status: "Status"
+        content: Content
+        slug: Slug
+        status: Status
+        title: Title
+      user:
+        avatar: Avatar
+        bio: Bio
+        email: Email
+        first_name: First name
+        last_name: Last name
+        locale: Language
+        password: Password
+        timezone: Time zone
+        username: Username
     errors:
       models:
         user:
           attributes:
             email:
-              taken: "is already registered"
+              taken: is already registered
             username:
-              taken: "is already taken"
+              taken: is already taken
+    models:
+      category: Category
+      comment: Comment
+      page: Page
+      photo: Photo
+      post: Post
+      tag: Tag
+      user: User
+      video: Video
+  app_name: LibreMedia
+  auth:
+    current_password: Current password
+    current_password_hint: Only required when you choose a new password above.
+    display_name: Display name
+    email: Email
+    forgot_password: Forgot password?
+    have_account: Already have an account?
+    identity_fields_locked_hint: Only a super administrator can change your username.
+      It is tied to your account across the site.
+    invitation_intro: You were invited to join. Sign up using %{email} -- your team
+      role will be granted automatically.
+    leave_blank_if_unchanged: Leave blank if unchanged
+    multilingual_label: Multilingual field
+    multilingual_legend: This value is edited for the active interface language only.
+    new_password: New password
+    no_account: Don't have an account?
+    oauth_failed: Social login failed. Please try again.
+    or_continue_with: or Continue with
+    password: Password
+    password_confirmation: Confirm password
+    remember_me: Remember me
+    reset_password: Reset password
+    sign_in: Sign in
+    sign_in_with_apple: Continue with Apple
+    sign_in_with_facebook: Continue with Facebook
+    sign_in_with_google: Continue with Google
+    sign_out: Sign out
+    sign_up: Sign up
+    sign_up_with_apple: Sign up with Apple
+    sign_up_with_facebook: Sign up with Facebook
+    sign_up_with_google: Sign up with Google
+    sso_failed: SSO sign in failed.
+    sso_state_mismatch: Invalid SSO state. Please retry login.
+    sso_user_not_found: Could not map SSO user.
+    update_profile: Update profile
+  badges:
+    e2e_optional: E2E Encryption
+    no_lockin: No Lock-in
+    open_export: Open Export
+  carousel:
+    next: Next
+    prev: Previous
+  comments:
+    add_comment: Add comment
+    banned_from_blog: You are permanently banned from this blog.
+    confirm_email_required: Please confirm your email address to comment.
+    cta_login: or sign in
+    cta_signup: Want to comment? Create an account first — it only takes a moment.
+    cta_signup_button: Create account
+    disabled: Comments are disabled for this post.
+    guest_email: Your email
+    guest_name: Your name
+    no_comments: No comments yet. Be the first to comment!
+    pending_approval: Your comment is pending approval
+    posted: Thanks for your comment.
+    replies: "%{count} replies"
+    reply: Reply
+    your_comment: Your comment
+  common:
+    and: and
+    back: Back
+    cancel: Cancel
+    coming_soon: Coming soon
+    confirm_delete: Are you sure you want to delete this?
+    create: Create
+    delete: Delete
+    edit: Edit
+    'false': 'No'
+    loading: Loading...
+    next: Next
+    no_results: No results found
+    or: or
+    previous: Previous
+    save: Save
+    search: Search
+    'true': 'Yes'
+    update: Update
+  content:
+    related_video: Related video
+  cta:
+    choose_plan: Choose Plan
+    contact_sales: Contact Sales
+    get_started: Get Started Free
+    join_movement: Join the Movement
+    start_free: Start Free
+  dashboard:
+    a11y:
+      close: Close
+      collapse_sidebar: Collapse sidebar
+      interface_language: Interface language
+      toggle_navigation: Toggle navigation
+      toggle_theme: Toggle theme
+      user_menu: User menu
+    access_denied: You don't have permission to access the dashboard.
+    audience:
+      already_banned: Banned
+      ban: Permanent ban
+      ban_action: Ban
+      commenters: Commenters
+      comments_count: Comments
+      heading: Subscribers and commenters
+      last_activity: Last activity
+      no_commenters: No commenters yet.
+      no_subscribers: No subscribers yet.
+      reason_placeholder: Reason for ban
+      search: Search
+      search_placeholder: Search by email, username, first name or last name
+      subscribed_at: Subscribed at
+      subscribers: Newsletter subscribers
+      trust: Trusted commenter
+      trust_action: Trust
+      trusted_state: Trusted
+      untrust_action: Revoke
+    audit_logs:
+      index:
+        empty: No audit log entries found.
+        filter_all: All
+        filter_creates: Creates
+        filter_deletes: Deletes
+        filter_updates: Updates
+      show:
+        back: Back to audit log
+        changes: Changes
+    categories:
+      form:
+        category_type: Type
+        create: Create category
+        description_placeholder: Category description
+        name_placeholder: Category name
+        no_parent: "— None (root) —"
+        parent: Parent category
+        position: Position
+        position_placeholder: '0'
+        slug_placeholder: category-slug
+        update: Update category
+      index:
+        back: Back to categories
+        empty: No categories yet.
+        empty_cta: Create your first category
+        general_type: General
+        new: New category
+      types:
+        general: General
+        photos: Photos
+        posts: Posts
+        videos: Videos
+    comments:
+      index:
+        empty: No comments to moderate.
+        filter_all: All
+        filter_approved: Approved
+        filter_pending: Pending
+        filter_spam: Spam
+      show:
+        author: Author
+        back: Back to comments
+        date: Date
+        mark_spam: Mark as spam
+        'on': 'On'
+        status: Status
+        'true': 'On'
+    common:
+      active: Active
+      anonymous: Anonymous
+      approve: Approve
+      cancel: Cancel
+      clear_filter: Clear filter
+      confirm_delete: Are you sure?
+      confirm_delete_category: This will unlink all posts from this category. Are
+        you sure?
+      custom: Custom
+      delete: Delete
+      delete_forever: Delete forever
+      details: Details
+      edit: Edit
+      editor:
+        bold: Bold
+        bullet_list: Bullet list
+        h2: H2
+        h3: H3
+        italic: Italic
+        link: Link
+        link_prompt: Link prompt
+        ordered_list: Ordered list
+        quote: Quote
+        redo: Redo
+        source: Source
+        undo: Undo
+        unlink: Unlink
+      inactive: Inactive
+      mark_spam: Mark spam
+      none: "—"
+      pin: Pin as Top
+      save: Save
+      save_order_failed: Failed to save order. Please refresh.
+      search_placeholder: Search by title…
+      system: System
+      table:
+        action: Action
+        actions: Actions
+        author: Author
+        category: Category
+        comment: Comment
+        created: Created
+        date: Date
+        logo: Logo
+        name: Name
+        'on': 'On'
+        parent: Parent
+        posts: Posts
+        provider: Provider
+        published: Published
+        resource: Resource
+        slug: Slug
+        status: Status
+        thumbnail: Thumbnail
+        title: Title
+        'true': 'On'
+        type: Type
+        updated: Updated
+        url: URL
+        user: User
+      unpin: Unpin from Top
+    confirm:
+      default_message: Are you sure you want to continue?
+      default_title: Confirm action
+      photos:
+        detail: This action is irreversible. The photo file along with all of its
+          comments and replies, reactions, attachments and tag associations will be
+          permanently removed.
+        message: You are about to delete "%{title}".
+        title: Delete this photo forever?
+      posts:
+        detail: This action is irreversible. The article and everything attached to
+          it — comments and replies, reactions, inline images and document attachments,
+          and tag associations — will be permanently removed.
+        message: You are about to delete "%{title}".
+        title: Delete this article forever?
+      videos:
+        detail: This action is irreversible. The video and everything attached to
+          it — comments and replies, reactions, attachments and tag associations —
+          will be permanently removed. Posts that were generated from this video will
+          be unlinked but kept.
+        message: You are about to delete "%{title}".
+        title: Delete this video forever?
+    flash:
+      audience:
+        banned: User has been permanently banned from this blog.
+        trusted: User can now comment without premoderation.
+        untrusted: Trusted commenter permission has been revoked.
+      categories:
+        created: Category created successfully.
+        deleted: Category deleted.
+        updated: Category updated successfully.
+      comments:
+        deleted: Comment deleted.
+        updated: Comment updated.
+      gallery:
+        created: Gallery created successfully.
+        deleted: Gallery permanently deleted.
+        pinned: Gallery pinned as Top gallery.
+        unpinned: Gallery unpinned from Top.
+        updated: Gallery updated successfully.
+      pages:
+        created: Page created successfully.
+        trashed: Page moved to trash.
+        updated: Page updated successfully.
+      partners:
+        created: Partner created successfully.
+        deleted: Partner deleted.
+        updated: Partner updated successfully.
+      photos:
+        created: Photo created successfully.
+        deleted: Photo permanently deleted.
+        pinned: Photo pinned as Top photo.
+        trashed: Photo moved to trash.
+        unpinned: Photo unpinned from Top.
+        updated: Photo updated successfully.
+      posts:
+        created: Post created successfully.
+        deleted: Post permanently deleted.
+        pinned: Post pinned as Top article.
+        trashed: Post moved to trash.
+        unpinned: Post unpinned from Top.
+        updated: Post updated successfully.
+      tags:
+        created: Tag created successfully.
+        deleted: Tag deleted.
+        updated: Tag updated successfully.
+      videos:
+        create_post_enqueued: Creating a draft post from subtitles has been queued.
+        created: Video created successfully.
+        deleted: Video permanently deleted.
+        pinned: Video pinned as Top video.
+        sync_channel_missing: Set your YouTube URL in blog settings first.
+        sync_enqueued: YouTube sync has been queued.
+        trashed: Video moved to trash.
+        unpinned: Video unpinned from Top.
+        updated: Video updated successfully.
+    gallery:
+      form:
+        back_to_list: Back to gallery
+        cancel: Cancel
+        category: Category
+        create: Create gallery
+        delete: Delete
+        description: Description
+        description_placeholder: Full gallery description...
+        no_category: "— None —"
+        optional: optional
+        published_at: Publish date
+        slug: Slug
+        slug_placeholder: gallery-url-slug
+        status: Status
+        tags:
+          create_button: Add tag
+          create_failed: Could not create tag.
+          empty_name: Enter a tag name.
+          hint: Select existing tags or quickly create a new one.
+          label: Tags
+          placeholder: New tag name
+        title: Title
+        title_placeholder: Gallery title
+        update: Update gallery
+      index:
+        empty: No galleries yet.
+        empty_cta: Create gallery
+        new: New gallery
+        table:
+          thumbnail: Thumbnail
+      photos:
+        cover_badge: Cover
+        cover_set: Cover photo updated.
+        drag_hint: Drag rows to reorder photos.
+        dropzone_hint: or click and choose images from disk
+        dropzone_title: Drag and drop files here
+        empty: This gallery does not have photos yet.
+        empty_upload: Choose at least one image to upload.
+        heic_converting: Converting HEIC preview...
+        heic_failed: Could not render HEIC preview.
+        move_down: Move down
+        move_up: Move up
+        partial_upload: Uploaded %{created} photos, %{failed} failed.
+        photo_deleted: Photo deleted.
+        photo_updated: Photo updated.
+        section_title: Photos in gallery
+        set_cover: Set as cover
+        sort_failed: Failed to save order.
+        sort_saved: Order saved.
+        sort_saving: Saving order...
+        table:
+          cover: Cover
+          order: Order
+          preview: Preview
+          slug: Slug
+          title: Title
+        upload_action: Upload selected files
+        upload_done: Uploaded
+        upload_failed: Upload failed
+        upload_progress: Uploading
+        uploaded: Uploaded %{count} photos.
+    home:
+      drafts: Drafts
+      new_post: New post
+      no_drafts: No drafts at the moment.
+      no_posts: No posts yet. Create your first post!
+      recent_posts: Recent posts
+      stat_comments: Comments
+      stat_gallery: Stat gallery
+      stat_pages: Pages
+      stat_photos: Photos
+      stat_posts: Posts
+      stat_videos: Videos
+      view_all: View all
+    locales:
+      names:
+        de: Deutsch
+        en: English
+        es: Espanol
+        fr: Francais
+        lt: Lietuviu
+        pl: Polski
+        ru: Русский
+        uk: Українська
+    menu:
+      flash:
+        failed: 'Failed to save menu: %{error}'
+        saved: Menu saved.
+      heading: Heading
+      hint: Hint
+      note: Note
+      path: Path
+      save: Save
+      types:
+        page: Page
+        static: Static
+      visible: Visible
+    moderator_required: This section requires moderator privileges.
+    navigation:
+      audience: Audience
+      audit_log: Audit log
+      categories: Categories
+      comments: Comments
+      dashboard: Dashboard
+      gallery: Gallery
+      menu: Menu
+      pages: Pages
+      partners: Partners
+      photos: Photos
+      posts: Posts
+      tags: Tags
+      team: Team
+      videos: Videos
+    page_titles:
+      audience: Audience
+      audit_log: Audit log
+      audit_log_entry: Audit log entry
+      categories: Categories
+      comment_detail: Comment detail
+      comments_moderation: Comments moderation
+      dashboard: Dashboard
+      edit_category: Edit category
+      edit_gallery: Edit gallery
+      edit_page: Edit page
+      edit_partner: Edit partner
+      edit_photo: Edit photo
+      edit_post: Edit post
+      edit_tag: Edit tag
+      edit_video: Edit video
+      gallery: Gallery
+      new_category: New category
+      new_gallery: New gallery
+      new_page: New page
+      new_partner: New partner
+      new_photo: New photo
+      new_post: New post
+      new_tag: New tag
+      new_video: New video
+      pages: Pages
+      partners: Partners
+      photos: Photos
+      post: Post
+      posts: Posts
+      settings: Blog settings
+      tags: Tags
+      team: Team
+      videos: Videos
+    pages:
+      form:
+        about_hero_hint: About hero hint
+        content: Content
+        content_placeholder: Page content...
+        create: Create page
+        meta_description: Meta description
+        meta_description_placeholder: SEO description
+        meta_title: Meta title
+        meta_title_placeholder: SEO title
+        page_type: Type
+        show_in_menu: Show in navigation menu
+        slug_placeholder: page-url-slug
+        status: Status
+        title_placeholder: Page title
+        update: Update page
+      index:
+        back: Back to pages
+        empty: No pages found.
+        empty_cta: Create your first page
+        new: New page
+      page_types:
+        about: About
+        contact: Contact
+        custom: Custom
+        privacy: Privacy
+        terms: Terms
+      statuses:
+        draft: Draft
+        published: Published
+    partners:
+      form:
+        active: Active
+        create: Create partner
+        description_placeholder: Partner description
+        logo_heading: Logo
+        logo_hint: Provide either an inline SVG or a URL to an image (PNG, JPG, etc.)
+        logo_svg: Logo (inline SVG)
+        logo_svg_placeholder: "<svg>...</svg>"
+        logo_url: Logo (image URL)
+        logo_url_placeholder: https://example.com/logo.png
+        name_placeholder: Partner name
+        preview_image: Current logo preview
+        preview_svg: Current SVG preview
+        slug_placeholder: partner-slug
+        update: Update partner
+        url_label: URL
+        url_placeholder: https://partner-website.com
+      index:
+        back: Back to partners
+        empty: No partners yet.
+        empty_cta: Add your first partner
+        new: New partner
+    photos:
+      form:
+        alt_text: Alt text
+        alt_text_placeholder: Describe the image for accessibility
+        back_to_list: Back to photos
+        cancel: Cancel
+        category: Category
+        create: Create photo
+        delete: Delete
+        delete_confirm: Are you sure?
+        description: Description
+        description_placeholder: Full photo description...
+        excerpt: Short description
+        excerpt_placeholder: Short description
+        image: Image file
+        no_category: "— None —"
+        optional: optional
+        published_at: Publish date
+        required_hint: Only the image file is required. All other fields are optional
+          — fill them in if you want to.
+        slug: Slug
+        slug_placeholder: photo-url-slug
+        status: Status
+        title: Title
+        title_placeholder: Photo title
+        update: Update photo
+      index:
+        empty: No photos found.
+        empty_cta: Upload your first photo
+        new: New photo
+    posts:
+      form:
+        category: Category
+        comments_enabled: Allow comments
+        content: Content (%{lang})
+        content_format: Content format
+        content_format_hint: Choose how you write the source. The platform always
+          renders sanitized HTML on the public blog.
+        content_placeholder: Write your post content...
+        create: Create post
+        documents: Documents
+        featured: Featured
+        featured_image: Featured image
+        inline_images: Inline images
+        inline_images_hint: Drag to reorder. Click 'Insert' to put a placeholder into
+          the editor.
+        insert_image: Insert image
+        lead: Lead (%{lang})
+        lead_placeholder: Short description
+        no_category: "— None —"
+        published_at: Publish date
+        publishing: Publishing
+        related_video: Related video
+        related_video_hint: Related video hint
+        related_video_url: Related video url
+        seo_description: SEO description (%{lang})
+        seo_description_placeholder: SEO description
+        seo_keywords: SEO keywords (%{lang})
+        seo_keywords_placeholder: keyword1, keyword2
+        slug_placeholder: post-url-slug
+        source: Source
+        source_hint: Source hint
+        source_name: Source name
+        source_name_placeholder: Source name placeholder
+        source_url: Source url
+        status: Status
+        subtitle: Subtitle (%{lang})
+        subtitle_placeholder: Short subtitle
+        switch_format_warning: Switching format will convert your content. Some formatting
+          may be lost. Continue?
+        title: Title (%{lang})
+        title_placeholder: Post title
+        translate_missing: Fill empty translations
+        translation_done: 'Translations filled:'
+        translation_loading: Translating...
+        translation_missing_source: The active language has no content to translate.
+        translation_nothing: There are no empty language versions to fill.
+        update: Update post
+        upload_document: Upload
+        upload_image: Upload
+      index:
+        back: Back to posts
+        empty: No posts found.
+        empty_cta: Create your first post
+        new: New post
+    settings:
+      available_languages: Available languages
+      available_languages_hint: Pick every language your blog publishes content in.
+        Visitors and your team will be able to switch between them.
+      comments_moderation_heading: Comments moderation
+      comments_premoderation_hint: When enabled, comments are pending by default.
+        Trusted users can still post without premoderation.
+      comments_premoderation_label: Enable premoderation for comments
+      default_language: Default language
+      default_language_hint: Used when no preference is detected. Only languages selected
+        above are listed.
+      description: Description
+      description_placeholder: Describe your blog
+      facebook: Facebook
+      flash:
+        failed: 'Failed to save settings: %{error}'
+        saved: Settings saved successfully.
+      general: General
+      instagram: Instagram
+      locale_codes_hint: Comma-separated locale codes
+      localization: Localization
+      multilingual_label: Multilingual field
+      multilingual_legend: Highlighted labels are translated and saved only for the
+        active interface language.
+      save: Save settings
+      site_name: Site name
+      site_name_placeholder: My blog
+      social_add: Add social link
+      social_links: Social links
+      social_links_hint: Add only the social profiles you want to show publicly. Drag
+        to reorder them.
+      social_platform: Social network
+      social_remove: Remove
+      tagline: Tagline
+      tagline_placeholder: A short tagline
+      theme: Theme
+      theme_hint: Folder name of the Liquid theme to use
+      theme_unavailable: This theme is not available for your blog.
+      twitter: Twitter / X
+      youtube: YouTube (public link)
+      youtube_channel_url: YouTube channel URL (video sync)
+      youtube_channel_url_hint: Used when you run “Sync YouTube” in Videos (for example
+        https://www.youtube.com/@handle/videos).
+      youtube_integration:
+        age_acknowledged: I am at least 18 years old and I am allowed to use this
+          YouTube session for imports on this site.
+        age_required: Confirm the statement above before saving cookies.
+        fingerprint: Checksum %{fp}
+        intro: Age-restricted and signed-in content needs a Netscape cookies export
+          for youtube.com. It is encrypted in the database; Sidekiq jobs only receive
+          your user id and read credentials inside the worker. A temporary cookies
+          file is passed to yt-dlp (the process list shows a path, not the secret).
+        netscape_help: Export with a browser extension (for example “Get cookies.txt
+          LOCALLY”). The file must include youtube.com rows.
+        netscape_label: cookies.txt (Netscape format)
+        netscape_placeholder: "# Netscape HTTP Cookie File …"
+        not_stored: No session cookies — public limits apply; age-gated videos may
+          be skipped.
+        remove: Remove stored cookies
+        stored: Session cookies on file
+        title: YouTube session (yt-dlp)
+    tags:
+      form:
+        create: Create tag
+        name_placeholder: Tag name
+        slug_placeholder: tag-slug
+        update: Update tag
+      index:
+        back: Back to tags
+        empty: No tags yet.
+        empty_cta: Create your first tag
+        new: New tag
+      picker:
+        create_failed: Could not create tag.
+        create_label: Create
+        empty_name: Enter a tag name.
+        hint: Type to search. Press Enter to add an existing tag or create a new one.
+        label: Tags
+        placeholder: Add tag...
+        remove_label: Remove
+    team:
+      flash:
+        already_member: This user is already on your team.
+        cannot_remove_self: You cannot remove yourself from your own blog.
+        invalid_role: That role is not allowed for blog teams.
+        invitation_cancelled: Invitation cancelled.
+        invitation_failed: 'Could not create invitation: %{error}'
+        invitation_resend_failed: Invitation could not be resent.
+        invitation_resent: Invitation resent.
+        invitation_sent: Invitation sent to %{email}.
+        member_added: "%{email} has been added to your team."
+        member_removed: Collaborator removed.
+        role_updated: Role updated.
+        update_failed: 'Could not update role: %{error}'
+      heading: Team & permissions
+      intro: Invite collaborators by email. Existing accounts are added immediately;
+        new emails receive an invitation and gain the assigned role automatically
+        when they register.
+      invitations:
+        cancel: Cancel
+        confirm_cancel: Cancel this invitation?
+        email: Email
+        expires_at: Expires
+        heading: Pending invitations (%{count})
+        resend: Resend
+        role: Role
+      invite:
+        email_label: Email
+        email_placeholder: person@example.com
+        heading: Invite a teammate
+        hint: If the user is not yet on the platform an invitation email will be sent.
+          The role is granted as soon as they accept and register.
+        role_label: Role on this blog
+        submit: Add
+      members:
+        confirm_remove: Remove this person from the team?
+        email: Email
+        empty: No collaborators yet.
+        granted: Joined
+        heading: Team members (%{count})
+        remove: Remove
+        role: Role
+        user: Name
+        you: You
+      role_descriptions:
+        contributor: Publishes their own posts on this blog and gets all moderator
+          powers (comments, spam, bans).
+        editor: 'Edits content on this blog: corrects mistakes in posts written by
+          you and your contributors.'
+        moderator: 'Moderates comments on this blog: marks spam, removes abusive content,
+          bans users.'
+    user_menu:
+      admin_panel: Admin panel
+      blog_settings: Blog settings
+      my_blog: My blog
+      profile: Profile
+      sign_out: Sign out
+    videos:
+      create_post:
+        action: Create post
+        confirm: Create draft post from video subtitles?
+        confirm_action: Create draft
+        confirm_detail: LibreMedia will queue a background job that downloads subtitles
+          and creates a draft post linked to this video.
+        confirm_title: Create post from subtitles
+        status: Post draft job
+      form:
+        category: Category
+        create: Create video
+        current_video: Current video
+        description: Description
+        description_placeholder: Full video description...
+        excerpt_placeholder: Short description
+        no_category: "— None —"
+        provider: Provider
+        provider_blank: Select provider
+        published_at: Publish date
+        slug_placeholder: video-url-slug
+        status: Status
+        title_placeholder: Video title
+        update: Update video
+        video_file: Video file
+        video_file_hint: Video file hint
+        video_url: Video URL
+        video_url_placeholder: https://youtube.com/watch?v=...
+      index:
+        back: Back to videos
+        empty: No videos found.
+        empty_cta: Add your first video
+        new: New video
+        stage_fallback: "—"
+      provider_options:
+        self_hosted: Self-hosted
+        vimeo: Vimeo
+        youtube: YouTube
+      sync:
+        action: Sync YouTube
+        last_run: Last YouTube sync
+        stage: Stage
+        stats: Stats
+        status: Status
+    workspace:
+      label: Label
+      my_blog: My blog
+      owner: Owner
+      switched: Dashboard workspace changed.
+      unavailable: You do not have access to that dashboard workspace.
+  date:
+    formats:
+      long: "%d %B %Y"
+      short: "%d %b %Y"
+  devise:
+    passwords:
+      new:
+        send_me_reset_password_instructions: Send me reset password instructions
+    registrations:
+      new:
+        minimum_password_length: Minimum password length
+      updated: Your account has been updated successfully.
+  doorkeeper:
+    authorizations:
+      buttons:
+        authorize: Authorize access
+        deny: Cancel
+  errors:
+    admin_required: Admin access required
+    forbidden: Access denied
+    internal_error: Something went wrong
+    not_found: Page not found
+    super_admin_required: Super admin access required
+    unauthorized: You are not authorized to perform this action
+    validation_failed: Validation failed
+  faq:
+    q1:
+      answer: Correct. LibreMedia does not claim to be open source and does not use
+        an OSI-approved license. The code is public by design, not by obligation.
+      question: This is not open source!
+    q2:
+      answer: No. We do not mislabel the project, do not use open source licenses
+        deceptively, and do not restrict rights retroactively. Everything is explicit
+        from day one.
+      question: You're abusing the open source community?
+    q3:
+      answer: Because AGPL is incompatible with sustainable SaaS development and does
+        not effectively prevent commercial parasitism or service cloning.
+      question: Why not AGPL?
+    q4:
+      answer: Because hosting and operating the platform IS the product. LibreMedia
+        already provides a free non-commercial tier via the official SaaS. Self-hosting
+        or running your own service is outside the scope of permitted use.
+      question: Why can't I host this myself?
+    q5:
+      answer: Because transparency and quality benefit everyone. Contributors submit
+        changes knowingly and under clear terms.
+      question: Why allow pull requests if the product is commercial?
+    q6:
+      answer: Forking or modifying the code beyond evaluation or contribution purposes
+        requires a commercial license. Unauthorized use violates the license and applicable
+        law.
+      question: What if I fork it privately?
+    short_title: FAQ
+    subtitle: Answers to questions about LibreMedia's licensing and business model.
+    title: Frequently Asked Questions
+  features:
+    blog:
+      description: Create your own space with customizable themes. Import from WordPress,
+        export anytime.
+      title: Personal Blog
+    chat:
+      description: End-to-end encrypted messaging ready for the post-quantum era.
+      title: Secure Chat
+    forum:
+      description: Build communities around topics that matter. Moderation tools you
+        control.
+      title: Community Forum
+    live:
+      description: Broadcast live with viewer interaction and direct monetization
+        support.
+      title: Live Streaming
+    reputation:
+      description: Evidence-based accountability for public figures and organizations.
+      title: Reputation System
+    subtitle: A complete platform for bloggers, journalists, and content creators
+      who value freedom of expression.
+    title: Everything You Need to Tell Your Story
+    video:
+      description: Host your own videos or embed from YouTube and Vimeo. No algorithmic
+        suppression.
+      title: Video Hosting
+  footer:
+    accessibility: Accessibility
+    careers: Careers
+    careers_note: Careers — no open positions
+    company: Company
+    contact: Contact
+    docs: Documentation
+    legal: Legal
+    privacy: Privacy Policy
+    product: Product
+    rights: All rights reserved.
+    tagline: Free Speech, Free Media
+    terms: Terms of Service
+  hero:
+    subtitle: LibreMedia is an independent publishing platform where journalists,
+      veterans, and truth-seekers can share their stories without fear of censorship.
+    title: Your Voice. Your Platform. Your Freedom.
+    watch_video: Watch Introduction
+  license:
+    badge: SOURCE-AVAILABLE COMMERCIAL LICENSE (SACL-1.0)
+    can_audit: Conduct security audits and code reviews
+    can_contribute: Modify solely for the purpose of submitting contributions (pull
+      requests)
+    can_do_title: What You Can Do
+    can_evaluate: Run locally solely for evaluation and testing purposes
+    can_view: View and analyze the source code
+    cannot_commercial: Use for commercial purposes without a license
+    cannot_compete: Create competing products or services
+    cannot_do_title: What You CANNOT Do
+    cannot_redistribute: Redistribute, sublicense, or sell
+    cannot_saas: Offer as SaaS, hosted service, or platform
+    contact_text: 'For commercial licensing and legal inquiries:'
+    contact_title: Contact
+    contributions_text: Any contribution submitted to the project is licensed to the
+      Licensor on an exclusive, perpetual, irrevocable, worldwide, royalty-free basis.
+    contributions_title: Contributions
+    copyright_title: Copyright Notice
+    disclaimer: THIS SOFTWARE IS NOT OPEN SOURCE. The code is public for viewing,
+      but commercial use requires a separate license.
+    full_text_intro: 'The full license text is available in the source repository:'
+    full_text_title: Full License Text
+    jurisdiction_text: This License shall be governed by and construed in accordance
+      with the laws of England and Wales. Any disputes shall be subject to the exclusive
+      jurisdiction of the courts of England and Wales.
+    jurisdiction_title: Governing Law
+    not_opensource_text: This License does not grant any rights under any OSI-approved
+      open source license. No part of the Software is subject to automatic relicensing
+      or conversion to MIT, Apache, GPL, or any other open source license.
+    not_opensource_title: This is NOT Open Source
+    page_title: License — LibreMedia
+    summary_text: This software is made available under the terms of the Source-Available
+      Commercial License. The source code is public by design, but this is NOT open
+      source.
+    summary_title: License Summary
+    title: License
+    view_on_github: View LICENSE on GitHub
+    warranty_text: THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+      EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+      FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+    warranty_title: Disclaimer of Warranty
+  nav:
+    about: About
+    admin: Admin Panel
+    blog: Blog
+    contact: Contact
+    control_panel: Control Panel
+    dashboard: Dashboard
+    features: Features
+    home: Home
+    login: Log in
+    logout: Log out
+    menu: Menu
+    my_blog: My Blog
+    photos: Photos
+    pricing: Pricing
+    profile: Profile
+    register: Get Started
+    settings: Settings
+    stop_impersonating: Stop impersonating
+    videos: Videos
+  navigation:
+    main: Main navigation
+  notifications:
+    comment_reply:
+      message: "%{actor} replied to your comment"
+      title: New reply
+    mark_all_read: Mark all as read
+    new_comment:
+      message: "%{actor} commented on your %{content_type}"
+      title: New comment
+    new_donation:
+      message: You received a donation of %{amount}
+      title: New donation
+    new_follower:
+      message: "%{actor} started following you"
+      title: New follower
+    no_notifications: No notifications
+    post_published:
+      message: Your post has been published
+      title: Post published
+    title: Notifications
+  partners:
+    join_message: Join a community that supports its own media — no state propaganda,
+      no corrupt sponsors, no censorship.
+    subtitle: Free media means independent media. True independence requires financial
+      independence — supported by conscious audiences.
+    title: Partner Media and Opinion Leaders
+  photos:
+    description: Description
+    no_photos: No photos yet
+    title: Title
+    upload_photo: Upload photo
+  posts:
+    archived: Archived
+    category: Category
+    comments: "%{count} comments"
+    content: Content
+    create_post: Create post
+    draft: Draft
+    edit_post: Edit post
+    featured: Featured
+    no_posts: No posts yet
+    pending: Pending review
+    published: Published
+    published_at: Published at
+    reading_time: "%{minutes} min read"
+    related_posts: Related posts
+    status: Status
+    tags: Tags
+    title: Title
+    views: "%{count} views"
+  price_plans:
+    basic: Basic
+    disk_space: "%{size} storage"
+    enterprise: Enterprise
+    features:
+      analytics: Basic analytics
+      basic_themes: Basic themes
+      custom_theme: Custom theme
+      export_data: Export data
+      external_video: External video (YouTube, Vimeo)
+      google_analytics: Google Analytics integration
+      premium_themes: Premium themes
+      priority_support: Priority support
+      remove_branding: Remove branding
+      self_hosted_video: Self-hosted video
+      vanity_domain: Custom domain
+    free: Free
+    per_month: "/month"
+    per_year: "/year"
+    posts_limit: "%{count} posts/month"
+    professional: Professional
+    unlimited_posts: Unlimited posts
+  pricing:
+    basic:
+      analytics: Basic analytics
+      forum_write: Full forum access
+      live: Live streaming
+      name: Basic
+      posts: "%{count} posts/month"
+      storage: "%{size} storage"
+      themes: All basic themes
+    enterprise:
+      ai: AI assistant
+      custom_theme: Custom theme design
+      delegation: Role delegation
+      name: Enterprise
+      priority_support: Priority 1-day support
+      reputation: Reputation moderator
+      storage: "%{size} storage"
+      unlimited: Unlimited posts
+    free:
+      chat: Chat access
+      forum_read: Forum read access
+      name: Free
+      posts: "%{count} posts/month"
+      storage: "%{size} storage"
+      themes: Basic themes
+    per_month: "/mo"
+    popular: Most Popular
+    professional:
+      analytics: Full analytics
+      domain: Custom domain
+      export: Data export
+      name: Professional
+      posts: "%{count} posts/month"
+      storage: "%{size} storage"
+      support: 3-day support response
+      video: Self-hosted video
+    subtitle: Start free, scale when you need to. No hidden fees, no surprises.
+    title: Simple, Transparent Pricing
+  privacy:
+    admin_address: 'Address:'
+    admin_company: 'Company:'
+    admin_email: 'Email:'
+    admin_intro: 'The data controller is:'
+    admin_title: 2. Data Controller
+    changes_text: We reserve the right to modify this Privacy Policy. Users will be
+      notified of any changes through the Platform or by email.
+    changes_title: 11. Changes to Privacy Policy
+    contact_intro: 'For matters related to personal data protection, please contact
+      us:'
+    contact_title: 12. Contact
+    cookies_text: The Platform uses cookies to ensure proper functionality, remember
+      user preferences, and analyze traffic. Detailed information is available in
+      our Cookie Policy.
+    cookies_title: 10. Cookies
+    data_content: 'Content data:'
+    data_content_desc: published content, comments, user-submitted materials
+    data_identity: 'Identity data:'
+    data_identity_desc: name, email address, phone number
+    data_optional: 'Optional data:'
+    data_optional_desc: date of birth, user preferences
+    data_scope_intro: 'The Platform collects the following personal data:'
+    data_scope_title: 3. Data We Collect
+    data_technical: 'Technical data:'
+    data_technical_desc: IP address, browser type, device information, system logs
+    intro_text: The LibreMedia platform is operated by Webgate Systems LTD. This Privacy
+      Policy describes how we collect, use, and protect your personal data when using
+      the Platform.
+    intro_title: 1. Introduction
+    last_updated: 'Last updated: %{date}'
+    legal_basis_1: Performance of a contract (Art. 6(1)(b) GDPR)
+    legal_basis_2: User consent (Art. 6(1)(a) GDPR)
+    legal_basis_3: Legal obligation (Art. 6(1)(c) GDPR)
+    legal_basis_4: Legitimate interests of the controller (Art. 6(1)(f) GDPR)
+    legal_basis_intro: 'Personal data processing is based on:'
+    legal_basis_title: 5. Legal Basis for Processing
+    page_title: Privacy Policy — LibreMedia
+    purpose_1: Providing services through the Platform
+    purpose_2: Managing user accounts
+    purpose_3: Identity verification and access authorization
+    purpose_4: Communication with users (notifications, technical support)
+    purpose_5: Statistical analysis and Platform improvement
+    purpose_6: Compliance with legal obligations
+    purpose_7: Fraud prevention and abuse detection
+    purpose_intro: 'Personal data is processed for the following purposes:'
+    purpose_title: 4. Purpose of Data Processing
+    retention_1: The duration of active Platform use
+    retention_2: The period required by law (e.g., tax regulations, document archiving)
+    retention_3: Until consent is withdrawn or objection is raised (where applicable)
+    retention_intro: 'Personal data is retained for:'
+    retention_title: 7. Data Retention
+    right_access: Access your personal data
+    right_complaint: Lodge a complaint with a supervisory authority
+    right_erasure: Erase your data ("right to be forgotten")
+    right_objection: Object to processing
+    right_portability: Data portability
+    right_rectification: Rectify (correct) your data
+    right_restriction: Restrict processing
+    right_withdraw: Withdraw consent at any time
+    rights_intro: 'You have the right to:'
+    rights_title: 8. Your Rights
+    security_text: We implement appropriate technical and organizational measures
+      to ensure data security, including connection encryption (HTTPS), regular backups,
+      and access controls.
+    security_title: 9. Data Security
+    sharing_1: Technical service providers (hosting, analytics) acting as data processors
+    sharing_2: Public authorities under applicable laws
+    sharing_3: Business partners only with user consent
+    sharing_intro: 'Personal data may be shared with:'
+    sharing_title: 6. Data Sharing
+    title: Privacy Policy
+  site:
+    description: Independent multimedia publishing platform for free expression
+    title: LibreMedia — Free Speech, Free Media
+  sso_authorize:
+    footer_note: You can revoke this access later in your account settings.
+    page_title: Authorize access
+    redirect_label: Redirect URI
+    scopes:
+      email: Read your email address
+      offline_access: Maintain access when you are offline
+      openid: Verify your identity
+      profile: Read your basic profile
+    scopes_title: Requested permissions
+    subtitle: Review the permissions requested by this application.
+    title: Authorize access
+    unknown_app: Unknown application
+  subscriptions:
+    cancel: Cancel subscription
+    current_plan: Current plan
+    days_remaining: "%{count} days remaining"
+    downgrade: Downgrade
+    expires_at: Expires at
+    features: Features
+    upgrade: Upgrade
+  tagline: Your voice, your platform
+  theme:
+    toggle: Toggle dark mode
+  themes:
+    am:
+      comments:
+        banned_from_blog: You are permanently banned from this blog.
+      contact:
+        sent: Wiadomosc zostala wyslana.
+      content:
+        related_video: Related video
+      newsletter:
+        subscribed: Zapisano do newslettera.
+  time:
+    formats:
+      date_only: "%d %B %Y"
+      long: "%d %B %Y at %H:%M"
+      short: "%d %b %Y"
+  users:
+    edit_profile: Edit profile
+    followers: Followers
+    following: Following
+    notifications: Notifications
+    photos: Photos
+    posts: Posts
+    profile: Profile
+    settings: Settings
+    videos: Videos
+  video:
+    not_supported: Your browser does not support video playback.
+  videos:
+    create_video: Add video
+    description: Description
+    duration: Duration
+    no_videos: No videos yet
+    provider: Provider
+    self_hosted: Self-hosted
+    title: Title

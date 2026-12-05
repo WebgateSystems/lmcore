@@ -1,11 +1,12 @@
 source "https://rubygems.org"
 
-ruby "3.4.6"
+ruby "4.0.10"
 
 gem "rails", "~> 8.1.2", ">= 8.1.2.1" # CVE-2026-33658 (Active Storage proxy DoS)
+gem "rails-i18n"
 gem "propshaft"
 gem "pg", "~> 1.1"
-gem "puma", ">= 5.0"
+gem "puma", ">= 7.2.4"
 gem "jsbundling-rails"
 gem "turbo-rails"
 gem "stimulus-rails"
@@ -23,15 +24,15 @@ gem "action_text-trix", ">= 2.1.18"
 gem "config"
 
 # Authentication & Authorization
-gem "devise", ">= 5.0.3" # CVE-2026-32700 (Confirmable email change race)
+gem "devise", ">= 5.0.4" # CVE-2026-32700 / CVE-2026-40295
 gem "devise-jwt"
-gem "omniauth"
+gem "omniauth", ">= 2.4.2"
 gem "omniauth-rails_csrf_protection"
 gem "omniauth-google-oauth2"
 gem "omniauth-facebook"
 gem "omniauth-apple"
-gem "doorkeeper"
-gem "doorkeeper-openid_connect"
+gem "doorkeeper", ">= 5.9.10"
+gem "doorkeeper-openid_connect", ">= 2.1.1"
 gem "pundit"
 gem "bcrypt", "~> 3.1.7", ">= 3.1.22" # CVE-2026-33306 (zero-iteration overflow on JRuby)
 
@@ -45,9 +46,9 @@ gem "sidekiq", "~> 7.0"
 gem "connection_pool", "< 3.0"
 
 # File Uploads
-gem "carrierwave", "~> 3.0"
+gem "carrierwave", "~> 3.0", ">= 3.1.4"
 gem "mini_magick"
-gem "rubyzip"
+gem "rubyzip", ">= 3.7.1"
 
 # Views & Templates
 gem "slim-rails"
@@ -66,7 +67,7 @@ gem "elasticsearch", "~> 8.0"
 gem "searchkick"
 
 # Caching & Performance
-gem "oj"
+gem "oj", ">= 3.17.8"
 gem "multi_json"
 
 # UUID support for PostgreSQL
@@ -82,7 +83,7 @@ gem "discard", "~> 1.3"
 gem "aasm"
 
 # HTTP clients
-gem "faraday", ">= 2.14.1" # CVE-2026-25765 (SSRF via protocol-relative URL)
+gem "faraday", ">= 2.15.1" # CVE-2026-25765 / CVE-2026-33637 / CVE-2026-54297
 gem "faraday-retry"
 
 # Pinned transitive dependencies — these are pulled in by Rails / Sidekiq /
@@ -99,7 +100,7 @@ gem "semantic_logger"
 
 # Security
 gem "rack-attack"
-gem "secure_headers"
+gem "secure_headers", ">= 7.3.0"
 
 group :development, :test do
   gem "debug", platforms: %i[mri windows], require: "debug/prelude"
@@ -117,6 +118,8 @@ group :development, :test do
 end
 
 group :development do
+  # 1.1.2 writes the health report to stderr. 1.2.0 uses Kernel#warn, which stays silent when warnings are off.
+  gem "i18n-tasks", "1.1.2", require: false
   gem "web-console"
   gem "annotaterb"
   gem "letter_opener", github: "ryanb/letter_opener"
@@ -142,3 +145,5 @@ group :test do
   gem "capybara"
   gem "selenium-webdriver"
 end
+
+gem "rdoc", "= 7.0.4"
