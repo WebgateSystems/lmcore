@@ -76,6 +76,14 @@ class BlogsController < ApplicationController
     selected_years = Array(params[:year]).reject(&:blank?)
     selected_tags = Array(params[:tag]).reject(&:blank?)
     page = (params[:page] || 1).to_i
+    # Firmotron ships a frozen HTML listing (posts/index, posts/page-N) and
+    # keeps the Liquid loop in posts/filtered. Other themes still render
+    # posts/index with the live collection.
+    if static_post_listing? && query.blank? && selected_years.empty? && selected_tags.empty?
+      template = page > 1 ? "posts/page-#{page}" : "posts/index"
+      return render_static_template(template) if @renderer.template_exists?(template)
+    end
+
     per_page = blog_setting("posts_per_page", 10)
     filtered_posts = apply_post_filters(
       blog_posts,
@@ -86,7 +94,7 @@ class BlogsController < ApplicationController
     all_posts = filtered_posts.offset((page - 1) * per_page).limit(per_page)
     total = filtered_posts.count
 
-    render_theme("posts/index",
+    render_theme(static_post_listing? ? "posts/filtered" : "posts/index",
       posts: all_posts.map { |p| serialize_post(p) },
       pagination: { current_page: page, per_page: per_page, total: total, total_pages: (total.to_f / per_page).ceil },
       body_class: "articlespage",
@@ -100,11 +108,21 @@ class BlogsController < ApplicationController
   end
 
   def page
+    template = "pages/#{params[:slug]}"
+    return render_static_template(template) if @renderer.template_exists?(template)
+
     pg = @blog_owner.pages.published.find_by!(slug: params[:slug])
 
     render_theme("page",
       page: serialize_page(pg),
       pages_menu: menu_pages)
+  end
+
+  def module_page
+    template = "moduly/#{params[:slug]}"
+    raise ActiveRecord::RecordNotFound unless @renderer.template_exists?(template)
+
+    render_static_template(template)
   end
 
   def video
@@ -186,6 +204,10 @@ class BlogsController < ApplicationController
   end
 
   def category
+    page_number = params[:page].to_i
+    template = page_number > 1 ? "categories/#{params[:slug]}-page-#{page_number}" : "categories/#{params[:slug]}"
+    return render_static_template(template) if @renderer.template_exists?(template)
+
     cat = @blog_owner.categories.find_by!(slug: params[:slug])
     cat_posts = blog_posts.where(category: cat).limit(20)
 
@@ -258,6 +280,22 @@ class BlogsController < ApplicationController
     locale = LocaleTags.canonical_locale_code(raw.to_s) || raw.to_s
     locale = blog_locale_fallback(allowed) unless allowed.include?(locale)
     I18n.locale = locale.to_sym if I18n.available_locales.map(&:to_s).include?(locale.to_s)
+  end
+
+  def static_post_listing?
+    @renderer.template_exists?("posts/filtered")
+  end
+
+  def render_static_template(template)
+    render_theme(template, "page_title" => static_template_title(template), "body_class" => "subpage")
+  end
+
+  def static_template_title(template)
+    html = Rails.root.join("themes", active_theme_slug, "#{template}.liquid").read
+    match = html.match(/<h1[^>]*>(.*?)<\/h1>/m) || html.match(/breadcrumb_last[^>]*>\s*(?:<strong>)?(.*?)</m)
+    return if match.nil?
+
+    helpers.strip_tags(CGI.unescapeHTML(match[1])).squish.presence
   end
 
   def render_theme(template, assigns = {})

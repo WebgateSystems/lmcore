@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="{{ locale | default: 'pl' }}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="{{ site.site_description | default: 'Zacznij lepiej zarządzać swoim biznesem, z jednego miejsca.' }}">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="/themes/firmotron/images/fav_32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="/themes/firmotron/images/fav_16.png" sizes="16x16" type="image/png">
+  <title>{% if page_title %}{{ page_title }} - {% endif %}{{ site.site_name | default: 'Firmotron' }}</title>
+  <link rel="stylesheet" href="/themes/firmotron/dist/main.css">
+  <link rel="stylesheet" href="/themes/firmotron/vendor/block-library.css">
+  <link rel="stylesheet" href="/themes/firmotron/vendor/kadence-rowlayout.css">
+  <link rel="stylesheet" href="/themes/firmotron/vendor/kadence-column.css">
+  <link rel="stylesheet" href="/themes/firmotron/vendor/wp-site.css">
+  <link id="bscookieconsent-css" rel="stylesheet" href="/themes/firmotron/vendor/bscookieconsent.css">
+  <script src="/themes/firmotron/vendor/moment.min.js"></script>
+  <script src="/themes/firmotron/vendor/snowflakes.min.js"></script>
+</head>
+<body class="page {{ body_class | default: 'home' }}">
+  <header class="bg__color--white">
+    <iframe style="display: none;" id="firmotron-iframe"></iframe>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="{{ base_path | default: '/' }}"><img src="/themes/firmotron/images/logo-head.png" alt="Firmotron"></a>
+        <div class="nav-button">
+          <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+        <div id="navbarSupportedContent" class="collapse navbar-collapse">
+          <ul id="menu-menu-glowne" class="navbar-nav mx-auto">
+            <li class="menu-item menu-item-type-post_type menu-item-object-page nav-item"><a title="Czym jest firmotron?" href="{{ base_path | default: '/' }}" class="nav-link">Czym jest firmotron?</a></li>
+            <li class="menu-item menu-item-type-post_type menu-item-object-page nav-item"><a title="Korzyści" href="{{ base_path }}/pages/korzysci" class="nav-link">Korzyści</a></li>
+            <li class="menu-item menu-item-type-post_type menu-item-object-page nav-item"><a title="Nasze moduły" href="{{ base_path }}/pages/nasze-moduly" class="nav-link">Nasze moduły</a></li>
+            <li class="menu-item menu-item-type-post_type menu-item-object-page nav-item"><a title="Kilka słów o nas" href="{{ base_path }}/pages/o-nas" class="nav-link">Kilka słów o nas</a></li>
+            <li class="menu-item menu-item-type-post_type menu-item-object-page nav-item"><a title="Blog" href="{{ base_path }}/posts" class="nav-link">Blog</a></li>
+            <li class="menu-item menu-item-type-taxonomy menu-item-object-category nav-item"><a title="Case study" href="{{ base_path }}/categories/case-study" class="nav-link">Case study</a></li>
+            <li class="menu-item menu-item-type-post_type menu-item-object-page nav-item"><a title="FAQ" href="{{ base_path }}/pages/faq" class="nav-link">FAQ</a></li>
+            <li class="menu-item menu-item-type-post_type menu-item-object-page nav-item"><a title="Kontakt" href="{{ base_path }}/pages/kontakt" class="nav-link">Kontakt</a></li>
+          </ul>
+        </div>
+        <div class="nav-button-group">
+          <a href="https://firmotron.pl/register" class="btn btn-border unauthorized-ctrls">Załóż konto</a>
+          <a href="{{ base_path | default: '/' }}" class="btn btn-filled unauthorized-ctrls">Zaloguj się</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  {{ content }}
+
+  <footer class="bg__color--black">
+    <div class="container container-1336">
+      <div class="row">
+        <div class="col-lg-2">
+          <img src="/themes/firmotron/images/logo-footer.png" class="img-fluid" alt="Firmotron"><br><br>
+          <p><a href="https://firmotron.pl/regulamin" style="color: white;">Regulamin</a></p>
+          <p><a href="https://firmotron.pl/polityka" style="color: white;">Polityka prywatności</a></p>
+          <p><a href="https://firmotron.pl/cookies" style="color: white;">Polityka cookies</a></p>
+          <p><a href="#" id="bscookieconsent_open" style="color: white;">Ustawienia cookies</a></p>
+        </div>
+        <div class="col-lg-3">
+          <h4 class="font--24 font__w--700 text__color--white">Menu strony</h4>
+          <div class="menu-stopka-1-container"><ul id="menu-stopka-1" class="menu">
+            <li class="menu-item"><a href="{{ base_path | default: '/' }}">Czym jest firmotron?</a></li>
+            <li class="menu-item"><a href="{{ base_path }}/pages/korzysci">Korzyści</a></li>
+            <li class="menu-item"><a href="{{ base_path }}/pages/nasze-moduly">Nasze moduły</a></li>
+            <li class="menu-item"><a href="{{ base_path }}/pages/o-nas">Kilka słów o nas</a></li>
+            <li class="menu-item"><a href="{{ base_path }}/posts">Blog</a></li>
+            <li class="menu-item"><a href="{{ base_path }}/pages/faq">FAQ</a></li>
+            <li class="menu-item"><a href="{{ base_path }}/pages/kontakt">Kontakt</a></li>
+          </ul></div>
+        </div>
+        <div class="col-lg-3">
+          <h4 class="font--24 font__w--700 text__color--white">Nasze moduły</h4>
+          <div class="menu-stopka-2-container"><ul id="menu-stopka-2" class="menu">
+            <li class="menu-item"><a href="{{ base_path }}/moduly/fi/">Firmotron</a></li>
+            <li class="menu-item"><a href="{{ base_path }}/moduly/crm/">CRM365</a></li>
+            <li class="menu-item"><a href="{{ base_path }}/moduly/um/">Umowy365</a></li>
+            <li class="menu-item"><a href="{{ base_path }}/moduly/se/">Serwis365</a></li>
+            <li class="menu-item"><a href="{{ base_path }}/moduly/fv/">Faktura365</a></li>
+            <li class="menu-item"><a href="{{ base_path }}/moduly/em/">EventManager365</a></li>
+            <li class="menu-item"><a href="{{ base_path }}/moduly/do/">Dokumenty365</a></li>
+          </ul></div>
+        </div>
+        <div class="col-lg-4">
+          <h4 class="font--24 font__w--700 text__color--white">Skontaktuj się nami</h4>
+          <div class="footer-contact">
+            <ul>
+              <li><i class="fas fa-map-marker-alt"></i>1 Maja 32<br>44-330 Jastrzębie-Zdrój</li>
+              <li><i class="fas fa-phone"></i><a href="tel:48324412877">+48 32 441 28 77</a></li>
+              <li><i class="fas fa-envelope-open"></i><a href="mailto:kontakt@firmotron.pl">kontakt@firmotron.pl</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/themes/firmotron/js/jquery.min.js"></script>
+  <script src="/themes/firmotron/js/bootstrap.bundle.min.js"></script>
+  <script src="/themes/firmotron/dist/main.min.js"></script>
+  <script src="/themes/firmotron/vendor/bscookieconsent.js"></script>
+  <script>
+    var ZCallbackWidgetLinkId = '87148d24a83dbcca02dc0cd2627f4836';
+    var ZCallbackWidgetDomain = 'my.zadarma.com';
+  </script>
+  <script src="/themes/firmotron/vendor/zadarma-widget.js"></script>
+</body>
+</html>

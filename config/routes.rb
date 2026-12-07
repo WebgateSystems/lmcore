@@ -268,6 +268,7 @@ Rails.application.routes.draw do
     get "categories/:slug", to: "blogs#category", as: :category
     get "tags/:slug", to: "blogs#tag", as: :tag
     get "pages/:slug", to: "blogs#page", as: :page
+    get "moduly/:slug", to: "blogs#module_page", as: :module_page
     get "search", to: "blogs#search", as: :search
     get "locale/:locale", to: "blogs#switch_locale", as: :locale
   end

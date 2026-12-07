@@ -1,0 +1,26 @@
+name: "Firmotron"
+slug: "firmotron"
+author: "LibreMedia"
+version: "1.0.0"
+description: "Port WordPress theme'u Firmotron do Liquid"
+
+locales:
+  - pl
+
+templates:
+  index: "index.liquid"
+  post: "post.liquid"
+  page: "page.liquid"
+  posts: "posts/index.liquid"
+  404: "404.liquid"
+
+layouts:
+  default: "layouts/application.liquid"
+
+config:
+  primary_color: "#c9138f"
+  background_color: "#ffffff"
+  text_color: "#232323"
+  font_family: "Poppins"
+  layout_style: "wide"
+  posts_per_page: 10

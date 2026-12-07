@@ -17,7 +17,7 @@ set :tmp_dir, -> { shared_path.join("tmp") }
 
 # NVM / Node
 set :nvm_type, :user
-set :nvm_node, "v26.13.0"
+set :nvm_node, "v26.14.0"
 # yarn nie mapujemy, bo Yarn 3 jest uruchamiany przez corepack (shim), a nie globalny bin
 set :nvm_map_bins, %w[node npm]
 
