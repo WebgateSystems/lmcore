@@ -65,7 +65,8 @@ namespace :node do
     on roles(:web) do
       within release_path do
         with_nvm_path do
-          # corepack enable jest idempotentne; jak już jest, nic nie popsuje
+          # Node 25+ nie dostarcza już corepacka. 0.36.0 obsługuje Node 26 i Yarn 3.
+          execute :npm, "install", "-g", "corepack@0.36.0"
           execute :corepack, "enable"
           # Aktywujemy konkretną wersję Yarn dla usera (w ramach tego Node z nvm)
           execute :corepack, "prepare yarn@#{fetch(:yarn_version)} --activate"

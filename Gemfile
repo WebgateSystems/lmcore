@@ -101,6 +101,8 @@ gem "semantic_logger"
 # Security
 gem "rack-attack"
 gem "secure_headers", ">= 7.3.0"
+gem "factory_bot_rails"
+gem "faker"
 
 group :development, :test do
   gem "debug", platforms: %i[mri windows], require: "debug/prelude"
@@ -111,8 +113,6 @@ group :development, :test do
   # Testing
   gem "rspec-rails", "~> 7.0"
   gem "rswag-specs"
-  gem "factory_bot_rails"
-  gem "faker"
   gem "shoulda-matchers"
   gem "database_cleaner-active_record"
 end
