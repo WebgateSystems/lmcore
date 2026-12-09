@@ -1,6 +1,4 @@
 module ApplicationHelper
-  include Pagy::Frontend
-
   def locale_ui_tag(locale = I18n.locale)
     LocaleTags.ui_tag(locale)
   end

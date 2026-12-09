@@ -21,7 +21,7 @@ section
               td = tag.posts.where(author_id: current_user.id).count
     - if @pagy.pages > 1
       .d-flex.justify-content-center.mt-4
-        == pagy_nav(@pagy)
+        == @pagy.series_nav
   - else
     .dashboard-empty
       i.bi.bi-tags

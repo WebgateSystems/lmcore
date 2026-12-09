@@ -11,7 +11,7 @@ module Dashboard
                .order(Arel.sql("COALESCE(published_at, created_at) DESC"))
       albums = albums.where(status: params[:status]) if params[:status].present?
       albums = albums.search_by_title(params[:q]) if params[:q].present?
-      @pagy, @albums = pagy(albums, items: 20)
+      @pagy, @albums = pagy(:offset, albums, limit: 20)
     end
 
     def show

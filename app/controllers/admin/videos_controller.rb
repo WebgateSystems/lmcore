@@ -16,7 +16,7 @@ module Admin
       videos = videos.where(author_id: params[:author_id]) if params[:author_id].present?
       videos = videos.where("title_i18n::text ILIKE :q OR description_i18n::text ILIKE :q", q: "%#{params[:q]}%") if params[:q].present?
 
-      @pagy, @videos = pagy(videos, items: params[:per_page] || 25)
+      @pagy, @videos = pagy(:offset, videos, limit: (params[:per_page] || 25).to_i)
       @authors = User.joins(:videos).distinct.order(:username)
     end
 

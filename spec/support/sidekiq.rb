@@ -13,9 +13,7 @@
 # `Worker.jobs`; specs that want jobs to actually run can wrap the example in
 # `Sidekiq::Testing.inline!` themselves.
 
-require "sidekiq/testing"
-
-Sidekiq::Testing.fake!
+Sidekiq.testing!(:fake)
 
 RSpec.configure do |config|
   config.before(:each) do

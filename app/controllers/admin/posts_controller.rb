@@ -16,7 +16,7 @@ module Admin
       posts = posts.where(author_id: params[:author_id]) if params[:author_id].present?
       posts = posts.where("title_i18n::text ILIKE :q OR content_i18n::text ILIKE :q", q: "%#{params[:q]}%") if params[:q].present?
 
-      @pagy, @posts = pagy(posts, items: params[:per_page] || 25)
+      @pagy, @posts = pagy(:offset, posts, limit: (params[:per_page] || 25).to_i)
       @authors = User.joins(:posts).distinct.order(:username)
     end
 

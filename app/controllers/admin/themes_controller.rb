@@ -16,7 +16,7 @@ module Admin
       themes = themes.where(status: params[:status]) if params[:status].present?
       themes = themes.where("name ILIKE :q OR slug ILIKE :q OR path ILIKE :q", q: "%#{params[:q]}%") if params[:q].present?
 
-      @pagy, @themes = pagy(themes, items: params[:per_page] || 25)
+      @pagy, @themes = pagy(:offset, themes, limit: (params[:per_page] || 25).to_i)
     end
 
     def show

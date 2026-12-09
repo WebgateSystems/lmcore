@@ -16,7 +16,7 @@ module Admin
       photos = photos.where(author_id: params[:author_id]) if params[:author_id].present?
       photos = photos.where("title_i18n::text ILIKE :q OR description_i18n::text ILIKE :q", q: "%#{params[:q]}%") if params[:q].present?
 
-      @pagy, @photos = pagy(photos, items: params[:per_page] || 25)
+      @pagy, @photos = pagy(:offset, photos, limit: (params[:per_page] || 25).to_i)
       @authors = User.joins(:photos).distinct.order(:username)
     end
 

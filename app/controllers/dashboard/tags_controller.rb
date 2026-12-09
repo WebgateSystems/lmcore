@@ -7,7 +7,7 @@ module Dashboard
     def index
       authorize Tag, policy_class: Dashboard::TagPolicy
       tags = policy_scope(Tag, policy_scope_class: Dashboard::TagPolicy::Scope).alphabetical
-      @pagy, @tags = pagy(tags, items: 30)
+      @pagy, @tags = pagy(:offset, tags, limit: 30)
     end
 
     def show

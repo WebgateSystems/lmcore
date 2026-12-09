@@ -16,7 +16,7 @@ module Admin
       logs = logs.where("created_at >= ?", params[:from_date].to_date.beginning_of_day) if params[:from_date].present?
       logs = logs.where("created_at <= ?", params[:to_date].to_date.end_of_day) if params[:to_date].present?
 
-      @pagy, @audit_logs = pagy(logs, items: params[:per_page] || 50)
+      @pagy, @audit_logs = pagy(:offset, logs, limit: (params[:per_page] || 50).to_i)
       @users = User.joins(:audit_logs).distinct.order(:username)
       @action_types = AuditLog.distinct.pluck(:action).compact.sort
       @resource_types = AuditLog.distinct.pluck(:auditable_type).compact.sort

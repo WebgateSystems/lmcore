@@ -15,7 +15,7 @@ module Admin
       pages = pages.where(status: params[:status]) if params[:status].present?
       pages = pages.where("title_i18n::text ILIKE :q OR content_i18n::text ILIKE :q", q: "%#{params[:q]}%") if params[:q].present?
 
-      @pagy, @pages = pagy(pages, items: params[:per_page] || 25)
+      @pagy, @pages = pagy(:offset, pages, limit: (params[:per_page] || 25).to_i)
     end
 
     def show

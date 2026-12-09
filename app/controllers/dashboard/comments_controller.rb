@@ -10,7 +10,7 @@ module Dashboard
                  .kept.where.not(status: "deleted")
                  .includes(:user, :commentable).order(created_at: :desc)
       comments = comments.where(status: params[:status]) if params[:status].present?
-      @pagy, @comments = pagy(comments, items: 25)
+      @pagy, @comments = pagy(:offset, comments, limit: 25)
     end
 
     def show

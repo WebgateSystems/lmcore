@@ -6,7 +6,7 @@ gem "rails", "~> 8.1.2", ">= 8.1.2.1" # CVE-2026-33658 (Active Storage proxy DoS
 gem "rails-i18n"
 gem "propshaft"
 gem "pg", "~> 1.1"
-gem "puma", ">= 7.2.4"
+gem "puma", "~> 7.2", ">= 7.2.4"
 gem "jsbundling-rails"
 gem "turbo-rails"
 gem "stimulus-rails"
@@ -42,8 +42,8 @@ gem "rswag-ui"
 
 # Background Jobs
 gem "redis", ">= 4.0.1"
-gem "sidekiq", "~> 7.0"
-gem "connection_pool", "< 3.0"
+gem "sidekiq", "~> 8.1"
+gem "connection_pool", "~> 3.0"
 
 # File Uploads
 gem "carrierwave", "~> 3.0", ">= 3.1.4"
@@ -63,7 +63,7 @@ gem "mobility-ransack"
 
 # Search
 gem "pg_search"
-gem "elasticsearch", "~> 8.0"
+gem "elasticsearch", "~> 9.3"
 gem "searchkick"
 
 # Caching & Performance
@@ -74,7 +74,7 @@ gem "multi_json"
 gem "pgcrypto"
 
 # Pagination
-gem "pagy", "~> 9.0"
+gem "pagy", "~> 43.5"
 
 # Soft delete
 gem "discard", "~> 1.3"

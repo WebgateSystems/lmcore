@@ -82,7 +82,7 @@ section
                   .text-body-3.mt-1 = "#{t("dashboard.videos.create_post.status")}: #{last_post_run.status} (#{last_post_run.stage.presence || t("dashboard.videos.index.stage_fallback")})"
     - if @pagy.pages > 1
       .d-flex.justify-content-center.mt-4
-        == pagy_nav(@pagy)
+        == @pagy.series_nav
   - else
     .dashboard-empty
       i.bi.bi-camera-video

@@ -13,7 +13,7 @@ module Admin
       # Apply filters
       categories = categories.where("name_i18n::text ILIKE :q OR slug ILIKE :q", q: "%#{params[:q]}%") if params[:q].present?
 
-      @pagy, @categories = pagy(categories, items: params[:per_page] || 25)
+      @pagy, @categories = pagy(:offset, categories, limit: (params[:per_page] || 25).to_i)
     end
 
     def show

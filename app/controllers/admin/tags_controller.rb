@@ -13,7 +13,7 @@ module Admin
       # Apply filters
       tags = tags.where("name ILIKE :q OR slug ILIKE :q", q: "%#{params[:q]}%") if params[:q].present?
 
-      @pagy, @tags = pagy(tags, items: params[:per_page] || 50)
+      @pagy, @tags = pagy(:offset, tags, limit: (params[:per_page] || 50).to_i)
     end
 
     def show

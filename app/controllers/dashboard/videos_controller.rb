@@ -10,7 +10,7 @@ module Dashboard
                .order(Arel.sql("COALESCE(published_at, created_at) DESC"))
       videos = videos.where(status: params[:status]) if params[:status].present?
       videos = videos.search_by_title(params[:q]) if params[:q].present?
-      @pagy, @videos = pagy(videos, items: 20)
+      @pagy, @videos = pagy(:offset, videos, limit: 20)
       @latest_sync_run = dashboard_blog_user.dashboard_job_runs.youtube_sync.recent_first.first
       @video_post_runs = dashboard_blog_user.dashboard_job_runs.video_to_post
                                    .where(video_id: @videos.map(&:id))

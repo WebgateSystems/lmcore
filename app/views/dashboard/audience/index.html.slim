@@ -47,7 +47,7 @@ section
                     = submit_tag t("dashboard.audience.ban_action", default: "Ban"), class: "btn btn-sm btn-danger"
       - if @pagy_commenters.pages > 1
         .d-flex.justify-content-center.mt-4
-          == pagy_nav(@pagy_commenters)
+          == @pagy_commenters.series_nav
     - else
       .dashboard-empty
         i.bi.bi-chat-dots
@@ -96,7 +96,7 @@ section
                   span.text-muted —
       - if @pagy_subscribers.pages > 1
         .d-flex.justify-content-center.mt-4
-          == pagy_nav(@pagy_subscribers)
+          == @pagy_subscribers.series_nav
     - else
       .dashboard-empty
         i.bi.bi-envelope

@@ -9,7 +9,7 @@ module Dashboard
       pages = policy_scope(Page, policy_scope_class: Dashboard::PagePolicy::Scope)
               .order(Arel.sql("COALESCE(published_at, created_at) DESC"))
       pages = pages.where(status: params[:status]) if params[:status].present?
-      @pagy, @pages = pagy(pages, items: 20)
+      @pagy, @pages = pagy(:offset, pages, limit: 20)
     end
 
     def show

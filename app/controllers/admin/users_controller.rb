@@ -24,7 +24,7 @@ module Admin
       users = users.where("email ILIKE :q OR username ILIKE :q OR first_name ILIKE :q OR last_name ILIKE :q",
                           q: "%#{params[:q]}%") if params[:q].present?
 
-      @pagy, @users = pagy(users, items: params[:per_page] || 25)
+      @pagy, @users = pagy(:offset, users, limit: (params[:per_page] || 25).to_i)
       @roles = Role.all
     end
 

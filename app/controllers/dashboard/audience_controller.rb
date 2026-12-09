@@ -9,8 +9,8 @@ module Dashboard
       @commenters = commenters_scope
       @subscribers = subscribers_scope
 
-      @pagy_commenters, @commenters = pagy(@commenters, items: 20, page_param: :commenters_page)
-      @pagy_subscribers, @subscribers = pagy(@subscribers, items: 20, page_param: :subscribers_page)
+      @pagy_commenters, @commenters = pagy(:offset, @commenters, limit: 20, page_key: "commenters_page")
+      @pagy_subscribers, @subscribers = pagy(:offset, @subscribers, limit: 20, page_key: "subscribers_page")
 
       load_bans_by_user_id
       load_trusted_commenters_by_user_id
