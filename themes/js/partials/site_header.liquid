@@ -1,0 +1,32 @@
+<header class="site-header">
+  <div class="site-bar">
+    <a class="site-brand" href="{{ base_path }}/">
+      <img class="brand-bird brand-bird--light" src="/themes/js/img/libremedia-bird-dark.png" alt="" width="48" height="48">
+      <img class="brand-bird brand-bird--dark" src="/themes/js/img/libremedia-bird-light.png" alt="" width="48" height="48">
+      <span class="brand-name">Jerzy <span>Sładkowski</span></span>
+    </a>
+    <nav class="site-nav" aria-label="{{ 'redesign.nav_main' | t }}">
+      <a data-nav data-exact href="{{ base_path }}/">{{ 'redesign.nav_start' | t }}</a>
+      <a data-nav href="{{ base_path }}/pages/o-mnie">{{ 'redesign.nav_about' | t }}</a>
+      <a data-nav href="{{ base_path }}/pages/program">{{ 'redesign.nav_program' | t }}</a>
+      <a data-nav href="{{ base_path }}/videos">{{ 'redesign.nav_off' | t }}</a>
+      <a data-nav href="{{ base_path }}/posts">{{ 'redesign.nav_articles' | t }}</a>
+    </nav>
+    <div class="site-tools">
+      {% include 'lang_menu' %}
+      {% include 'theme_toggle' %}
+      <button type="button" class="icon-btn site-menu-btn js-menu" aria-label="{{ 'redesign.menu_open' | t }}" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="site-drawer" hidden>
+    <nav aria-label="{{ 'redesign.nav_mobile' | t }}">
+      <a data-nav data-exact href="{{ base_path }}/">{{ 'redesign.nav_start' | t }}</a>
+      <a data-nav href="{{ base_path }}/pages/o-mnie">{{ 'redesign.nav_about' | t }}</a>
+      <a data-nav href="{{ base_path }}/pages/program">{{ 'redesign.nav_program' | t }}</a>
+      <a data-nav href="{{ base_path }}/videos">{{ 'redesign.nav_off' | t }}</a>
+      <a data-nav href="{{ base_path }}/posts">{{ 'redesign.nav_articles' | t }}</a>
+    </nav>
+  </div>
+</header>

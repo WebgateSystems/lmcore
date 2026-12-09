@@ -1122,7 +1122,7 @@ lt:
     data_technical: 'Techniniai duomenys:'
     data_technical_desc: IP adresas, naršyklės tipas, įrenginio informacija, sistemos
       žurnalai
-    intro_text: LibreMedia platformą valdo Webgate Systems LTD. Ši Privatumo politika
+    intro_text: LibreMedia platformą valdo Webgate LTD. Ši Privatumo politika
       aprašo, kaip renkame, naudojame ir saugome jūsų asmens duomenis naudojant Platformą.
     intro_title: 1. Įvadas
     last_updated: 'Paskutinis atnaujinimas: %{date}'

@@ -66,29 +66,34 @@ section
             th = t("dashboard.audience.trust", default: "Trusted commenter")
             th = t("dashboard.audience.ban", default: "Permanent ban")
         tbody
-          - @subscribers.each do |user|
-            - existing_ban = @bans_by_user_id[user.id]
-            - trusted = @trusted_commenters_by_user_id[user.id]
+          - @subscribers.each do |subscription|
+            - user = subscription.user
+            - existing_ban = user && @bans_by_user_id[user.id]
+            - trusted = user && @trusted_commenters_by_user_id[user.id]
             tr
-              td = user.full_name
-              td = user.email
-              td = user.attributes["subscribed_at"]&.to_time&.strftime("%Y-%m-%d %H:%M")
+              td = user&.full_name.presence || "—"
+              td = subscription.email
+              td = subscription.created_at.strftime("%Y-%m-%d %H:%M")
               td
-                - if trusted
+                - if user && trusted
                   span.dashboard-badge.dashboard-badge--approved = t("dashboard.audience.trusted_state", default: "Trusted")
                   = button_to t("dashboard.audience.untrust_action", default: "Revoke"), untrust_dashboard_audience_index_path, method: :delete, params: { user_id: user.id, q: @query }, class: "btn btn-sm btn-outline-secondary ms-2"
-                - else
+                - elsif user
                   = button_to t("dashboard.audience.trust_action", default: "Trust"), trust_dashboard_audience_index_path, method: :post, params: { user_id: user.id, q: @query }, class: "btn btn-sm btn-outline-success"
+                - else
+                  span.text-muted —
               td
-                - if existing_ban
+                - if user && existing_ban
                   span.dashboard-badge.dashboard-badge--spam = t("dashboard.audience.already_banned", default: "Banned")
                   .text-muted.small.mt-1 = existing_ban.reason
-                - else
+                - elsif user
                   = form_with url: ban_dashboard_audience_index_path, method: :post, local: true, class: "d-flex gap-2 align-items-center" do
                     = hidden_field_tag :user_id, user.id
                     = hidden_field_tag :q, @query
                     = text_field_tag :reason, nil, class: "form-control", required: true, minlength: 3, placeholder: t("dashboard.audience.reason_placeholder", default: "Reason for ban")
                     = submit_tag t("dashboard.audience.ban_action", default: "Ban"), class: "btn btn-sm btn-danger"
+                - else
+                  span.text-muted —
       - if @pagy_subscribers.pages > 1
         .d-flex.justify-content-center.mt-4
           == pagy_nav(@pagy_subscribers)

@@ -1,0 +1,19 @@
+<section class="newsletter">
+  <div class="site-wrap">
+    <div class="newsletter-card">
+      <p class="eyebrow" style="opacity:.8">{{ 'redesign.newsletter_eyebrow' | t }}</p>
+      <h2>{{ 'redesign.newsletter_title' | t }}</h2>
+      <form class="newsletter-form" action="{{ base_path }}/newsletter_subscriptions" method="post">
+        <input type="hidden" name="authenticity_token" value="{{ csrf_token }}">
+        <input type="hidden" name="return_to" value="{{ current_path_with_query }}">
+        <input type="hidden" name="newsletter_form_token" value="{{ newsletter_form_token }}">
+        <div class="newsletter-trap" aria-hidden="true">
+          <label for="newsletter-company">Company</label>
+          <input id="newsletter-company" type="text" name="company" tabindex="-1" autocomplete="off">
+        </div>
+        <input type="email" name="newsletter_subscription[email]" value="{% if current_user %}{{ current_user.email }}{% endif %}" required placeholder="{{ 'redesign.newsletter_email' | t }}" aria-label="{{ 'redesign.newsletter_email' | t }}" autocomplete="email">
+        <button class="btn-ink" type="submit">{{ 'redesign.newsletter_submit' | t }}</button>
+      </form>
+    </div>
+  </div>
+</section>

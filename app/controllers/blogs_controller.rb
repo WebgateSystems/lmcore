@@ -52,6 +52,11 @@ class BlogsController < ApplicationController
       featured_post: serialize_post(top_post),
       posts: recent_posts.map { |p| serialize_post(p) },
       videos: recent_videos.map { |v| serialize_video(v) },
+      # JS homepage strips: the three newest items, including a pinned one.
+      # `posts` / `videos` above still omit the pinned top for themes that
+      # show it as its own tile.
+      home_posts: blog_posts.limit(3).map { |p| serialize_post(p) },
+      home_videos: blog_videos.limit(3).map { |v| serialize_video(v) },
       photos: recent_photos.map { |p| serialize_album(p) },
       categories: serialize_categories,
       tags: popular_tags)
@@ -84,7 +89,8 @@ class BlogsController < ApplicationController
       return render_static_template(template) if @renderer.template_exists?(template)
     end
 
-    per_page = blog_setting("posts_per_page", 10)
+    per_page = js_theme? ? 15 : blog_setting("posts_per_page", 10)
+    query = effective_listing_query
     filtered_posts = apply_post_filters(
       blog_posts,
       query: query,
@@ -94,7 +100,7 @@ class BlogsController < ApplicationController
     all_posts = filtered_posts.offset((page - 1) * per_page).limit(per_page)
     total = filtered_posts.count
 
-    render_theme(static_post_listing? ? "posts/filtered" : "posts/index",
+    listing = {
       posts: all_posts.map { |p| serialize_post(p) },
       pagination: { current_page: page, per_page: per_page, total: total, total_pages: (total.to_f / per_page).ceil },
       body_class: "articlespage",
@@ -102,9 +108,13 @@ class BlogsController < ApplicationController
       tags: blog_post_tags,
       years: blog_post_years,
       query: query,
+      typed_query: typed_listing_query,
       selected_years: selected_years,
       selected_tags: selected_tags,
-      filters_query: filters_query_string(query: query, years: selected_years, tags: selected_tags))
+      catalog_empty: blog_posts.none?,
+      filters_query: filters_query_string(query: query, years: selected_years, tags: selected_tags)
+    }
+    render_js_listing(static_post_listing? ? "posts/filtered" : "posts/index", "posts/items", listing)
   end
 
   def page
@@ -137,11 +147,11 @@ class BlogsController < ApplicationController
   end
 
   def videos
-    query = params[:q].to_s.strip
     selected_years = Array(params[:year]).reject(&:blank?)
     selected_tags = Array(params[:tag]).reject(&:blank?)
     page = (params[:page] || 1).to_i
-    per_page = 12
+    per_page = js_theme? ? 15 : 12
+    query = effective_listing_query
     filtered_videos = apply_video_filters(
       blog_videos,
       query: query,
@@ -151,7 +161,7 @@ class BlogsController < ApplicationController
     all_videos = filtered_videos.offset((page - 1) * per_page).limit(per_page)
     total = filtered_videos.count
 
-    render_theme("videos/index",
+    listing = {
       videos: all_videos.map { |v| serialize_video(v) },
       pagination: { current_page: page, per_page: per_page, total: total, total_pages: (total.to_f / per_page).ceil },
       body_class: "videopage",
@@ -159,9 +169,13 @@ class BlogsController < ApplicationController
       years: blog_video_years,
       tags: blog_video_tags,
       query: query,
+      typed_query: typed_listing_query,
       selected_years: selected_years,
       selected_tags: selected_tags,
-      filters_query: filters_query_string(query: query, years: selected_years, tags: selected_tags))
+      catalog_empty: blog_videos.none?,
+      filters_query: filters_query_string(query: query, years: selected_years, tags: selected_tags)
+    }
+    render_js_listing("videos/index", "videos/items", listing)
   end
 
   def album
@@ -295,12 +309,46 @@ class BlogsController < ApplicationController
     match = html.match(/<h1[^>]*>(.*?)<\/h1>/m) || html.match(/breadcrumb_last[^>]*>\s*(?:<strong>)?(.*?)</m)
     return if match.nil?
 
-    helpers.strip_tags(CGI.unescapeHTML(match[1])).squish.presence
+    raw = CGI.unescapeHTML(helpers.strip_tags(match[1])).squish
+    return if raw.blank?
+    if (key = raw[/\A\{\{\s*['"]([^'"]+)['"]\s*\|\s*t\s*\}\}\z/, 1])
+      return i18n_theme_translation(key, default: nil)
+    end
+    return if raw.include?("{{")
+
+    raw
   end
 
-  def render_theme(template, assigns = {})
-    html = @renderer.render(template, common_assigns.merge(assigns))
+  def render_theme(template, assigns = {}, layout: "application", **extra)
+    merged = extra.empty? ? assigns : assigns.merge(extra)
+    html = @renderer.render(template, common_assigns.merge(merged), layout: layout)
     render html: html.html_safe, layout: false
+  end
+
+  def js_theme?
+    active_theme_slug == "js"
+  end
+
+  # The JS listings search from the third character. Shorter text stays in
+  # the field but does not narrow the list, including on a shared URL.
+  def typed_listing_query
+    params[:q].to_s.strip
+  end
+
+  def effective_listing_query
+    typed = typed_listing_query
+    return typed unless js_theme?
+    typed.length >= 3 ? typed : ""
+  end
+
+  def render_js_listing(template, fragment_template, assigns)
+    if js_theme? && params[:fragment].present?
+      response.headers["X-Robots-Tag"] = "noindex"
+      response.headers["Cache-Control"] = "no-store"
+      return render_theme(fragment_template, assigns, layout: false)
+    end
+
+    render_theme(template, assigns)
   end
 
   # Renders a polite themed 404 page instead of letting an unhandled
@@ -418,6 +466,7 @@ class BlogsController < ApplicationController
       "blog_locale_switcher_items" => blog_locale_switcher_items,
       "popular_tags" => popular_tags,
       "csrf_token" => form_authenticity_token,
+      "newsletter_form_token" => NewsletterFormGuard.issue,
       "current_user" => serialize_current_user,
       "show_dashboard_link" => show_dashboard_link?,
       "dashboard_url" => central_auth_url(dashboard_root_path),

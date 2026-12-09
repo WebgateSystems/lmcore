@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2026_05_05_193000) do
+ActiveRecord::Schema[8.1].define(version: 2026_12_09_163000) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "pg_catalog.plpgsql"
   enable_extension "pgcrypto"
@@ -308,7 +308,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_05_05_193000) do
     t.string "email", null: false
     t.string "status", default: "active", null: false
     t.datetime "updated_at", null: false
-    t.uuid "user_id", null: false
+    t.uuid "user_id"
     t.index ["blog_owner_id", "email"], name: "index_newsletter_subscriptions_on_blog_owner_id_and_email", unique: true
     t.index ["blog_owner_id"], name: "index_newsletter_subscriptions_on_blog_owner_id"
     t.index ["status"], name: "index_newsletter_subscriptions_on_status"

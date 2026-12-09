@@ -26,7 +26,7 @@ RSpec.describe 'Legal Pages' do
 
     it 'displays the copyright holder' do
       get license_path
-      expect(response.body).to include('Webgate Systems LTD')
+      expect(response.body).to include('Webgate LTD')
     end
 
     it 'includes link to GitHub repository' do

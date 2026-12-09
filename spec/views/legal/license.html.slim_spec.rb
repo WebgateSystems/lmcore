@@ -26,7 +26,7 @@ RSpec.describe 'legal/license.html.slim' do
   end
 
   it 'renders copyright section' do
-    expect(rendered).to include('Webgate Systems LTD')
+    expect(rendered).to include('Webgate LTD')
   end
 
   it 'renders the "can do" section with list' do

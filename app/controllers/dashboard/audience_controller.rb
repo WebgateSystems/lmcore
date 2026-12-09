@@ -71,13 +71,17 @@ module Dashboard
     end
 
     def subscribers_scope
-      scope = User.joins(:newsletter_subscriptions)
-                  .where(newsletter_subscriptions: { blog_owner_id: dashboard_blog_user.id })
-                  .select("users.*, MAX(newsletter_subscriptions.created_at) AS subscribed_at")
-                  .group("users.id")
-                  .order(Arel.sql("MAX(newsletter_subscriptions.created_at) DESC"))
+      scope = NewsletterSubscription.where(blog_owner_id: dashboard_blog_user.id)
+                                    .left_joins(:user)
+                                    .includes(:user)
+                                    .order(created_at: :desc)
+      return scope if @query.blank?
 
-      apply_user_search(scope)
+      pattern = "%#{ActiveRecord::Base.sanitize_sql_like(@query)}%"
+      scope.where(
+        "newsletter_subscriptions.email ILIKE :q OR users.email ILIKE :q OR users.username ILIKE :q OR users.first_name ILIKE :q OR users.last_name ILIKE :q",
+        q: pattern
+      )
     end
 
     def apply_user_search(scope)
@@ -91,12 +95,12 @@ module Dashboard
     end
 
     def load_bans_by_user_id
-      user_ids = (@commenters.map(&:id) + @subscribers.map(&:id)).uniq
+      user_ids = (@commenters.map(&:id) + @subscribers.filter_map(&:user_id)).uniq
       @bans_by_user_id = BlogBan.active.for_blog(dashboard_blog_user).where(user_id: user_ids).index_by(&:user_id)
     end
 
     def load_trusted_commenters_by_user_id
-      user_ids = (@commenters.map(&:id) + @subscribers.map(&:id)).uniq
+      user_ids = (@commenters.map(&:id) + @subscribers.filter_map(&:user_id)).uniq
       @trusted_commenters_by_user_id = BlogTrustedCommenter.for_blog(dashboard_blog_user).where(user_id: user_ids).index_by(&:user_id)
     end
   end

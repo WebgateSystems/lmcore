@@ -1,0 +1,15 @@
+{% if catalog_empty %}
+  {% if pagination.current_page == 1 or pagination.current_page == "1" %}
+    {% include 'featured_videos' %}
+  {% endif %}
+{% endif %}
+{% for video in videos %}
+  <a class="video-card" href="{{ video.slug | video_url }}">
+    <div class="thumb">
+      {% if video.thumbnail_url %}<img src="{{ video.thumbnail_url }}" alt="{{ video.title }}">{% endif %}
+      <span class="num">#{{ forloop.rindex }}</span>
+    </div>
+    <p class="eyebrow muted" style="margin-top:1rem">{{ 'redesign.videos_prefix' | t }} {{ video.published_at | date_format }}</p>
+    <h3>{{ video.title }}</h3>
+  </a>
+{% endfor %}

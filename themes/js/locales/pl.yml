@@ -3,8 +3,8 @@ pl:
     js:
       site:
         name: "Jerzy Sładkowski"
-        tagline: "Publicysta"
-        description: "Osobisty blog Jerzego Sładkowskiego - publicysty, dyrektora ds. technologii i twórcy platformy LibreMedia"
+        tagline: "Technolog IT"
+        description: "Osobisty blog Jerzego Sładkowskiego - technologa IT, publicysty i twórcy platformy LibreMedia"
 
       navigation:
         home: "Strona główna"

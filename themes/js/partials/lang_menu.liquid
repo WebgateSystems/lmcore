@@ -1,0 +1,20 @@
+{% assign current_tag = locale | upcase %}
+{% for item in blog_locale_switcher_items %}
+  {% if item.canonical == locale %}
+    {% assign current_tag = item.ui_tag %}
+  {% endif %}
+{% endfor %}
+<div class="lang-menu">
+  <button type="button" class="lang-trigger" aria-haspopup="listbox" aria-expanded="false" aria-label="{{ 'redesign.language' | t }}" title="{{ 'redesign.language' | t }}">
+    <svg class="lang-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+    <span>{{ current_tag }}</span>
+    <svg class="lang-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+  </button>
+  <ul class="lang-list" role="listbox" hidden>
+    {% for item in blog_locale_switcher_items %}
+      <li>
+        <a href="{{ base_path }}/locale/{{ item.path_segment }}" lang="{{ item.canonical }}" role="option" {% if item.canonical == locale %}aria-selected="true" class="is-active"{% else %}aria-selected="false"{% endif %}>{{ item.native_name }}</a>
+      </li>
+    {% endfor %}
+  </ul>
+</div>

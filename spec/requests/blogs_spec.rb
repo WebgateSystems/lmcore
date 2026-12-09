@@ -31,8 +31,8 @@ RSpec.describe "Blogs", type: :request do
       get "/blogs/superadmin"
 
       expect(response).to have_http_status(:ok)
-      expect(response.body).to include("TOP video")
-      expect(response.body).not_to include("content.top_video")
+      expect(response.body).to include("What I want to change")
+      expect(response.body).not_to include("redesign.pillars_title")
     end
 
     it "falls back to the Default theme when the user has no active theme" do

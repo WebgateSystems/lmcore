@@ -1,0 +1,21 @@
+{% if catalog_empty %}
+  {% if pagination.current_page == 1 or pagination.current_page == "1" %}
+    {% assign needle = query | downcase | strip %}
+    {% assign featured_title = 'redesign.v3_title' | t | downcase %}
+    {% assign featured_lead = 'redesign.article_lead' | t | downcase %}
+    {% if needle == blank or featured_title contains needle or featured_lead contains needle %}
+      <a class="article-row" href="{{ base_path }}/posts/poza-protokolem-3-demokracja-faszyzm-i-algorytmy-transcript">
+        <p class="eyebrow muted">{{ 'redesign.tag_democracy' | t }} · 24.01.2026</p>
+        <h2 class="font-display" style="font-size:2.125rem;line-height:1.25;margin:0.5rem 0 0">{{ 'redesign.v3_title' | t }}</h2>
+        <p class="muted">{{ 'redesign.article_lead' | t }}</p>
+      </a>
+    {% endif %}
+  {% endif %}
+{% endif %}
+{% for post in posts %}
+  <a class="article-row" href="{{ post.slug | post_url }}">
+    <p class="eyebrow muted">{% if post.category %}{{ post.category.name }} · {% endif %}{{ post.published_at | date_format }}</p>
+    <h2 class="font-display" style="font-size:2.125rem;line-height:1.25;margin:0.5rem 0 0">{{ post.title }}</h2>
+    {% if post.lead %}<p class="muted">{{ post.lead }}</p>{% endif %}
+  </a>
+{% endfor %}

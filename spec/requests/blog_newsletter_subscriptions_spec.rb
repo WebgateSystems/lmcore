@@ -3,14 +3,64 @@
 require "rails_helper"
 
 RSpec.describe "BlogNewsletterSubscriptions", type: :request do
+  include ActiveSupport::Testing::TimeHelpers
+
   let!(:blog_owner) { create(:user, username: "owner_newsletter") }
   let!(:subscriber) { create(:user, email: "subscriber@example.com") }
 
   describe "POST /blogs/:blog_slug/newsletter_subscriptions" do
-    it "requires authentication" do
-      post blog_newsletter_subscriptions_path(blog_slug: blog_owner.username)
+    it "stores an email address without an account" do
+      token = NewsletterFormGuard.issue
 
-      expect(response).to redirect_to(new_user_session_path)
+      expect do
+        travel 2.seconds do
+          post blog_newsletter_subscriptions_path(blog_slug: blog_owner.username), params: {
+            newsletter_subscription: { email: "Czytelnik@Example.com" },
+            newsletter_form_token: token,
+            return_to: "/blogs/#{blog_owner.username}/pages/program"
+          }
+        end
+      end.to change(NewsletterSubscription, :count).by(1)
+
+      expect(response).to redirect_to("/blogs/#{blog_owner.username}/pages/program")
+      record = NewsletterSubscription.order(:created_at).last
+      expect(record.email).to eq("czytelnik@example.com")
+      expect(record.user).to be_nil
+      expect(record.blog_owner).to eq(blog_owner)
+    end
+
+    it "links the subscription when the email already belongs to an account" do
+      token = NewsletterFormGuard.issue
+
+      travel 2.seconds do
+        post blog_newsletter_subscriptions_path(blog_slug: blog_owner.username), params: {
+          newsletter_subscription: { email: subscriber.email },
+          newsletter_form_token: token
+        }
+      end
+
+      expect(NewsletterSubscription.order(:created_at).last.user).to eq(subscriber)
+    end
+
+    it "does not store a submission that fills the hidden field or arrives too fast" do
+      token = NewsletterFormGuard.issue
+
+      expect do
+        post blog_newsletter_subscriptions_path(blog_slug: blog_owner.username), params: {
+          newsletter_subscription: { email: "bot@example.com" },
+          newsletter_form_token: token,
+          company: "Acme"
+        }
+      end.not_to change(NewsletterSubscription, :count)
+
+      expect do
+        post blog_newsletter_subscriptions_path(blog_slug: blog_owner.username), params: {
+          newsletter_subscription: { email: "fast@example.com" },
+          newsletter_form_token: token
+        }
+      end.not_to change(NewsletterSubscription, :count)
+
+      expect(response).to redirect_to(blog_path(blog_slug: blog_owner.username))
     end
 
     it "creates subscription for current user email" do
