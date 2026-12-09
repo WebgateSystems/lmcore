@@ -205,4 +205,89 @@ RSpec.describe Pravda::AuthorBlogImportService do
       expect(stats[:created] + stats[:updated]).to be >= 1
     end
   end
+
+  describe "image downloads" do
+    let(:bytes) { File.binread(Rails.root.join("spec/fixtures/files/sample.png")) }
+    let(:downloading) do
+      described_class.new(
+        user: user,
+        author_slug: "muzhdabaev",
+        locale: "uk",
+        download_images: true,
+        http: http,
+        scraper: scraper,
+        logger: Logger.new(nil)
+      )
+    end
+
+    it "stores inline images and a featured image, then updates on the next import" do
+      url = "https://blogs.pravda.com.ua/authors/muzhdabaev/69da50522c55e/"
+      allow(scraper).to receive(:article_urls).and_return([ url ])
+      allow(http).to receive(:get_html).with(url).and_return(File.read(Rails.root.join("spec/fixtures/pravda/sample_article.html")))
+      allow(http).to receive(:get_binary).and_return(bytes)
+
+      first = downloading.call
+      expect(first[:created]).to eq(1)
+
+      second = downloading.call
+      expect(second[:updated]).to eq(1)
+    end
+
+    it "counts an upsert that reports itself as skipped" do
+      url = "https://blogs.pravda.com.ua/authors/muzhdabaev/69da50522c55e/"
+      allow(scraper).to receive(:article_urls).and_return([ url ])
+      allow(http).to receive(:get_html).and_return(File.read(Rails.root.join("spec/fixtures/pravda/sample_article.html")))
+      allow(downloading).to receive(:upsert_post!).and_return(:skipped)
+
+      expect(downloading.call[:skipped]).to eq(1)
+    end
+
+    it "skips blank image payloads and survives a tempfile that cannot be closed" do
+      post = create(:post, author: user, external_source: "ukr_pravda_blog", external_id: "muzhdabaev/img1")
+      allow(http).to receive(:get_binary).and_return("", bytes)
+
+      expect(downloading.send(:create_attachment_from_url!, post, "https://cdn.example/blank.png", {})).to be_nil
+      attachment = downloading.send(
+        :create_attachment_from_url!,
+        post,
+        "https://cdn.example/photo",
+        { alt: "Alt", caption: "Cap" }
+      )
+      expect(attachment).to be_present
+
+      mapping = downloading.send(:build_attachments_for, post, [ { src: "" }, { src: "https://cdn.example/photo.png", alt: "A" } ])
+      expect(mapping.values).to all(be_present)
+
+      broken = instance_double(Tempfile)
+      allow(broken).to receive(:close).and_raise(StandardError, "close")
+      allow(broken).to receive(:unlink).and_raise(StandardError, "unlink")
+      allow(http).to receive(:get_binary).and_return(bytes)
+      allow(downloading).to receive(:attach_featured_image!).and_wrap_original do |_method, _post, _url, files|
+        files << broken
+      end
+
+      parsed = {
+        external_id: "muzhdabaev/img1",
+        title: "Again",
+        lead: "Lead",
+        content_html: "<p>Body</p>",
+        published_at: Time.current,
+        images: [],
+        youtube_video_ids: [],
+        featured_image_url: "https://cdn.example/featured.png",
+        category_name_uk: nil,
+        views_count: 1
+      }
+      expect(downloading.send(:upsert_post!, parsed)).to eq(:updated)
+    end
+
+    it "warns and continues when an image download fails" do
+      post = create(:post, author: user)
+      allow(http).to receive(:get_binary).and_raise(StandardError, "timeout")
+
+      expect(downloading.send(:create_attachment_from_url!, post, "https://cdn.example/x.png", {})).to be_nil
+      expect(downloading.send(:build_attachments_for, post, [ { src: "https://cdn.example/x.png" } ])).to eq({})
+      expect { downloading.send(:attach_featured_image!, post, "https://cdn.example/feat.png", []) }.not_to raise_error
+    end
+  end
 end

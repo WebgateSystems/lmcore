@@ -44,6 +44,26 @@ RSpec.describe "Dashboard::Audience", type: :request do
       expect(response.body).to include(author.email)
     end
 
+    it "lists an email that has no account" do
+      create(:newsletter_subscription, blog_owner: author, user: nil, email: "guest-reader@example.com")
+
+      get dashboard_audience_index_path
+
+      expect(response).to have_http_status(:ok)
+      expect(response.body).to include("guest-reader@example.com")
+      expect(response.body).to include("—")
+    end
+
+    it "filters subscribers by an email that has no account" do
+      create(:newsletter_subscription, blog_owner: author, user: nil, email: "guest-reader@example.com")
+
+      get dashboard_audience_index_path, params: { q: "guest-reader" }
+
+      expect(response).to have_http_status(:ok)
+      expect(response.body).to include("guest-reader@example.com")
+      expect(response.body).not_to include(subscriber.email)
+    end
+
     it "filters by search query" do
       get dashboard_audience_index_path, params: { q: "subscriber@" }
 

@@ -130,6 +130,22 @@ RSpec.describe ThemeRenderer do
       it "returns minutes ago bucket" do
         expect(filters.time_ago(5.minutes.ago)).to match(/\A\d+ minutes ago\z/)
       end
+
+      it "returns hours, days, and an absolute date" do
+        expect(filters.time_ago(3.hours.ago)).to match(/\A\d+ hours ago\z/)
+        expect(filters.time_ago(3.days.ago)).to match(/\A\d+ days ago\z/)
+        expect(filters.time_ago(30.days.ago)).to match(/\A\d{2}\.\d{2}\.\d{4}\z/)
+      end
+
+      it "returns the original value when the time cannot be parsed" do
+        expect(filters.time_ago("not-a-time")).to eq("not-a-time")
+        expect(filters.time_ago(nil)).to eq("")
+      end
+    end
+
+    it "returns the raw value for an unknown date type and an unparseable string" do
+      expect(filters.date_format(42)).to eq("42")
+      expect(filters.date_format("nope")).to eq("nope")
     end
   end
 
@@ -148,6 +164,14 @@ RSpec.describe ThemeRenderer do
         "/blogs/am/posts/x|/blogs/am/videos/v|/blogs/am/gallery/p|" \
         "/blogs/am/tags/t|/blogs/am/categories/c|/blogs/am/pages/s"
       )
+    end
+
+    it "builds gallery and search urls from the context" do
+      filters = Object.new.extend(ThemeRenderer::UrlFilters)
+      filters.instance_variable_set(:@context, { "base_path" => "/blogs/am" })
+
+      expect(filters.gallery_url("g")).to eq("/blogs/am/gallery/g")
+      expect(filters.search_url).to eq("/blogs/am/search")
     end
   end
 
@@ -205,6 +229,59 @@ RSpec.describe ThemeRenderer do
 
       expect(out).to eq("Theme-local TOP video")
       expect(I18n.load_path.map(&:to_s)).not_to include(locale_path.to_s)
+
+      again = described_class.new(theme_slug).render(
+        "i18n",
+        { "theme_translation_scope" => "themes.#{theme_slug}" },
+        layout: nil
+      )
+      expect(again).to eq("Theme-local TOP video")
+    end
+
+    it "localizes a time and falls back when the format is missing" do
+      filters = Object.new.extend(ThemeRenderer::I18nFilters)
+      expect(filters.localize(nil)).to eq("")
+      expect(filters.localize(Time.utc(2024, 5, 4, 10, 0, 0))).to be_present
+      expect(filters.localize("not-a-time")).to eq("not-a-time")
+    end
+
+    it "returns the key when translation lookup fails" do
+      filters = Object.new.extend(ThemeRenderer::I18nFilters)
+      filters.instance_variable_set(:@context, { "theme_translation_scope" => "themes.missing" })
+      allow(I18n).to receive(:t).and_raise(StandardError, "nope")
+      expect(filters.t("missing.key")).to eq("missing.key")
+    end
+  end
+
+  describe "assigns and liquid errors" do
+    it "stringifies nested hashes, arrays, and records" do
+      owner = build(:user, email: "reader@example.com")
+      File.write(theme_path.join("owner.liquid"), "{{ blog.tags[0] }} {{ blog.owner.email }}")
+
+      out = described_class.new(theme_slug).render(
+        "owner",
+        { blog: { tags: [ "news" ], owner: owner } },
+        layout: nil
+      )
+
+      expect(out).to eq("news reader@example.com")
+    end
+
+    it "returns an empty string when a template cannot be rendered" do
+      File.write(theme_path.join("bad.liquid"), "{% unknown_tag %}")
+      expect(described_class.new(theme_slug).render("bad", {}, layout: nil)).to eq("")
+    end
+
+    it "drops theme locale files that no longer exist" do
+      stale = theme_path.join("locales/stale.yml")
+      FileUtils.mkdir_p(stale.dirname)
+      File.write(stale, "en:\n  stale: 1\n")
+      I18n.load_path << stale.to_s
+      File.delete(stale)
+
+      described_class.new(theme_slug)
+
+      expect(I18n.load_path.map(&:to_s)).not_to include(stale.to_s)
     end
   end
 end

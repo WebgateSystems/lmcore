@@ -180,5 +180,117 @@ RSpec.describe User do
       user = create(:user, price_plan: plan, disk_space_used_bytes: 150 * 1024 * 1024)
       expect(user.disk_space_exceeded?).to be true
     end
+
+    it 'treats a missing posts limit as unlimited and a missing plan as no disk space' do
+      plan = create(:price_plan, posts_limit: nil, disk_space_mb: 0)
+      user = create(:user, price_plan: plan, posts_this_month: 10_000, disk_space_used_bytes: 1)
+      expect(user.can_create_post?).to be true
+      expect(user.disk_space_exceeded?).to be true
+      expect(user.has_feature?(:chat_access)).to be false
+    end
+
+    it 'reads the current subscription and its expiry' do
+      user = create(:user)
+      subscription = create(:subscription, user: user, status: 'active', expires_at: 2.days.from_now)
+      user.update!(subscription_expires_at: 2.days.from_now)
+
+      expect(user.current_subscription).to eq(subscription)
+      expect(user.subscription_active?).to be true
+      expect(build(:user, subscription_expires_at: nil).subscription_active?).to be false
+    end
+
+    it 'exposes a plan feature' do
+      plan = create(:price_plan, features: { 'chat_access' => true })
+      user = create(:user, price_plan: plan)
+      expect(user.has_feature?(:chat_access)).to be true
+    end
+  end
+
+  describe 'names and status' do
+    it 'builds initials and a localized display name' do
+      user = build(
+        :user,
+        first_name: 'Jan',
+        last_name: 'Kowalski',
+        locale: 'pl',
+        display_name_i18n: { 'uk' => 'Іван', 'en' => 'Jan K.' }
+      )
+
+      expect(user.initials).to eq('JK')
+      expect(user.localized_display_name(locale: :uk)).to eq('Іван')
+      expect(user.localized_display_name(locale: :de)).to eq('Jan K.')
+      expect(user.full_name(locale: :uk)).to eq('Іван')
+    end
+
+    it 'reports active dashboard users and moderators' do
+      active = create(:user, status: 'active')
+      pending = create(:user, status: 'pending')
+      moderator = create(:user, :moderator, status: 'active')
+
+      expect(active).to be_active
+      expect(active).to be_dashboard_user
+      expect(pending).not_to be_dashboard_user
+      expect(moderator).to be_moderator
+      expect(active).not_to be_moderator
+    end
+  end
+
+  describe 'role assignment' do
+    let(:owner) { create(:user) }
+    let(:member) { create(:user) }
+
+    it 'assigns, finds, and removes global and blog roles' do
+      admin_role = SystemRoles.ensure!('admin')
+      editor = create(:role, slug: 'editor', role_name: 'Editor', priority: 60, permissions: %w[edit_content])
+      contributor = create(:role, slug: 'contributor', role_name: 'Contributor', priority: 40, permissions: %w[moderate_comments])
+      chief = create(:role, slug: 'chief', role_name: 'Chief', priority: 75, permissions: %w[manage_content])
+      unused = create(:role, slug: 'unassigned', role_name: 'Unassigned', priority: 1)
+
+      member.assign_role!('admin', granted_by: owner, expires_at: 1.day.from_now)
+      expect(member.global_roles).to include(admin_role)
+      expect(member.highest_role.slug).to eq('admin')
+      expect(member.has_any_role?).to be true
+      expect(member.has_permission?('manage_users')).to be true
+      expect(member.has_permission_for_blog?('manage_users', owner)).to be true
+      member.remove_role!('admin')
+
+      member.assign_role!(contributor, scope: owner)
+      expect(member.can_moderate?(owner)).to be true
+      member.remove_role!(contributor, scope: owner)
+
+      member.assign_role!(editor, scope: owner)
+      expect(member.can_moderate?(owner)).to be false
+      expect(member.can_edit?(owner)).to be true
+      member.remove_role!(editor, scope: owner)
+
+      member.assign_role!(chief, scope: owner)
+      expect(member.roles_for_blog(owner).map(&:slug)).to eq([ 'chief' ])
+      expect(member.highest_role(scope: owner).slug).to eq('chief')
+      expect(member.has_role?('chief', scope: owner)).to be true
+      expect(member.has_role_with_priority?(70, scope: owner)).to be true
+      expect(member.can_moderate?(owner)).to be true
+      expect(member.can_author?(owner)).to be true
+      expect(owner.blog_collaborators).to include(member)
+      expect { member.remove_role!(unused, scope: owner) }.not_to raise_error
+    end
+
+    it 'lets a plain author publish on a blog without moderating it' do
+      author_role = SystemRoles.ensure!('author')
+      member.assign_role!(author_role, scope: owner)
+
+      expect(member.can_moderate?(owner)).to be false
+      expect(member.can_edit?(owner)).to be false
+      expect(member.can_author?(owner)).to be true
+      expect(member.has_permission?('manage_users')).to be false
+      expect(member.has_permission_for_blog?('create_content', owner)).to be true
+      expect(member.has_permission_for_blog?('missing', owner)).to be false
+    end
+
+    it 'ignores expired blog assignments when listing collaborators' do
+      role = create(:role, slug: 'guest-editor', role_name: 'Guest Editor', priority: 55)
+      member.assign_role!(role, scope: owner, expires_at: 1.day.ago)
+
+      expect(owner.blog_collaborators).not_to include(member)
+    end
   end
 end

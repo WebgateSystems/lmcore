@@ -16,7 +16,7 @@ SimpleCov.start 'rails' do
   add_group 'Policies', 'app/policies'
   add_group 'Uploaders', 'app/uploaders'
 
-  minimum_coverage 90 unless ARGV.include?('--dry-run')
+  minimum_coverage 95 unless ARGV.include?('--dry-run')
 end
 
 RSpec.configure do |config|

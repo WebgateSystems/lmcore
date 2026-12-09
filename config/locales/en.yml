@@ -1123,9 +1123,9 @@ en:
     data_scope_title: 3. Data We Collect
     data_technical: 'Technical data:'
     data_technical_desc: IP address, browser type, device information, system logs
-    intro_text: The LibreMedia platform is operated by Webgate LTD. This Privacy
-      Policy describes how we collect, use, and protect your personal data when using
-      the Platform.
+    intro_text: The LibreMedia platform is operated by Webgate LTD. This Privacy Policy
+      describes how we collect, use, and protect your personal data when using the
+      Platform.
     intro_title: 1. Introduction
     last_updated: 'Last updated: %{date}'
     legal_basis_1: Performance of a contract (Art. 6(1)(b) GDPR)

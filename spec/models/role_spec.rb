@@ -34,7 +34,7 @@ RSpec.describe Role do
 
     it 'orders by priority' do
       create(:role, priority: 10)
-      high = create(:role, priority: 90)
+      high = create(:role, priority: 1000)
       expect(described_class.ordered.first).to eq(high)
     end
   end
@@ -91,7 +91,8 @@ RSpec.describe Role do
       }
 
       mapping.each do |method, slug|
-        expected = create(:role, name: slug.titleize, slug: slug, system_role: true)
+        expected = described_class.find_by(slug: slug) ||
+          create(:role, name: slug.titleize, slug: slug, system_role: true)
         expect(described_class.public_send(method)).to eq(expected)
       end
     end

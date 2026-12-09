@@ -314,4 +314,32 @@ RSpec.describe Posts::ContentRenderer do
       expect(out).to include("<img")
     end
   end
+
+  describe "url and attachment helpers" do
+    it "reads youtube ids and ignores hosts and urls it cannot parse" do
+      expect(described_class.send(:youtube_id_from_url, "https://youtu.be/abcdefghijk")).to eq("abcdefghijk")
+      expect(described_class.send(:youtube_id_from_url, "https://youtu.be/nope")).to be_nil
+      expect(described_class.send(:youtube_id_from_url, "https://www.youtube.com/watch?v=abcdefghijk")).to eq("abcdefghijk")
+      expect(described_class.send(:youtube_id_from_url, "https://www.youtube.com/shorts/abcdefghijk")).to eq("abcdefghijk")
+      expect(described_class.send(:youtube_id_from_url, "http://[")).to be_nil
+      expect(described_class.send(:allowed_iframe_src?, "notaurl")).to be false
+      expect(described_class.send(:allowed_iframe_src?, "ftp://player.vimeo.com/video/1")).to be false
+    end
+
+    it "falls back when an attachment has no file url" do
+      attachment = Object.new
+      expect(described_class.send(:attachment_url, attachment)).to eq("")
+      expect(described_class.send(:full_attachment_url, attachment)).to eq("")
+
+      file = Object.new
+      def file.medium
+        raise NoMethodError, "missing"
+      end
+      carrier = Struct.new(:file).new(file)
+      def carrier.file
+        @file
+      end
+      expect(described_class.send(:version_url, carrier, :medium)).to be_nil
+    end
+  end
 end

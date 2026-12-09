@@ -142,6 +142,97 @@ RSpec.describe "Blogs", type: :request do
     end
   end
 
+  describe "JS theme listings" do
+    before do
+      js_theme = create(:theme, slug: "js-listing", path: "js", status: "active", is_system: false, name: "JS listing")
+      user_theme.update!(active: false)
+      UserTheme.create!(user: author, theme: js_theme, active: true)
+    end
+
+    it "searches articles only from the third character" do
+      create(:post, :published, author: author, title_i18n: { "en" => "Apricot Season" })
+      create(:post, :published, author: author, title_i18n: { "en" => "Bananas Forever" })
+
+      get "/blogs/#{author.username}/posts", params: { q: "Ap" }
+
+      expect(response).to have_http_status(:ok)
+      expect(response.body).to include("Apricot Season")
+      expect(response.body).to include("Bananas Forever")
+      expect(response.body).to include('value="Ap"')
+
+      get "/blogs/#{author.username}/posts", params: { q: "Apr" }
+
+      expect(response.body).to include("Apricot Season")
+      expect(response.body).not_to include("Bananas Forever")
+    end
+
+    it "returns the next page of articles without the site layout" do
+      create(:post, :published, author: author, title_i18n: { "en" => "Apricot Season" })
+
+      get "/blogs/#{author.username}/posts", params: { fragment: 1 }
+
+      expect(response).to have_http_status(:ok)
+      expect(response.headers["X-Robots-Tag"]).to eq("noindex")
+      expect(response.headers["Cache-Control"]).to eq("no-store")
+      expect(response.body).to include("data-listing-meta")
+      expect(response.body).to include("Apricot Season")
+      expect(response.body).not_to include("<html")
+    end
+
+    it "returns the next page of videos without the site layout" do
+      create(:video, :published, author: author, title_i18n: { "en" => "Promo Reel" })
+
+      get "/blogs/#{author.username}/videos", params: { fragment: 1, q: "Pr" }
+
+      expect(response).to have_http_status(:ok)
+      expect(response.headers["X-Robots-Tag"]).to eq("noindex")
+      expect(response.body).to include("Promo Reel")
+      expect(response.body).not_to include("<html")
+    end
+  end
+
+  describe "static post listings" do
+    let(:theme_dir) { Rails.root.join("themes/spec_static") }
+
+    after do
+      FileUtils.rm_rf(theme_dir)
+    end
+
+    it "uses a translated heading as the page title and ignores a heading that is still a template" do
+      FileUtils.mkdir_p(theme_dir.join("posts"))
+      FileUtils.mkdir_p(theme_dir.join("layouts"))
+      FileUtils.mkdir_p(theme_dir.join("locales"))
+      File.write(theme_dir.join("index.liquid"), "<p>home</p>")
+      File.write(theme_dir.join("posts/filtered.liquid"), "")
+      File.write(theme_dir.join("layouts/application.liquid"), "<title>{{ page_title }}</title>{{ content }}")
+      File.write(theme_dir.join("locales/en.yml"), <<~YAML)
+        en:
+          themes:
+            spec_static:
+              coverage:
+                static_title: "Frozen heading"
+      YAML
+      theme = create(:theme, slug: "spec-static", path: "spec_static", status: "active", is_system: false, name: "Spec static")
+      user_theme.update!(active: false)
+      UserTheme.create!(user: author, theme: theme, active: true)
+
+      File.write(theme_dir.join("posts/index.liquid"), "<h1>{{ 'coverage.static_title' | t }}</h1>")
+      get "/blogs/#{author.username}/posts"
+      expect(response).to have_http_status(:ok)
+      expect(response.body).to include("<title>Frozen heading</title>")
+
+      File.write(theme_dir.join("posts/index.liquid"), "<h1>Hello {{ 'coverage.static_title' | t }}</h1>")
+      get "/blogs/#{author.username}/posts"
+      expect(response).to have_http_status(:ok)
+      expect(response.body).to start_with("<title></title>")
+
+      File.write(theme_dir.join("posts/index.liquid"), "<h1>   </h1>")
+      get "/blogs/#{author.username}/posts"
+      expect(response).to have_http_status(:ok)
+      expect(response.body).to start_with("<title></title>")
+    end
+  end
+
   describe "GET /blogs/:blog_slug/posts (listing)" do
     let!(:post_a) do
       create(:post, :published, author: author, title_i18n: { "en" => "Apricot Season" }, published_at: 2.days.ago)
@@ -528,6 +619,88 @@ RSpec.describe "Blogs", type: :request do
       expect(response).to have_http_status(:ok)
       expect(response.body).to include(%(section-news-mailing__form col" action="#{Settings.sso.issuer}/sso/login?))
       expect(response.body).not_to include(%(action="javascript:void(0)"))
+    end
+  end
+
+  describe "serializers and fallbacks" do
+    it "renders recent videos, albums, album photos, documents, and partner copy" do
+      create(:video, :published, author: author, slug: "recent-one")
+      create(:video, :published, author: author, slug: "recent-two")
+      album = create(:album, :published, author: author, slug: "stills")
+      create(:photo, :published, author: author, album: album, slug: "still-1")
+      video = create(:video, :published, author: author, slug: "linked-episode")
+      article = create(:post, :published, author: author, slug: "with-extras", video: video)
+      create(:media_attachment, :document, user: author, attachable: article, title_i18n: { "en" => "" })
+      commenter = create(:user)
+      commenter.update_column(:avatar, "avatar.png")
+      root = create(:comment, commentable: article, user: commenter, status: "approved", content: "Root")
+      create(:comment, commentable: article, user: commenter, parent: root, status: "approved", content: "Reply")
+      create(:partner, user: author, logo_svg: "<svg></svg>", description_i18n: "Plain partner")
+      SiteSetting.set("coverage_locale_copy", { "en" => "English copy" }, user: author)
+      SiteSetting.set("coverage_other_copy", { "de" => "Andere" }, user: author)
+      create(:page, :published, author: author, slug: "only-xx", title_i18n: { "xx" => "Tytuł" }, content_i18n: { "xx" => "Treść" }, show_in_menu: true)
+
+      get "/blogs/#{author.username}"
+      expect(response).to have_http_status(:ok)
+
+      get "/blogs/#{author.username}/posts/with-extras"
+      expect(response).to have_http_status(:ok)
+      expect(response.body).to include("Root")
+
+      get "/blogs/#{author.username}/gallery/stills"
+      expect(response).to have_http_status(:ok)
+
+      allow_any_instance_of(Video).to receive(:thumbnail_file_available?).and_return(true)
+      allow_any_instance_of(Video).to receive(:thumbnail).and_return(instance_double(ImageUploader, url: nil))
+      get "/blogs/#{author.username}/videos/recent-one"
+      expect(response).to have_http_status(:ok)
+    end
+
+    it "renders a static module page and themed 404s for missing records" do
+      folder = Rails.root.join("themes/am/moduly")
+      FileUtils.mkdir_p(folder)
+      File.write(folder.join("coverage-check.liquid"), "<h1>Module</h1>")
+
+      get "/blogs/#{author.username}/moduly/missing-module"
+      expect(response).to have_http_status(:not_found)
+
+      get "/blogs/#{author.username}/moduly/coverage-check"
+      expect(response).to have_http_status(:ok)
+      expect(response.body).to include("Module")
+
+      get "/blogs/#{author.username}/videos/missing-video"
+      expect(response).to have_http_status(:not_found)
+      get "/blogs/#{author.username}/gallery/missing-album"
+      expect(response).to have_http_status(:not_found)
+      get "/blogs/#{author.username}/categories/missing-category"
+      expect(response).to have_http_status(:not_found)
+      get "/blogs/#{author.username}/tags/missing-tag"
+      expect(response).to have_http_status(:not_found)
+      get "/blogs/#{author.username}/pages/missing-page"
+      expect(response).to have_http_status(:not_found)
+    ensure
+      FileUtils.rm_f(Rails.root.join("themes/am/moduly/coverage-check.liquid"))
+    end
+
+    it "uses the static 404 page when the theme has none and translation lookup fails" do
+      owner = create(:user, username: "no404")
+      bare = create(:theme, slug: "no404", path: "spec-no-404", status: "active", name: "No 404")
+      UserTheme.create!(user: owner, theme: bare, active: true)
+      missing = Rails.root.join("themes/spec-no-404/missing-404.html")
+      allow(Rails).to receive(:public_path).and_return(Rails.root.join("themes/spec-no-404"))
+      allow(I18n).to receive(:t).and_wrap_original do |method, *args, **kwargs|
+        key = args.first.to_s
+        raise I18n::MissingTranslationData.new("en", key, {}) if key.include?("errors")
+
+        method.call(*args, **kwargs)
+      end
+
+      get "/blogs/#{owner.username}/posts/missing"
+
+      expect(response).to have_http_status(:not_found)
+      expect(response.body).to include("404")
+    ensure
+      FileUtils.rm_f(missing) if defined?(missing)
     end
   end
 end

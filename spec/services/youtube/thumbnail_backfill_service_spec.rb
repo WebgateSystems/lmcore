@@ -75,5 +75,43 @@ RSpec.describe Youtube::ThumbnailBackfillService, type: :service do
       stats = service.call(return_stats: true)
       expect(stats[:processed]).to eq(0)
     end
+
+    it "counts a thumbnail that cannot be stored and swallows progress errors" do
+      video = build_video(youtube_thumbnails: [ { "url" => "https://img.example.com/thumb.jpg" } ])
+      progress = ->(*) { raise StandardError, "progress" }
+      service = described_class.new(scope: Video.where(id: video.id), progress: progress, logger: Logger.new(nil))
+      allow(service).to receive(:ensure_thumbnail_present).and_raise(StandardError, "nope")
+
+      stats = service.call(return_stats: true)
+      expect(stats[:failed]).to eq(1)
+    end
+
+    it "counts a failure raised before the per-video begin block" do
+      video = build_video
+      service = described_class.new(scope: Video.where(id: video.id), logger: Logger.new(nil))
+      allow(service).to receive(:stop_requested?).and_raise(StandardError, "stop")
+
+      stats = service.call(return_stats: true)
+      expect(stats[:failed]).to eq(1)
+    end
+
+    it "downloads a thumbnail and treats a failed download as a miss" do
+      video = build_video(external_thumbnail: "https://img.example.com/thumb")
+      service = described_class.new(scope: Video.where(id: video.id))
+      payload = StringIO.new("jpeg-bytes")
+      allow(URI).to receive(:open).and_yield(payload)
+      allow_any_instance_of(Video).to receive(:save!).and_return(true)
+
+      expect(service.send(:assign_thumbnail_from_url, video, "https://img.example.com/thumb")).to be(true)
+
+      allow(URI).to receive(:open).and_raise(StandardError, "down")
+      expect(service.send(:assign_thumbnail_from_url, video, "https://img.example.com/missing.jpg")).to be(false)
+      expect(service.send(:ensure_thumbnail_present, video)).to be(false)
+    end
+
+    it "treats a raising stop callback as not stopped" do
+      service = described_class.new(scope: Video.none, stop_requested: -> { raise StandardError, "boom" })
+      expect(service.send(:stop_requested?)).to be(false)
+    end
   end
 end
