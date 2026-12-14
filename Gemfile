@@ -119,7 +119,7 @@ end
 
 group :development do
   # 1.1.2 writes the health report to stderr. 1.2.0 uses Kernel#warn, which stays silent when warnings are off.
-  gem "i18n-tasks", "1.1.2", require: false
+  gem "i18n-tasks", "1.2.1", require: false
   gem "web-console"
   gem "annotaterb"
   gem "letter_opener", github: "ryanb/letter_opener"
