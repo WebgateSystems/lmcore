@@ -12,7 +12,7 @@ gem "turbo-rails"
 gem "stimulus-rails"
 gem "jbuilder"
 gem "bootsnap", require: false
-gem "mjml-rails", "~> 4.12"
+gem "mjml-rails", "~> 5.0"
 gem "mrml", "~> 1.10" # Rust MJML parser - faster, no Node.js required
 
 # `actiontext` ships an unpinned `~> 2.1.15` constraint that resolves to the
