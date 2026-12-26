@@ -11,14 +11,12 @@ gem "jsbundling-rails"
 gem "turbo-rails"
 gem "stimulus-rails"
 gem "jbuilder"
-gem "bootsnap", require: false
+gem "bootsnap", ">= 1.27.1", require: false
 gem "mjml-rails", "~> 4.12"
 gem "mrml", "~> 1.10" # Rust MJML parser - faster, no Node.js required
 
-# `actiontext` ships an unpinned `~> 2.1.15` constraint that resolves to the
-# vulnerable 2.1.16. Pin to >= 2.1.18 to pick up the XSS fixes
-# (GHSA-53p3-c7vp-4mcc, GHSA-qmpg-8xg6-ph5q).
-gem "action_text-trix", ">= 2.1.18"
+# Action Text's own constraint still allows Trix releases with stored XSS.
+gem "action_text-trix", ">= 2.1.20"
 
 # Configuration
 gem "config"
@@ -26,7 +24,7 @@ gem "config"
 # Authentication & Authorization
 gem "devise", ">= 5.0.4" # CVE-2026-32700 / CVE-2026-40295
 gem "devise-jwt"
-gem "omniauth", ">= 2.4.2"
+gem "omniauth", ">= 2.4.3"
 gem "omniauth-rails_csrf_protection"
 gem "omniauth-google-oauth2"
 gem "omniauth-facebook"
@@ -46,9 +44,9 @@ gem "sidekiq", "~> 8.1"
 gem "connection_pool", "~> 3.0"
 
 # File Uploads
-gem "carrierwave", "~> 3.0", ">= 3.1.4"
+gem "carrierwave", "~> 3.0", ">= 3.1.5"
 gem "mini_magick"
-gem "rubyzip", ">= 3.7.1"
+gem "rubyzip", ">= 3.9.0"
 
 # Views & Templates
 gem "slim-rails"
@@ -93,6 +91,9 @@ gem "rack", ">= 3.2.5" # CVE-2026-22860 (directory traversal), CVE-2026-25500 (X
 gem "nokogiri", ">= 1.19.1" # GHSA-wx95-c6cv-8532 (xmlC14NExecute return value)
 gem "loofah", ">= 2.25.1" # GHSA-46fp-8f5p-pf2m (allowed_uri? bypass)
 gem "json", ">= 2.19.2" # CVE-2026-33210 (format string injection)
+gem "crass", ">= 1.0.10", require: false
+gem "psych", ">= 5.5.4", require: false
+gem "rdoc", ">= 8.2.0", require: false
 
 # Observability
 gem "lograge"
@@ -124,7 +125,7 @@ group :development do
   gem "annotaterb"
   gem "letter_opener", github: "ryanb/letter_opener"
   gem "bullet"
-  gem "rack-mini-profiler"
+  gem "rack-mini-profiler", ">= 5.0.2"
 
   # Deployment
   gem "capistrano", "~> 3.20", require: false
@@ -137,7 +138,7 @@ group :development do
 end
 
 group :test do
-  gem "simplecov", require: false
+  gem "simplecov", ">= 1.3.3", require: false
   gem "webmock"
   gem "vcr"
   gem "timecop"
@@ -145,5 +146,3 @@ group :test do
   gem "capybara"
   gem "selenium-webdriver"
 end
-
-gem "rdoc", "= 7.0.4"
