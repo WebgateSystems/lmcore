@@ -1084,6 +1084,7 @@ en:
       posts: "%{count} posts/month"
       storage: "%{size} storage"
       themes: Basic themes
+    maybe_later: Maybe someday
     per_month: "/mo"
     popular: Most Popular
     professional:
@@ -1095,8 +1096,8 @@ en:
       storage: "%{size} storage"
       support: 3-day support response
       video: Self-hosted video
-    subtitle: Start free, scale when you need to. No hidden fees, no surprises.
-    title: Simple, Transparent Pricing
+    subtitle: LibreMedia is free to use for now.
+    title: Pricing
   privacy:
     admin_address: 'Address:'
     admin_company: 'Company:'

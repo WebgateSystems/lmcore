@@ -1086,6 +1086,7 @@ pl:
       posts: "%{count} postów/miesiąc"
       storage: "%{size} przestrzeni"
       themes: Podstawowe motywy
+    maybe_later: Może kiedyś
     per_month: "/mies."
     popular: Najpopularniejszy
     professional:
@@ -1097,8 +1098,8 @@ pl:
       storage: "%{size} przestrzeni"
       support: Odpowiedź do 3 dni
       video: Własny hosting wideo
-    subtitle: Zacznij za darmo, skaluj gdy potrzebujesz. Bez ukrytych opłat, bez niespodzianek.
-    title: Prosty, Przejrzysty Cennik
+    subtitle: Na razie z LibreMedia korzystasz za darmo.
+    title: Cennik
   privacy:
     admin_address: 'Adres:'
     admin_company: 'Firma:'

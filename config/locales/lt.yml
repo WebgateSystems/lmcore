@@ -1082,6 +1082,7 @@ lt:
       posts: "%{count} įrašų/mėn."
       storage: "%{size} vietos"
       themes: Pagrindinės temos
+    maybe_later: Gal kada nors
     per_month: "/mėn."
     popular: Populiariausias
     professional:
@@ -1093,8 +1094,8 @@ lt:
       storage: "%{size} vietos"
       support: Atsakymas per 3 dienas
       video: Savas vaizdo talpinimas
-    subtitle: Pradėk nemokamai, plėsk kai reikia. Be paslėptų mokesčių, be staigmenų.
-    title: Paprastos, skaidrios kainos
+    subtitle: Kol kas „LibreMedia“ gali naudotis nemokamai.
+    title: Kainos
   privacy:
     admin_address: 'Adresas:'
     admin_company: 'Įmonė:'

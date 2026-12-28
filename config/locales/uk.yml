@@ -1075,6 +1075,7 @@ uk:
       posts: "%{count} постів/місяць"
       storage: "%{size} сховища"
       themes: Базові теми
+    maybe_later: Може, колись
     per_month: "/міс."
     popular: Найпопулярніший
     professional:
@@ -1086,8 +1087,8 @@ uk:
       storage: "%{size} сховища"
       support: Відповідь за 3 дні
       video: Власний хостинг відео
-    subtitle: Почніть безкоштовно, масштабуйте коли потрібно. Без прихованих платежів.
-    title: Простий, Прозорий Прайс
+    subtitle: Наразі користуватися LibreMedia можна безкоштовно.
+    title: Ціни
   privacy:
     admin_address: 'Адреса:'
     admin_company: 'Компанія:'

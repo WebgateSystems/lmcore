@@ -207,7 +207,7 @@ section.pricing#pricing role="region" aria-labelledby="pricing-title"
       h2#pricing-title.section-title= t('pricing.title')
       p.section-subtitle= t('pricing.subtitle')
 
-    .pricing-grid
+    .pricing-grid inert=""
       /! Free Plan
       .pricing-card
         .pricing-header
@@ -234,7 +234,7 @@ section.pricing#pricing role="region" aria-labelledby="pricing-title"
               i.fa-solid.fa-check aria-hidden="true"
               = t('pricing.free.forum_read')
         .pricing-cta
-          = link_to t('cta.start_free'), new_user_registration_path, class: 'btn btn-secondary btn-block'
+          span.btn.btn-secondary.btn-block= t('cta.start_free')
 
       /! Basic Plan
       .pricing-card
@@ -265,7 +265,7 @@ section.pricing#pricing role="region" aria-labelledby="pricing-title"
               i.fa-solid.fa-check aria-hidden="true"
               = t('pricing.basic.live')
         .pricing-cta
-          = link_to t('cta.choose_plan'), new_user_registration_path(plan: 'basic'), class: 'btn btn-secondary btn-block'
+          span.btn.btn-secondary.btn-block= t('cta.choose_plan')
 
       /! Professional Plan (Featured)
       .pricing-card.pricing-featured
@@ -300,7 +300,7 @@ section.pricing#pricing role="region" aria-labelledby="pricing-title"
               i.fa-solid.fa-check aria-hidden="true"
               = t('pricing.professional.support')
         .pricing-cta
-          = link_to t('cta.choose_plan'), new_user_registration_path(plan: 'professional'), class: 'btn btn-primary btn-block'
+          span.btn.btn-primary.btn-block= t('cta.choose_plan')
 
       /! Enterprise Plan
       .pricing-card
@@ -334,7 +334,9 @@ section.pricing#pricing role="region" aria-labelledby="pricing-title"
               i.fa-solid.fa-check aria-hidden="true"
               = t('pricing.enterprise.priority_support')
         .pricing-cta
-          = link_to t('cta.contact_sales'), '#contact', class: 'btn btn-secondary btn-block'
+          span.btn.btn-secondary.btn-block= t('cta.contact_sales')
+
+    strong.pricing-stamp= t('pricing.maybe_later')
 
 
 /! ===== FAQ SECTION =====
