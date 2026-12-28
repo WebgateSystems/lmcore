@@ -12,7 +12,7 @@ gem "turbo-rails"
 gem "stimulus-rails"
 gem "jbuilder"
 gem "bootsnap", ">= 1.27.1", require: false
-gem "mjml-rails", "~> 4.12"
+gem "mjml-rails", "~> 5.0"
 gem "mrml", "~> 1.10" # Rust MJML parser - faster, no Node.js required
 
 # Action Text's own constraint still allows Trix releases with stored XSS.
